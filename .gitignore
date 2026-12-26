@@ -1,0 +1,17 @@
+# Paquetes instalados
+node_modules/
+.venv/
+__pycache__/
+
+# Resultados de render y empaquetado
+out/
+output/
+media/
+dist/
+*.skill
+
+# Secretos
+.env
+.env.*
+*.pem
+*.key

@@ -1,0 +1,11 @@
+{
+  "name": "video-guion",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "horizontal": "remotion render Horizontal out/horizontal.mp4",
+    "vertical": "remotion render Vertical out/vertical.mp4",
+    "miniatura": "remotion still Miniatura out/miniatura.png",
+    "portada": "remotion still PortadaVertical out/portada-vertical.png"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "clips-motion-canvas",
+  "private": true,
+  "type": "module",
+  "scripts": {"editor": "vite", "render": "node render.mjs"}
+}

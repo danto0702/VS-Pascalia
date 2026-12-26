@@ -1,0 +1,19 @@
+{
+  "titulo": "3 tareas que la IA ya hace por tu negocio",
+  "tema": "Automatización con IA",
+  "nicho": "Negocios pequeños",
+  "publico": "Dueños de negocio sin perfil técnico",
+  "objetivo": "Que guarden el video y comenten",
+  "plataformas": ["youtube-shorts", "tiktok", "instagram-reels"],
+  "duracion_s": 15,
+  "fps": 30,
+  "narracion_audio": null,
+  "estilo": {"fondo": "#0B1020", "fondo2": "#1C1547", "acento": "#FFD23F", "texto": "#FFFFFF", "ambientacion": "Noche, oficina pequeña, luz de pantalla"},
+  "escenas": [
+    {"id": "e01", "nombre": "Gancho", "inicio": 0, "fin": 2.5, "narracion": "Tu negocio pierde horas en esto.", "texto_pantalla": "Pierdes horas en esto", "enfasis": "horas", "visual": "Reloj que gira cada vez más rápido", "ambiente_lateral": "Oficina oscura desenfocada", "camara": {"movimiento": "golpe", "plano": "primer plano"}, "iluminacion": {"descripcion": "Luz roja de alerta desde arriba", "color": "#E0325B", "posicion": "arriba"}, "transicion": "corte", "sonido": "Golpe grave", "motor": "remotion"},
+    {"id": "e02", "nombre": "Desarrollo", "inicio": 2.5, "fin": 11, "narracion": "Responder los mismos mensajes, agendar citas y pasar datos a una hoja. Las tres se pueden automatizar.", "texto_pantalla": "Mensajes, citas y datos", "enfasis": "citas", "visual": "Tres íconos que se apilan y se resuelven solos", "ambiente_lateral": "Partículas suaves", "camara": {"movimiento": "acercar", "plano": "plano medio"}, "iluminacion": {"descripcion": "Azul frío lateral", "color": "#2F6BFF", "posicion": "izquierda"}, "transicion": "barrido", "sonido": "Clic por cada ícono", "motor": "remotion"},
+    {"id": "e03", "nombre": "Llamada a la acción", "inicio": 11, "fin": 15, "narracion": "¿Cuál automatizarías primero? Escríbela abajo.", "texto_pantalla": "¿Cuál va primero?", "enfasis": "primero?", "visual": "Burbuja de comentario que late", "ambiente_lateral": "Degradado cálido", "camara": {"movimiento": "alejar", "plano": "plano medio"}, "iluminacion": {"descripcion": "Dorado cálido central", "color": "#C77B12", "posicion": "centro"}, "transicion": "fundido", "sonido": "Campana corta", "motor": "remotion"}
+  ],
+  "miniatura": {"texto": "HORAS PERDIDAS", "enfasis": "horas", "concepto": "Reloj derritiéndose", "emocion": "Urgencia"},
+  "llamada_accion": "Comentar cuál tarea automatizar primero"
+}
