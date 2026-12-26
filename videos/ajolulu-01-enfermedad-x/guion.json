@@ -11,7 +11,8 @@
   "facebook-reels",
   "youtube"
  ],
- "duracion_s": 45.0,
+ "duracion_s": 43.7,
+ "narracion_audio": "audio.m4a",
  "fps": 30,
  "estilo": {
   "fondo": "#1B1040",
@@ -32,9 +33,9 @@
    "id": "e01",
    "nombre": "Gancho: la pregunta",
    "inicio": 0.0,
-   "fin": 2.6,
+   "fin": 2.733,
    "narracion": "¿Sabías que existe la Enfermedad X?",
-   "texto_pantalla": "La Enfermedad X",
+   "texto_pantalla": "Enfermedad X",
    "enfasis": "X",
    "visual": "Ajolulu (pose 7, asombro) sale de golpe desde abajo con las manos en las mejillas. Detrás, una X gigante amarilla late una vez. El título ya está completo en el primer fotograma",
    "ambiente_lateral": "Laboratorio oscuro, frascos con burbujas turquesa",
@@ -49,13 +50,16 @@
    },
    "transicion": "corte",
    "sonido": "Golpe grave y campanita",
-   "motor": "remotion"
+   "motor": "remotion",
+   "marcas": {
+    "x": 2.08
+   }
   },
   {
    "id": "e02",
    "nombre": "El misterio",
-   "inicio": 2.6,
-   "fin": 7.0,
+   "inicio": 2.733,
+   "fin": 7.5,
    "narracion": "No tiene síntomas conocidos. Ni cura. Ni un solo enfermo.",
    "texto_pantalla": "0 enfermos",
    "enfasis": "0",
@@ -72,13 +76,19 @@
    },
    "transicion": "corte",
    "sonido": "Tres trazos de marcador, uno por casilla",
-   "motor": "remotion"
+   "motor": "remotion",
+   "marcas": {
+    "sintomas": 0.72,
+    "cura": 2.24,
+    "enfermo": 3.04
+   },
+   "texto_desde": 2.96
   },
   {
    "id": "e03",
    "nombre": "La contradicción",
-   "inicio": 7.0,
-   "fin": 13.0,
+   "inicio": 7.5,
+   "fin": 12.967,
    "narracion": "Y aun así, la Organización Mundial de la Salud la puso en su lista de prioridades.",
    "texto_pantalla": "En la lista\nde la OMS",
    "enfasis": "OMS",
@@ -95,13 +105,18 @@
    },
    "transicion": "barrido",
    "sonido": "Papel que se desenrolla y pitido",
-   "motor": "remotion"
+   "motor": "remotion",
+   "marcas": {
+    "oms": 1.22,
+    "lista": 3.38
+   },
+   "texto_desde": 3.3
   },
   {
    "id": "e04",
    "nombre": "La duda de Tinto",
-   "inicio": 13.0,
-   "fin": 15.6,
+   "inicio": 12.967,
+   "fin": 17.567,
    "narracion": "A ver… ¿entonces existe o no existe?",
    "texto_pantalla": "¿Existe o no?",
    "enfasis": "no",
@@ -118,13 +133,18 @@
    },
    "transicion": "corte",
    "sonido": "La música se detiene de golpe y sale un soplido de vapor",
-   "motor": "remotion"
+   "motor": "remotion",
+   "marcas": {
+    "existe": 1.87,
+    "no": 3.09
+   },
+   "texto_desde": 1.79
   },
   {
    "id": "e05",
    "nombre": "La revelación",
-   "inicio": 15.6,
-   "fin": 22.6,
+   "inicio": 17.567,
+   "fin": 24.3,
    "narracion": "La equis es un espacio en blanco: un microbio que todavía no conocemos y que podría causar una epidemia.",
    "texto_pantalla": "Un microbio\nsin conocer",
    "enfasis": "sin conocer",
@@ -141,13 +161,19 @@
    },
    "transicion": "destello",
    "sonido": "Puerta que se abre y nota de misterio",
-   "motor": "remotion"
+   "motor": "remotion",
+   "marcas": {
+    "x": 0.27,
+    "microbio": 2.19,
+    "epidemia": 5.07
+   },
+   "texto_desde": 2.11
   },
   {
    "id": "e06",
    "nombre": "El para qué",
-   "inicio": 22.6,
-   "fin": 28.0,
+   "inicio": 24.3,
+   "fin": 29.0,
    "narracion": "¿Y para qué ponerle nombre a algo desconocido? Para prepararnos antes de que llegue.",
    "texto_pantalla": "Prepararse antes",
    "enfasis": "antes",
@@ -164,15 +190,21 @@
    },
    "transicion": "barrido",
    "sonido": "Piezas que encajan",
-   "motor": "remotion"
+   "motor": "remotion",
+   "marcas": {
+    "nombre": 1.02,
+    "preparar": 2.62,
+    "llegue": 3.72
+   },
+   "texto_desde": 2.54
   },
   {
    "id": "e07",
    "nombre": "Las familias",
-   "inicio": 28.0,
-   "fin": 33.8,
+   "inicio": 29.0,
+   "fin": 33.767,
    "narracion": "Los científicos estudian las cerca de veinticinco familias de virus que ya nos infectan.",
-   "texto_pantalla": "≈25 familias\nde virus",
+   "texto_pantalla": "Unas 25\nfamilias",
    "enfasis": "25",
    "visual": "Una cuadrícula de 25 casitas. En cada una se asoma un virus simpático de color distinto. Un contador sube hasta 25 y una lupa pasa por encima",
    "ambiente_lateral": "Vecindario de noche con ventanas encendidas",
@@ -187,13 +219,18 @@
    },
    "transicion": "corte",
    "sonido": "Teclas suaves, una por casita",
-   "motor": "remotion"
+   "motor": "remotion",
+   "marcas": {
+    "veinticinco": 1.8,
+    "infectan": 3.72
+   },
+   "texto_desde": 1.72
   },
   {
    "id": "e08",
    "nombre": "La meta",
-   "inicio": 33.8,
-   "fin": 38.1,
+   "inicio": 33.767,
+   "fin": 37.833,
    "narracion": "Y tienen una meta: crear una vacuna en solo cien días.",
    "texto_pantalla": "Meta: 100 días",
    "enfasis": "100",
@@ -210,13 +247,18 @@
    },
    "transicion": "destello",
    "sonido": "Hojas rápidas y campana",
-   "motor": "remotion"
+   "motor": "remotion",
+   "marcas": {
+    "vacuna": 1.71,
+    "cien": 2.61
+   },
+   "texto_desde": 2.53
   },
   {
    "id": "e09",
    "nombre": "El alivio",
-   "inicio": 38.1,
-   "fin": 41.9,
+   "inicio": 37.833,
+   "fin": 40.933,
    "narracion": "Así que no es una alarma. Es un plan.",
    "texto_pantalla": "No es alarma.\nEs un plan.",
    "enfasis": "plan",
@@ -233,13 +275,18 @@
    },
    "transicion": "corte",
    "sonido": "Sirena que se apaga y acorde alegre",
-   "motor": "remotion"
+   "motor": "remotion",
+   "marcas": {
+    "alarma": 0.94,
+    "plan": 2.24
+   },
+   "texto_desde": 0.86
   },
   {
    "id": "e10",
    "nombre": "Cierre en bucle",
-   "inicio": 41.9,
-   "fin": 45.0,
+   "inicio": 40.933,
+   "fin": 43.7,
    "narracion": "Y tú, ¿qué nombre le pondrías?",
    "texto_pantalla": "¿Qué nombre\nle pondrías?",
    "enfasis": "nombre",
@@ -256,7 +303,12 @@
    },
    "transicion": "corte",
    "sonido": "Marcador que se destapa y golpe grave",
-   "motor": "remotion"
+   "motor": "remotion",
+   "marcas": {
+    "nombre": 0.77
+   },
+   "texto_desde": 0.69,
+   "texto_hasta": 2.37
   }
  ]
 }

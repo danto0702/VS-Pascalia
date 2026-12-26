@@ -1,15 +1,15 @@
 # La enfermedad que nadie ha visto (y ya tiene nombre)
 
 **Canal:** Ajolulu, video 1 · **Tema:** Qué es la Enfermedad X · **Público:** Público general, jóvenes y adultos curiosos  
-**Objetivo:** Que comenten un nombre y sigan el canal · **Duración:** 45 s · **Plataformas:** TikTok, Reels, Shorts, Facebook y YouTube  
+**Objetivo:** Que comenten un nombre y sigan el canal · **Duración:** 43,7 s · **Plataformas:** TikTok, Reels, Shorts, Facebook y YouTube  
 **Estilo:** Laboratorio de Ajolulu, de noche misteriosa a luz cálida. Caricatura 2D con contorno negro y borde blanco de calcomanía  
-**Voz:** Ajolulu narra, rápido y entusiasta. Tinto, seco y sarcástico, dice solo la escena e04. **Música:** misterio juguetón con pizzicatos que termina alegre
+**Voz:** Ajolulu (Gemini, voz Puck) narra, rápido y entusiasta. Tinto (Gemini, voz Orus), seco y sarcástico, dice solo la escena e04. **Música:** misterio juguetón con pizzicatos que termina alegre
 
 ## Escenas
 
-### e01 · Gancho: la pregunta · 0 a 2,6 s
+### e01 · Gancho: la pregunta · 0 a 2,7 s
 - **Narración:** ¿Sabías que existe la Enfermedad X?
-- **Texto en pantalla:** La Enfermedad X (destacar «X»)
+- **Texto en pantalla:** Enfermedad X (destacar «X»)
 - **Visual en el centro:** Ajolulu (pose 7, asombro) sale de golpe desde abajo con las manos en las mejillas. Detrás, una X gigante amarilla late una vez. El título ya está completo en el primer fotograma
 - **Ambiente lateral:** Laboratorio oscuro, frascos con burbujas turquesa
 - **Cámara:** primer plano, golpe
@@ -17,7 +17,7 @@
 - **Sonido:** Golpe grave y campanita
 - **Transición:** corte · **Motor:** Remotion
 
-### e02 · El misterio · 2,6 a 7 s
+### e02 · El misterio · 2,7 a 7,5 s
 - **Narración:** No tiene síntomas conocidos. Ni cura. Ni un solo enfermo.
 - **Texto en pantalla:** 0 enfermos (destacar «0»)
 - **Visual en el centro:** Una ficha médica con tres casillas: termómetro, frasco y cama. Cada casilla se tacha con una X al nombrarla y la cama queda vacía. Ajolulu (pose 8, duda) mira la ficha
@@ -27,7 +27,7 @@
 - **Sonido:** Tres trazos de marcador, uno por casilla
 - **Transición:** corte · **Motor:** Remotion
 
-### e03 · La contradicción · 7 a 13 s
+### e03 · La contradicción · 7,5 a 13 s
 - **Narración:** Y aun así, la Organización Mundial de la Salud la puso en su lista de prioridades.
 - **Texto en pantalla:** En la lista / de la OMS (destacar «OMS»)
 - **Visual en el centro:** Un pergamino baja con líneas de texto simuladas. La última línea se escribe sola: una X que brilla. Bip-9 (pose 7, sorpresa) la ilumina con su pantalla
@@ -37,7 +37,7 @@
 - **Sonido:** Papel que se desenrolla y pitido
 - **Transición:** barrido · **Motor:** Remotion
 
-### e04 · La duda de Tinto · 13 a 15,6 s
+### e04 · La duda de Tinto · 13 a 17,6 s
 - **Narración (Tinto):** A ver… ¿entonces existe o no existe?
 - **Texto en pantalla:** ¿Existe o no? (destacar «no»)
 - **Visual en el centro:** Doña Clara (pose 10, escéptica) entra desde la izquierda con Tinto en la mano. La cámara se fija en Tinto: frunce el ceño, habla y suelta una bocanada de vapor con forma de signo de interrogación
@@ -47,7 +47,7 @@
 - **Sonido:** La música se detiene de golpe y sale un soplido de vapor
 - **Transición:** corte · **Motor:** Remotion
 
-### e05 · La revelación · 15,6 a 22,6 s
+### e05 · La revelación · 17,6 a 24,3 s
 - **Narración:** La equis es un espacio en blanco: un microbio que todavía no conocemos y que podría causar una epidemia.
 - **Texto en pantalla:** Un microbio / sin conocer (destacar «sin conocer»)
 - **Visual en el centro:** La X se abre como una puerta y deja una silueta redonda punteada con un signo de interrogación. A su alrededor aparecen microbios de colores con nombre tapado; el del centro sigue vacío. Ajolulu (pose 6) lo señala
@@ -57,7 +57,7 @@
 - **Sonido:** Puerta que se abre y nota de misterio
 - **Transición:** destello · **Motor:** Remotion
 
-### e06 · El para qué · 22,6 a 28 s
+### e06 · El para qué · 24,3 a 29 s
 - **Narración:** ¿Y para qué ponerle nombre a algo desconocido? Para prepararnos antes de que llegue.
 - **Texto en pantalla:** Prepararse antes (destacar «antes»)
 - **Visual en el centro:** El Profesor Pluma señala una línea de tiempo: a la derecha espera la silueta con el signo de interrogación; a la izquierda se levanta un escudo pieza por pieza antes de que ella avance
@@ -67,9 +67,9 @@
 - **Sonido:** Piezas que encajan
 - **Transición:** barrido · **Motor:** Remotion
 
-### e07 · Las familias · 28 a 33,8 s
+### e07 · Las familias · 29 a 33,8 s
 - **Narración:** Los científicos estudian las cerca de veinticinco familias de virus que ya nos infectan.
-- **Texto en pantalla:** ≈25 familias / de virus (destacar «25»)
+- **Texto en pantalla:** Unas 25 / familias (destacar «25»)
 - **Visual en el centro:** Una cuadrícula de 25 casitas. En cada una se asoma un virus simpático de color distinto. Un contador sube hasta 25 y una lupa pasa por encima
 - **Ambiente lateral:** Vecindario de noche con ventanas encendidas
 - **Cámara:** plano general, alejar
@@ -77,7 +77,7 @@
 - **Sonido:** Teclas suaves, una por casita
 - **Transición:** corte · **Motor:** Remotion
 
-### e08 · La meta · 33,8 a 38,1 s
+### e08 · La meta · 33,8 a 37,8 s
 - **Narración:** Y tienen una meta: crear una vacuna en solo cien días.
 - **Texto en pantalla:** Meta: 100 días (destacar «100»)
 - **Visual en el centro:** Un calendario pasa sus hojas a toda velocidad y se detiene en 100. La hoja se transforma en un frasco con una curita. Bip-9 (pose 10, celebrando) sube los brazos
@@ -87,7 +87,7 @@
 - **Sonido:** Hojas rápidas y campana
 - **Transición:** destello · **Motor:** Remotion
 
-### e09 · El alivio · 38,1 a 41,9 s
+### e09 · El alivio · 37,8 a 40,9 s
 - **Narración:** Así que no es una alarma. Es un plan.
 - **Texto en pantalla:** No es alarma. / Es un plan. (destacar «plan»)
 - **Visual en el centro:** Una luz roja de alarma gira, se detiene y se convierte en un bombillo amarillo encendido. Ajolulu (pose 9, salto) celebra junto a Doña Clara y Tinto, que se ríen (pose 9)
@@ -97,7 +97,7 @@
 - **Sonido:** Sirena que se apaga y acorde alegre
 - **Transición:** corte · **Motor:** Remotion
 
-### e10 · Cierre en bucle · 41,9 a 45 s
+### e10 · Cierre en bucle · 40,9 a 43,7 s
 - **Narración:** Y tú, ¿qué nombre le pondrías?
 - **Texto en pantalla:** ¿Qué nombre / le pondrías? (destacar «nombre»)
 - **Visual en el centro:** La X amarilla vuelve al centro con una etiqueta en blanco. Ajolulu (pose 1, saludo) ofrece un marcador. La X late y enlaza con el primer fotograma

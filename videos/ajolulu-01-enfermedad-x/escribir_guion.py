@@ -5,7 +5,7 @@ A = pathlib.Path(__file__).parent
 T = "#12B5C4"; N = "#1B1040"; Y = "#FFD23F"; R = "#FF5C7A"
 # id, nombre, fin, narracion, texto, enfasis, visual, ambiente, (mov, plano), (luz, color, pos), transicion, sonido
 E = [
- ("Gancho: la pregunta", 2.6, "¿Sabías que existe la Enfermedad X?", "La Enfermedad X", "X",
+ ("Gancho: la pregunta", 2.6, "¿Sabías que existe la Enfermedad X?", "Enfermedad X", "X",
   "Ajolulu (pose 7, asombro) sale de golpe desde abajo con las manos en las mejillas. Detrás, una X gigante amarilla late una vez. El título ya está completo en el primer fotograma",
   "Laboratorio oscuro, frascos con burbujas turquesa", ("golpe", "primer plano"), ("Foco amarillo que sale de la X", Y, "centro"), "corte", "Golpe grave y campanita"),
  ("El misterio", 7.0, "No tiene síntomas conocidos. Ni cura. Ni un solo enfermo.", "0 enfermos", "0",
@@ -23,7 +23,7 @@ E = [
  ("El para qué", 28.0, "¿Y para qué ponerle nombre a algo desconocido? Para prepararnos antes de que llegue.", "Prepararse antes", "antes",
   "El Profesor Pluma señala una línea de tiempo: a la derecha espera la silueta con el signo de interrogación; a la izquierda se levanta un escudo pieza por pieza antes de que ella avance",
   "Biblioteca con libros que se ordenan solos", ("paneo-derecha", "plano general corto"), ("Luz cálida de biblioteca", "#FFB45C", "izquierda"), "barrido", "Piezas que encajan"),
- ("Las familias", 33.8, "Los científicos estudian las cerca de veinticinco familias de virus que ya nos infectan.", "≈25 familias\nde virus", "25",
+ ("Las familias", 33.8, "Los científicos estudian las cerca de veinticinco familias de virus que ya nos infectan.", "Unas 25\nfamilias", "25",
   "Una cuadrícula de 25 casitas. En cada una se asoma un virus simpático de color distinto. Un contador sube hasta 25 y una lupa pasa por encima",
   "Vecindario de noche con ventanas encendidas", ("alejar", "plano general"), ("Ventanas amarillas sobre azul", Y, "abajo"), "corte", "Teclas suaves, una por casita"),
  ("La meta", 38.1, "Y tienen una meta: crear una vacuna en solo cien días.", "Meta: 100 días", "100",
@@ -36,22 +36,28 @@ E = [
   "La X amarilla vuelve al centro con una etiqueta en blanco. Ajolulu (pose 1, saludo) ofrece un marcador. La X late y enlaza con el primer fotograma",
   "Laboratorio que se oscurece como al inicio", ("acercar", "primer plano"), ("Foco amarillo que sale de la X", Y, "centro"), "corte", "Marcador que se destapa y golpe grave"),
 ]
+TI = json.loads((A / "voz/tiempos.json").read_text()); C = TI["escenas"]; K = list(C)
+# el texto aparece cuando se dice
+DESDE = dict(e02="enfermo", e03="lista", e05="microbio", e06="preparar", e07="veinticinco", e08="cien", e09="alarma", e10="nombre", e04="existe")
 esc, t0 = [], 0.0
 for i, (n, fin, nar, tx, enf, vis, amb, cam, luz, tr, son) in enumerate(E, 1):
     esc.append(dict(id=f"e{i:02d}", nombre=n, inicio=t0, fin=fin, narracion=nar, texto_pantalla=tx, enfasis=enf, visual=vis, ambiente_lateral=amb,
-        camara=dict(movimiento=cam[0], plano=cam[1]), iluminacion=dict(descripcion=luz[0], color=luz[1], posicion=luz[2]), transicion=tr, sonido=son, motor="remotion")); t0 = fin
+        camara=dict(movimiento=cam[0], plano=cam[1]), iluminacion=dict(descripcion=luz[0], color=luz[1], posicion=luz[2]), transicion=tr, sonido=son, motor="remotion"))
+    x = esc[-1]; x["inicio"], x["fin"] = round(C[x["id"]], 3), round(C[K[i]], 3); x["marcas"] = TI["marcas"][x["id"]]
+    if x["id"] in DESDE: x["texto_desde"] = round(max(0, x["marcas"][DESDE[x["id"]]] - .08), 2)
+esc[-1]["texto_hasta"] = round(esc[-1]["fin"] - esc[-1]["inicio"] - .4, 2)
 g = dict(titulo="La enfermedad que nadie ha visto (y ya tiene nombre)", tema="Qué es la Enfermedad X", nicho="Curiosidades de ciencia", publico="Público general, jóvenes y adultos curiosos",
-    objetivo="Que comenten un nombre y sigan el canal", plataformas=["tiktok", "instagram-reels", "youtube-shorts", "facebook-reels", "youtube"], duracion_s=45.0, fps=30,
+    objetivo="Que comenten un nombre y sigan el canal", plataformas=["tiktok", "instagram-reels", "youtube-shorts", "facebook-reels", "youtube"], duracion_s=C["fin"], narracion_audio="audio.m4a", fps=30,
     estilo=dict(fondo=N, fondo2="#0E6F86", acento=Y, texto="#FFFFFF", ambientacion="Laboratorio de Ajolulu, de noche misteriosa a luz cálida. Caricatura 2D con contorno negro y borde blanco de calcomanía"),
     miniatura=dict(texto="¿ENFERMEDAD X?", enfasis="x", concepto="Ajolulu asombrado (pose 7) en el centro, con una X amarilla gigante detrás, sobre fondo violeta oscuro", emocion="Asombro y curiosidad"),
     llamada_accion="Escribe en los comentarios qué nombre le pondrías", escenas=esc)
 (A / "guion.json").write_text(json.dumps(g, ensure_ascii=False, indent=1) + "\n")
 f = lambda x: f"{x:g}".replace(".", ",")
-L = [f"# {g['titulo']}", "", f"**Canal:** Ajolulu, video 1 · **Tema:** {g['tema']} · **Público:** {g['publico']}  ", f"**Objetivo:** {g['objetivo']} · **Duración:** {f(45)} s · **Plataformas:** TikTok, Reels, Shorts, Facebook y YouTube  ",
- f"**Estilo:** {g['estilo']['ambientacion']}  ", "**Voz:** Ajolulu narra, rápido y entusiasta. Tinto, seco y sarcástico, dice solo la escena e04. **Música:** misterio juguetón con pizzicatos que termina alegre", "", "## Escenas", ""]
+L = [f"# {g['titulo']}", "", f"**Canal:** Ajolulu, video 1 · **Tema:** {g['tema']} · **Público:** {g['publico']}  ", f"**Objetivo:** {g['objetivo']} · **Duración:** {f(round(C['fin'], 1))} s · **Plataformas:** TikTok, Reels, Shorts, Facebook y YouTube  ",
+ f"**Estilo:** {g['estilo']['ambientacion']}  ", "**Voz:** Ajolulu (Gemini, voz Puck) narra, rápido y entusiasta. Tinto (Gemini, voz Orus), seco y sarcástico, dice solo la escena e04. **Música:** misterio juguetón con pizzicatos que termina alegre", "", "## Escenas", ""]
 for x in esc:
     tx = x["texto_pantalla"].replace("\n", " / ")
-    L += [f"### {x['id']} · {x['nombre']} · {f(x['inicio'])} a {f(x['fin'])} s", f"- **Narración{' (Tinto)' if x['id']=='e04' else ''}:** {x['narracion']}", f"- **Texto en pantalla:** {tx} (destacar «{x['enfasis']}»)", f"- **Visual en el centro:** {x['visual']}", f"- **Ambiente lateral:** {x['ambiente_lateral']}",
+    L += [f"### {x['id']} · {x['nombre']} · {f(round(x['inicio'], 1))} a {f(round(x['fin'], 1))} s", f"- **Narración{' (Tinto)' if x['id']=='e04' else ''}:** {x['narracion']}", f"- **Texto en pantalla:** {tx} (destacar «{x['enfasis']}»)", f"- **Visual en el centro:** {x['visual']}", f"- **Ambiente lateral:** {x['ambiente_lateral']}",
       f"- **Cámara:** {x['camara']['plano']}, {x['camara']['movimiento']}", f"- **Iluminación:** {x['iluminacion']['descripcion']}", f"- **Sonido:** {x['sonido']}", f"- **Transición:** {x['transicion']} · **Motor:** Remotion", ""]
 L += ["## Miniatura", f"**{g['miniatura']['texto']}** · {g['miniatura']['concepto']}", "", "## Títulos alternativos", "- ¿Sabías que existe la Enfermedad X?", "- La OMS le puso nombre a algo que nadie conoce", "- Enfermedad X: ¿existe o no existe?", "- 100 días para frenar una enfermedad desconocida", "",
  "## Descripción y hashtags", "La Enfermedad X no es una enfermedad que ya esté circulando: es el nombre que la OMS le dio a una posible amenaza que todavía no conocemos. Ajolulu te cuenta para qué sirve. ¿Qué nombre le pondrías tú?", "", "#Ajolulu #EnfermedadX #Curiosidades #Ciencia #SabíasQue", "",

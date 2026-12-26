@@ -15,3 +15,6 @@ dist/
 .env.*
 *.pem
 *.key
+
+# Dibujos de los personajes (no se publican)
+videos/*/remotion/public/personajes/
