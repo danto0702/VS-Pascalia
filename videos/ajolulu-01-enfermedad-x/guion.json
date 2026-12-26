@@ -1,0 +1,262 @@
+{
+ "titulo": "La enfermedad que nadie ha visto (y ya tiene nombre)",
+ "tema": "Qué es la Enfermedad X",
+ "nicho": "Curiosidades de ciencia",
+ "publico": "Familias y jóvenes curiosos",
+ "objetivo": "Que comenten un nombre y sigan el canal",
+ "plataformas": [
+  "tiktok",
+  "instagram-reels",
+  "youtube-shorts",
+  "facebook-reels",
+  "youtube"
+ ],
+ "duracion_s": 45.0,
+ "fps": 30,
+ "estilo": {
+  "fondo": "#1B1040",
+  "fondo2": "#0E6F86",
+  "acento": "#FFD23F",
+  "texto": "#FFFFFF",
+  "ambientacion": "Laboratorio de Ajolulu, de noche misteriosa a luz cálida. Caricatura 2D con contorno negro y borde blanco de calcomanía"
+ },
+ "miniatura": {
+  "texto": "¿ENFERMEDAD X?",
+  "enfasis": "x",
+  "concepto": "Ajolulu asombrado (pose 7) en el centro, con una X amarilla gigante detrás, sobre fondo violeta oscuro",
+  "emocion": "Asombro y curiosidad"
+ },
+ "llamada_accion": "Escribe en los comentarios qué nombre le pondrías",
+ "escenas": [
+  {
+   "id": "e01",
+   "nombre": "Gancho: la pregunta",
+   "inicio": 0.0,
+   "fin": 2.6,
+   "narracion": "¿Sabías que existe la Enfermedad X?",
+   "texto_pantalla": "La Enfermedad X",
+   "enfasis": "X",
+   "visual": "Ajolulu (pose 7, asombro) sale de golpe desde abajo con las manos en las mejillas. Detrás, una X gigante amarilla late una vez. El título ya está completo en el primer fotograma",
+   "ambiente_lateral": "Laboratorio oscuro, frascos con burbujas turquesa",
+   "camara": {
+    "movimiento": "golpe",
+    "plano": "primer plano"
+   },
+   "iluminacion": {
+    "descripcion": "Foco amarillo que sale de la X",
+    "color": "#FFD23F",
+    "posicion": "centro"
+   },
+   "transicion": "corte",
+   "sonido": "Golpe grave y campanita",
+   "motor": "remotion"
+  },
+  {
+   "id": "e02",
+   "nombre": "El misterio",
+   "inicio": 2.6,
+   "fin": 7.0,
+   "narracion": "No tiene síntomas conocidos. Ni cura. Ni un solo enfermo.",
+   "texto_pantalla": "0 enfermos",
+   "enfasis": "0",
+   "visual": "Una ficha médica con tres casillas: termómetro, frasco y cama. Cada casilla se tacha con una X al nombrarla y la cama queda vacía. Ajolulu (pose 8, duda) mira la ficha",
+   "ambiente_lateral": "Estantes que se apagan uno a uno",
+   "camara": {
+    "movimiento": "acercar",
+    "plano": "plano medio"
+   },
+   "iluminacion": {
+    "descripcion": "Luz fría sobre la ficha",
+    "color": "#12B5C4",
+    "posicion": "arriba"
+   },
+   "transicion": "corte",
+   "sonido": "Tres trazos de marcador, uno por casilla",
+   "motor": "remotion"
+  },
+  {
+   "id": "e03",
+   "nombre": "La contradicción",
+   "inicio": 7.0,
+   "fin": 13.0,
+   "narracion": "Y aun así, la Organización Mundial de la Salud la puso en su lista de prioridades.",
+   "texto_pantalla": "En la lista\nde la OMS",
+   "enfasis": "OMS",
+   "visual": "Un pergamino baja con líneas de texto simuladas. La última línea se escribe sola: una X que brilla. Bip-9 (pose 7, sorpresa) la ilumina con su pantalla",
+   "ambiente_lateral": "Mapa del mundo de puntos, muy tenue",
+   "camara": {
+    "movimiento": "acercar",
+    "plano": "plano general corto"
+   },
+   "iluminacion": {
+    "descripcion": "Resplandor cian de la pantalla de Bip-9",
+    "color": "#12B5C4",
+    "posicion": "derecha"
+   },
+   "transicion": "barrido",
+   "sonido": "Papel que se desenrolla y pitido",
+   "motor": "remotion"
+  },
+  {
+   "id": "e04",
+   "nombre": "La duda de Tito",
+   "inicio": 13.0,
+   "fin": 15.6,
+   "narracion": "Espera… ¿entonces existe o no existe?",
+   "texto_pantalla": "¿Existe o no?",
+   "enfasis": "no",
+   "visual": "Tito (pose 8, pensando) entra desde la izquierda y mira a Ajolulu. Dos signos de interrogación giran sobre su cabeza",
+   "ambiente_lateral": "Burbujas detenidas en el aire",
+   "camara": {
+    "movimiento": "fija",
+    "plano": "plano medio"
+   },
+   "iluminacion": {
+    "descripcion": "Luz pareja y cálida",
+    "color": "#FFD23F",
+    "posicion": "izquierda"
+   },
+   "transicion": "corte",
+   "sonido": "La música se detiene de golpe",
+   "motor": "remotion"
+  },
+  {
+   "id": "e05",
+   "nombre": "La revelación",
+   "inicio": 15.6,
+   "fin": 22.6,
+   "narracion": "La equis es un espacio en blanco: un microbio que todavía no conocemos y que podría causar una epidemia.",
+   "texto_pantalla": "Un microbio\nsin conocer",
+   "enfasis": "sin conocer",
+   "visual": "La X se abre como una puerta y deja una silueta redonda punteada con un signo de interrogación. A su alrededor aparecen microbios de colores con nombre tapado; el del centro sigue vacío. Ajolulu (pose 6) lo señala",
+   "ambiente_lateral": "Fondo violeta con células que flotan despacio",
+   "camara": {
+    "movimiento": "acercar",
+    "plano": "primer plano de la silueta"
+   },
+   "iluminacion": {
+    "descripcion": "Halo violeta y amarillo desde el centro",
+    "color": "#8A5CF6",
+    "posicion": "centro"
+   },
+   "transicion": "destello",
+   "sonido": "Puerta que se abre y nota de misterio",
+   "motor": "remotion"
+  },
+  {
+   "id": "e06",
+   "nombre": "El para qué",
+   "inicio": 22.6,
+   "fin": 28.0,
+   "narracion": "¿Y para qué ponerle nombre a algo desconocido? Para prepararnos antes de que llegue.",
+   "texto_pantalla": "Prepararse antes",
+   "enfasis": "antes",
+   "visual": "El Profesor Pluma señala una línea de tiempo: a la derecha espera la silueta con el signo de interrogación; a la izquierda se levanta un escudo pieza por pieza antes de que ella avance",
+   "ambiente_lateral": "Biblioteca con libros que se ordenan solos",
+   "camara": {
+    "movimiento": "paneo-derecha",
+    "plano": "plano general corto"
+   },
+   "iluminacion": {
+    "descripcion": "Luz cálida de biblioteca",
+    "color": "#FFB45C",
+    "posicion": "izquierda"
+   },
+   "transicion": "barrido",
+   "sonido": "Piezas que encajan",
+   "motor": "remotion"
+  },
+  {
+   "id": "e07",
+   "nombre": "Las familias",
+   "inicio": 28.0,
+   "fin": 33.8,
+   "narracion": "Los científicos estudian las cerca de veinticinco familias de virus que ya nos infectan.",
+   "texto_pantalla": "≈25 familias\nde virus",
+   "enfasis": "25",
+   "visual": "Una cuadrícula de 25 casitas. En cada una se asoma un virus simpático de color distinto. Un contador sube hasta 25 y una lupa pasa por encima",
+   "ambiente_lateral": "Vecindario de noche con ventanas encendidas",
+   "camara": {
+    "movimiento": "alejar",
+    "plano": "plano general"
+   },
+   "iluminacion": {
+    "descripcion": "Ventanas amarillas sobre azul",
+    "color": "#FFD23F",
+    "posicion": "abajo"
+   },
+   "transicion": "corte",
+   "sonido": "Teclas suaves, una por casita",
+   "motor": "remotion"
+  },
+  {
+   "id": "e08",
+   "nombre": "La meta",
+   "inicio": 33.8,
+   "fin": 38.1,
+   "narracion": "Y tienen una meta: crear una vacuna en solo cien días.",
+   "texto_pantalla": "Meta: 100 días",
+   "enfasis": "100",
+   "visual": "Un calendario pasa sus hojas a toda velocidad y se detiene en 100. La hoja se transforma en un frasco con una curita. Bip-9 (pose 10, celebrando) sube los brazos",
+   "ambiente_lateral": "Estelas de velocidad hacia el centro",
+   "camara": {
+    "movimiento": "golpe",
+    "plano": "primer plano"
+   },
+   "iluminacion": {
+    "descripcion": "Destello turquesa",
+    "color": "#12B5C4",
+    "posicion": "centro"
+   },
+   "transicion": "destello",
+   "sonido": "Hojas rápidas y campana",
+   "motor": "remotion"
+  },
+  {
+   "id": "e09",
+   "nombre": "El alivio",
+   "inicio": 38.1,
+   "fin": 41.9,
+   "narracion": "Así que no es una alarma. Es un plan.",
+   "texto_pantalla": "No es alarma.\nEs un plan.",
+   "enfasis": "plan",
+   "visual": "Una luz roja de alarma gira, se detiene y se convierte en un bombillo amarillo encendido. Ajolulu (pose 9, salto) celebra con Tito",
+   "ambiente_lateral": "El laboratorio se enciende por completo",
+   "camara": {
+    "movimiento": "alejar",
+    "plano": "plano medio"
+   },
+   "iluminacion": {
+    "descripcion": "De rojo a amarillo cálido",
+    "color": "#FF5C7A",
+    "posicion": "arriba"
+   },
+   "transicion": "corte",
+   "sonido": "Sirena que se apaga y acorde alegre",
+   "motor": "remotion"
+  },
+  {
+   "id": "e10",
+   "nombre": "Cierre en bucle",
+   "inicio": 41.9,
+   "fin": 45.0,
+   "narracion": "Y tú, ¿qué nombre le pondrías?",
+   "texto_pantalla": "¿Qué nombre\nle pondrías?",
+   "enfasis": "nombre",
+   "visual": "La X amarilla vuelve al centro con una etiqueta en blanco. Ajolulu (pose 1, saludo) ofrece un marcador. La X late y enlaza con el primer fotograma",
+   "ambiente_lateral": "Laboratorio que se oscurece como al inicio",
+   "camara": {
+    "movimiento": "acercar",
+    "plano": "primer plano"
+   },
+   "iluminacion": {
+    "descripcion": "Foco amarillo que sale de la X",
+    "color": "#FFD23F",
+    "posicion": "centro"
+   },
+   "transicion": "corte",
+   "sonido": "Marcador que se destapa y golpe grave",
+   "motor": "remotion"
+  }
+ ]
+}
