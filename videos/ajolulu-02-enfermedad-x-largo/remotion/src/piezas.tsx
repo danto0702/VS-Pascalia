@@ -36,7 +36,7 @@ export const Mesa: React.FC<{ks?: number[]; tarjeta?: number; plato?: number; co
   const cx = covid === undefined ? 0 : xs[2] + (xs[5] - xs[2]) * covid;
   return (
     <g>
-      <rect width="1920" height="1080" fill={luz ?? '#4A2A6A'} opacity=".55" /><rect y="820" width="1920" height="260" fill="#2A1440" /><g transform="translate(960 0)"><path d="M0 0 V120" {...L} /><path d="M-110 190 Q-100 110 0 110 Q100 110 110 190 Z" fill={Y} {...L} /><path d="M-110 194 L-420 860 H420 L110 194 Z" fill="#FFF3C4" opacity={0.12 + brillo * 0.16} /></g>
+      <rect x="-200" y="-200" width="2320" height="1020" fill={luz ?? '#4A2A6A'} opacity=".55" /><rect x="-200" y="820" width="2320" height="460" fill="#2A1440" /><g transform="translate(960 0)"><path d="M0 -200 V120" {...L} /><path d="M-110 190 Q-100 110 0 110 Q100 110 110 190 Z" fill={Y} {...L} /><path d="M-110 194 L-420 860 H420 L110 194 Z" fill="#FFF3C4" opacity={0.12 + brillo * 0.16} /></g>
       {xs.map((x, i) => <Silla key={i} x={x} y={740} s={sx * 1.12} c={i === vac ? Y : '#B8743A'} />)}
       {xs.map((x, i) => i === vac || i === 5 ? null : <Virus key={i} x={x} y={540} r={88} c={COL[i]} i={i} k={ks ? ks[i] : 1} />)}
       {covid !== undefined ? <Virus x={cx} y={540 - Math.sin(covid * Math.PI) * 190} r={88} c={R} i={5} /> : null}
