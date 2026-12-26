@@ -1,0 +1,27 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:L;src:url(lilita-one-latin-400-normal.woff2)}
+*{margin:0}body{width:2000px;background:transparent}svg{display:block}
+text{font-family:L;text-anchor:middle}
+</style>
+<svg id=logo width=2000 height=1560 viewBox="0 0 2000 1560">
+ <defs>
+  <clipPath id=busto><path d="M0 0 H2000 V1040 H700 V900 H0 Z"/></clipPath>
+  <g id=palabra><g id=letras></g></g>
+ </defs>
+ <image href="../out/personajes/milo-nitido-01.png" x=425 y=30 width=1180 clip-path="url(#busto)"/>
+ <g id=capas></g>
+ <g transform="translate(1235 1452) rotate(-2)"><rect x=-560 y=-62 width=1120 height=124 rx=62 fill="#fff"/><rect x=-546 y=-48 width=1092 height=96 rx=48 fill="#2b1840"/><text y=22 font-size=64 letter-spacing=2 fill="#fff">¡Curiosidades con branquias!</text></g>
+</svg>
+<svg id=perfil width=1200 height=1200 viewBox="0 0 1200 1200">
+ <rect width=1200 height=1200 fill="#12b5c4"/><g id=rayos></g><circle cx=600 cy=610 r=470 fill="#3fd0dc"/>
+ <circle cx=235 cy=250 r=34 fill="#fff" opacity=.55 /><circle cx=985 cy=235 r=24 fill="#fff" opacity=.55 /><circle cx=300 cy=178 r=18 fill="#fff" opacity=.55 />
+ <image href="../out/personajes/milo-nitido-01.png" x=-32 y=185 width=1244 />
+</svg>
+<script>
+const t='Ajolulu',c=['#fff','#fff','#fff','#ffd23f','#ffd23f','#ffd23f','#ffd23f'],dy=[0,14,-6,10,-8,10,-4],g=[-5,3,-3,4,-3,3,5],NS='http://www.w3.org/2000/svg';
+document.fonts.load('100px L').then(()=>{const x=document.createElement('canvas').getContext('2d');x.font='560px L';const w=[...t].map(l=>x.measureText(l).width+14),W=w.reduce((a,b)=>a+b);
+ const capa=(dx,ddy,at)=>{let X=1000-W/2,s='';[...t].forEach((l,i)=>{const m=X+w[i]/2;s+=`<text transform="translate(${m+dx} ${1300+dy[i]+ddy}) rotate(${g[i]})" font-size="560" ${at(i)}>${l}</text>`;X+=w[i]});return s};
+ const r=(col,n)=>()=>`fill="${col}" stroke="${col}" stroke-width="${n}" stroke-linejoin="round"`;
+ document.getElementById('capas').innerHTML=capa(0,10,r('#fff',112))+capa(0,18,r('#2b1840',78))+capa(0,0,r('#2b1840',70))+capa(0,0,i=>`fill="${c[i]}"`);
+ let s='';for(let i=0;i<14;i++)s+=`<path d="M600 610 L520 -500 H680 Z" transform="rotate(${i*25.7} 600 610)" fill="#fff" opacity=".1"/>`;document.getElementById('rayos').innerHTML=s;document.title='listo '+W})
+</script>
