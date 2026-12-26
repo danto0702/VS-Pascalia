@@ -39,7 +39,7 @@ for t in tomas:
     if (t["voz"] == "Orus") != ("tinto" in QUE) and len(QUE) == 1 or (C / f"{t['id']}.wav").exists(): continue
     for k in range(5):
         e = pedir(t)
-        if not e: print(t["id"], "ok", t["escenas"], sum(len(x.split()) for x in t["textos"]), "palabras", flush=True); time.sleep(21); break
+        if not e: print(t["id"], "ok", t["escenas"], sum(len(x.split()) for x in t["textos"]), "palabras", flush=True); time.sleep(6); break
         m = re.search(r'"quotaId": "([^"]+)"', e); print(t["id"], "reintento", m.group(1) if m else e[:300].replace("\n", " "), flush=True)
         if m and "PerDay" in m.group(1): print("LIMITE DIARIO", re.findall(r'"quotaValue": "(\d+)"', e), flush=True); sys.exit(2)
         time.sleep(35)
