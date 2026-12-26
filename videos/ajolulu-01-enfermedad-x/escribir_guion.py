@@ -14,9 +14,9 @@ E = [
  ("La contradicción", 13.0, "Y aun así, la Organización Mundial de la Salud la puso en su lista de prioridades.", "En la lista\nde la OMS", "OMS",
   "Un pergamino baja con líneas de texto simuladas. La última línea se escribe sola: una X que brilla. Bip-9 (pose 7, sorpresa) la ilumina con su pantalla",
   "Mapa del mundo de puntos, muy tenue", ("acercar", "plano general corto"), ("Resplandor cian de la pantalla de Bip-9", T, "derecha"), "barrido", "Papel que se desenrolla y pitido"),
- ("La duda de Tito", 15.6, "Espera… ¿entonces existe o no existe?", "¿Existe o no?", "no",
-  "Tito (pose 8, pensando) entra desde la izquierda y mira a Ajolulu. Dos signos de interrogación giran sobre su cabeza",
-  "Burbujas detenidas en el aire", ("fija", "plano medio"), ("Luz pareja y cálida", Y, "izquierda"), "corte", "La música se detiene de golpe"),
+ ("La duda de Tinto", 15.6, "A ver… ¿entonces existe o no existe?", "¿Existe o no?", "no",
+  "Doña Clara (pose 10, escéptica) entra desde la izquierda con Tinto en la mano. La cámara se fija en Tinto: frunce el ceño, habla y suelta una bocanada de vapor con forma de signo de interrogación",
+  "Burbujas detenidas en el aire", ("fija", "primer plano de Tinto"), ("Luz pareja y cálida", Y, "izquierda"), "corte", "La música se detiene de golpe y sale un soplido de vapor"),
  ("La revelación", 22.6, "La equis es un espacio en blanco: un microbio que todavía no conocemos y que podría causar una epidemia.", "Un microbio\nsin conocer", "sin conocer",
   "La X se abre como una puerta y deja una silueta redonda punteada con un signo de interrogación. A su alrededor aparecen microbios de colores con nombre tapado; el del centro sigue vacío. Ajolulu (pose 6) lo señala",
   "Fondo violeta con células que flotan despacio", ("acercar", "primer plano de la silueta"), ("Halo violeta y amarillo desde el centro", "#8A5CF6", "centro"), "destello", "Puerta que se abre y nota de misterio"),
@@ -30,7 +30,7 @@ E = [
   "Un calendario pasa sus hojas a toda velocidad y se detiene en 100. La hoja se transforma en un frasco con una curita. Bip-9 (pose 10, celebrando) sube los brazos",
   "Estelas de velocidad hacia el centro", ("golpe", "primer plano"), ("Destello turquesa", T, "centro"), "destello", "Hojas rápidas y campana"),
  ("El alivio", 41.9, "Así que no es una alarma. Es un plan.", "No es alarma.\nEs un plan.", "plan",
-  "Una luz roja de alarma gira, se detiene y se convierte en un bombillo amarillo encendido. Ajolulu (pose 9, salto) celebra con Tito",
+  "Una luz roja de alarma gira, se detiene y se convierte en un bombillo amarillo encendido. Ajolulu (pose 9, salto) celebra junto a Doña Clara y Tinto, que se ríen (pose 9)",
   "El laboratorio se enciende por completo", ("alejar", "plano medio"), ("De rojo a amarillo cálido", R, "arriba"), "corte", "Sirena que se apaga y acorde alegre"),
  ("Cierre en bucle", 45.0, "Y tú, ¿qué nombre le pondrías?", "¿Qué nombre\nle pondrías?", "nombre",
   "La X amarilla vuelve al centro con una etiqueta en blanco. Ajolulu (pose 1, saludo) ofrece un marcador. La X late y enlaza con el primer fotograma",
@@ -40,7 +40,7 @@ esc, t0 = [], 0.0
 for i, (n, fin, nar, tx, enf, vis, amb, cam, luz, tr, son) in enumerate(E, 1):
     esc.append(dict(id=f"e{i:02d}", nombre=n, inicio=t0, fin=fin, narracion=nar, texto_pantalla=tx, enfasis=enf, visual=vis, ambiente_lateral=amb,
         camara=dict(movimiento=cam[0], plano=cam[1]), iluminacion=dict(descripcion=luz[0], color=luz[1], posicion=luz[2]), transicion=tr, sonido=son, motor="remotion")); t0 = fin
-g = dict(titulo="La enfermedad que nadie ha visto (y ya tiene nombre)", tema="Qué es la Enfermedad X", nicho="Curiosidades de ciencia", publico="Familias y jóvenes curiosos",
+g = dict(titulo="La enfermedad que nadie ha visto (y ya tiene nombre)", tema="Qué es la Enfermedad X", nicho="Curiosidades de ciencia", publico="Público general, jóvenes y adultos curiosos",
     objetivo="Que comenten un nombre y sigan el canal", plataformas=["tiktok", "instagram-reels", "youtube-shorts", "facebook-reels", "youtube"], duracion_s=45.0, fps=30,
     estilo=dict(fondo=N, fondo2="#0E6F86", acento=Y, texto="#FFFFFF", ambientacion="Laboratorio de Ajolulu, de noche misteriosa a luz cálida. Caricatura 2D con contorno negro y borde blanco de calcomanía"),
     miniatura=dict(texto="¿ENFERMEDAD X?", enfasis="x", concepto="Ajolulu asombrado (pose 7) en el centro, con una X amarilla gigante detrás, sobre fondo violeta oscuro", emocion="Asombro y curiosidad"),
@@ -48,13 +48,13 @@ g = dict(titulo="La enfermedad que nadie ha visto (y ya tiene nombre)", tema="Qu
 (A / "guion.json").write_text(json.dumps(g, ensure_ascii=False, indent=1) + "\n")
 f = lambda x: f"{x:g}".replace(".", ",")
 L = [f"# {g['titulo']}", "", f"**Canal:** Ajolulu, video 1 · **Tema:** {g['tema']} · **Público:** {g['publico']}  ", f"**Objetivo:** {g['objetivo']} · **Duración:** {f(45)} s · **Plataformas:** TikTok, Reels, Shorts, Facebook y YouTube  ",
- f"**Estilo:** {g['estilo']['ambientacion']}  ", "**Voz:** Ajolulu narra, rápido y entusiasta. Tito dice solo la escena e04. **Música:** misterio juguetón con pizzicatos que termina alegre", "", "## Escenas", ""]
+ f"**Estilo:** {g['estilo']['ambientacion']}  ", "**Voz:** Ajolulu narra, rápido y entusiasta. Tinto, seco y sarcástico, dice solo la escena e04. **Música:** misterio juguetón con pizzicatos que termina alegre", "", "## Escenas", ""]
 for x in esc:
     tx = x["texto_pantalla"].replace("\n", " / ")
-    L += [f"### {x['id']} · {x['nombre']} · {f(x['inicio'])} a {f(x['fin'])} s", f"- **Narración{' (Tito)' if x['id']=='e04' else ''}:** {x['narracion']}", f"- **Texto en pantalla:** {tx} (destacar «{x['enfasis']}»)", f"- **Visual en el centro:** {x['visual']}", f"- **Ambiente lateral:** {x['ambiente_lateral']}",
+    L += [f"### {x['id']} · {x['nombre']} · {f(x['inicio'])} a {f(x['fin'])} s", f"- **Narración{' (Tinto)' if x['id']=='e04' else ''}:** {x['narracion']}", f"- **Texto en pantalla:** {tx} (destacar «{x['enfasis']}»)", f"- **Visual en el centro:** {x['visual']}", f"- **Ambiente lateral:** {x['ambiente_lateral']}",
       f"- **Cámara:** {x['camara']['plano']}, {x['camara']['movimiento']}", f"- **Iluminación:** {x['iluminacion']['descripcion']}", f"- **Sonido:** {x['sonido']}", f"- **Transición:** {x['transicion']} · **Motor:** Remotion", ""]
 L += ["## Miniatura", f"**{g['miniatura']['texto']}** · {g['miniatura']['concepto']}", "", "## Títulos alternativos", "- ¿Sabías que existe la Enfermedad X?", "- La OMS le puso nombre a algo que nadie conoce", "- Enfermedad X: ¿existe o no existe?", "- 100 días para frenar una enfermedad desconocida", "",
  "## Descripción y hashtags", "La Enfermedad X no es una enfermedad que ya esté circulando: es el nombre que la OMS le dio a una posible amenaza que todavía no conocemos. Ajolulu te cuenta para qué sirve. ¿Qué nombre le pondrías tú?", "", "#Ajolulu #EnfermedadX #Curiosidades #Ciencia #SabíasQue", "",
  "## Fuentes", "- «Un microbio desconocido que podría causar una epidemia internacional grave» y su lugar en la lista: OMS, https://www.who.int/activities/prioritizing-diseases-for-research-and-development-in-emergency-contexts", "- Unas 25 familias de virus que infectan a las personas: CEPI, https://cepi.net/cepi-30-explained-vaccines-and-viral-families", "- Meta de una vacuna en 100 días: CEPI, https://cepi.net/100-days", "",
- "## Por confirmar", "- La OMS incluyó la Enfermedad X en 2018 y desde 2022 revisa su lista. Por eso el guion dice «la puso» y no «está». Revisar la página de la OMS antes de publicar.", "- Los 100 días son una meta, no algo ya logrado: no cambiar esa palabra.", ""]
+ "## Por confirmar", "- Al subirlo, elegir «No es contenido para niños»: el tema, el lenguaje y el humor van dirigidos a público general.", "- La OMS incluyó la Enfermedad X en 2018 y desde 2022 revisa su lista. Por eso el guion dice «la puso» y no «está». Revisar la página de la OMS antes de publicar.", "- Los 100 días son una meta, no algo ya logrado: no cambiar esa palabra.", ""]
 (A / "guion.md").write_text("\n".join(L))

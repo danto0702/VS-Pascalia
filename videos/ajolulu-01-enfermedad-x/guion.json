@@ -2,7 +2,7 @@
  "titulo": "La enfermedad que nadie ha visto (y ya tiene nombre)",
  "tema": "Qué es la Enfermedad X",
  "nicho": "Curiosidades de ciencia",
- "publico": "Familias y jóvenes curiosos",
+ "publico": "Público general, jóvenes y adultos curiosos",
  "objetivo": "Que comenten un nombre y sigan el canal",
  "plataformas": [
   "tiktok",
@@ -99,17 +99,17 @@
   },
   {
    "id": "e04",
-   "nombre": "La duda de Tito",
+   "nombre": "La duda de Tinto",
    "inicio": 13.0,
    "fin": 15.6,
-   "narracion": "Espera… ¿entonces existe o no existe?",
+   "narracion": "A ver… ¿entonces existe o no existe?",
    "texto_pantalla": "¿Existe o no?",
    "enfasis": "no",
-   "visual": "Tito (pose 8, pensando) entra desde la izquierda y mira a Ajolulu. Dos signos de interrogación giran sobre su cabeza",
+   "visual": "Doña Clara (pose 10, escéptica) entra desde la izquierda con Tinto en la mano. La cámara se fija en Tinto: frunce el ceño, habla y suelta una bocanada de vapor con forma de signo de interrogación",
    "ambiente_lateral": "Burbujas detenidas en el aire",
    "camara": {
     "movimiento": "fija",
-    "plano": "plano medio"
+    "plano": "primer plano de Tinto"
    },
    "iluminacion": {
     "descripcion": "Luz pareja y cálida",
@@ -117,7 +117,7 @@
     "posicion": "izquierda"
    },
    "transicion": "corte",
-   "sonido": "La música se detiene de golpe",
+   "sonido": "La música se detiene de golpe y sale un soplido de vapor",
    "motor": "remotion"
   },
   {
@@ -220,7 +220,7 @@
    "narracion": "Así que no es una alarma. Es un plan.",
    "texto_pantalla": "No es alarma.\nEs un plan.",
    "enfasis": "plan",
-   "visual": "Una luz roja de alarma gira, se detiene y se convierte en un bombillo amarillo encendido. Ajolulu (pose 9, salto) celebra con Tito",
+   "visual": "Una luz roja de alarma gira, se detiene y se convierte en un bombillo amarillo encendido. Ajolulu (pose 9, salto) celebra junto a Doña Clara y Tinto, que se ríen (pose 9)",
    "ambiente_lateral": "El laboratorio se enciende por completo",
    "camara": {
     "movimiento": "alejar",

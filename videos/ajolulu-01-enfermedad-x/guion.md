@@ -1,9 +1,9 @@
 # La enfermedad que nadie ha visto (y ya tiene nombre)
 
-**Canal:** Ajolulu, video 1 · **Tema:** Qué es la Enfermedad X · **Público:** Familias y jóvenes curiosos  
+**Canal:** Ajolulu, video 1 · **Tema:** Qué es la Enfermedad X · **Público:** Público general, jóvenes y adultos curiosos  
 **Objetivo:** Que comenten un nombre y sigan el canal · **Duración:** 45 s · **Plataformas:** TikTok, Reels, Shorts, Facebook y YouTube  
 **Estilo:** Laboratorio de Ajolulu, de noche misteriosa a luz cálida. Caricatura 2D con contorno negro y borde blanco de calcomanía  
-**Voz:** Ajolulu narra, rápido y entusiasta. Tito dice solo la escena e04. **Música:** misterio juguetón con pizzicatos que termina alegre
+**Voz:** Ajolulu narra, rápido y entusiasta. Tinto, seco y sarcástico, dice solo la escena e04. **Música:** misterio juguetón con pizzicatos que termina alegre
 
 ## Escenas
 
@@ -37,14 +37,14 @@
 - **Sonido:** Papel que se desenrolla y pitido
 - **Transición:** barrido · **Motor:** Remotion
 
-### e04 · La duda de Tito · 13 a 15,6 s
-- **Narración (Tito):** Espera… ¿entonces existe o no existe?
+### e04 · La duda de Tinto · 13 a 15,6 s
+- **Narración (Tinto):** A ver… ¿entonces existe o no existe?
 - **Texto en pantalla:** ¿Existe o no? (destacar «no»)
-- **Visual en el centro:** Tito (pose 8, pensando) entra desde la izquierda y mira a Ajolulu. Dos signos de interrogación giran sobre su cabeza
+- **Visual en el centro:** Doña Clara (pose 10, escéptica) entra desde la izquierda con Tinto en la mano. La cámara se fija en Tinto: frunce el ceño, habla y suelta una bocanada de vapor con forma de signo de interrogación
 - **Ambiente lateral:** Burbujas detenidas en el aire
-- **Cámara:** plano medio, fija
+- **Cámara:** primer plano de Tinto, fija
 - **Iluminación:** Luz pareja y cálida
-- **Sonido:** La música se detiene de golpe
+- **Sonido:** La música se detiene de golpe y sale un soplido de vapor
 - **Transición:** corte · **Motor:** Remotion
 
 ### e05 · La revelación · 15,6 a 22,6 s
@@ -90,7 +90,7 @@
 ### e09 · El alivio · 38,1 a 41,9 s
 - **Narración:** Así que no es una alarma. Es un plan.
 - **Texto en pantalla:** No es alarma. / Es un plan. (destacar «plan»)
-- **Visual en el centro:** Una luz roja de alarma gira, se detiene y se convierte en un bombillo amarillo encendido. Ajolulu (pose 9, salto) celebra con Tito
+- **Visual en el centro:** Una luz roja de alarma gira, se detiene y se convierte en un bombillo amarillo encendido. Ajolulu (pose 9, salto) celebra junto a Doña Clara y Tinto, que se ríen (pose 9)
 - **Ambiente lateral:** El laboratorio se enciende por completo
 - **Cámara:** plano medio, alejar
 - **Iluminación:** De rojo a amarillo cálido
@@ -127,5 +127,6 @@ La Enfermedad X no es una enfermedad que ya esté circulando: es el nombre que l
 - Meta de una vacuna en 100 días: CEPI, https://cepi.net/100-days
 
 ## Por confirmar
+- Al subirlo, elegir «No es contenido para niños»: el tema, el lenguaje y el humor van dirigidos a público general.
 - La OMS incluyó la Enfermedad X en 2018 y desde 2022 revisa su lista. Por eso el guion dice «la puso» y no «está». Revisar la página de la OMS antes de publicar.
 - Los 100 días son una meta, no algo ya logrado: no cambiar esa palabra.
