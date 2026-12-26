@@ -1,0 +1,783 @@
+1
+00:00:00,000 --> 00:00:02,822
+Hay una enfermedad que no tiene síntomas conocidos.
+
+2
+00:00:02,822 --> 00:00:03,596
+No tiene cura.
+
+3
+00:00:03,596 --> 00:00:05,257
+Y no tiene ni un solo enfermo.
+
+4
+00:00:05,257 --> 00:00:09,130
+Aun así, la Organización Mundial de la Salud la puso en la misma lista
+
+5
+00:00:09,130 --> 00:00:09,849
+que el ébola.
+
+6
+00:00:10,199 --> 00:00:10,686
+A ver.
+
+7
+00:00:10,686 --> 00:00:14,583
+¿Le tienen miedo a una enfermedad que no existe?
+
+8
+00:00:14,932 --> 00:00:15,969
+Suena absurdo, Tinto.
+
+9
+00:00:15,969 --> 00:00:19,473
+Pero cuando termine este video vas a pensar que es una de las ideas más
+
+10
+00:00:19,473 --> 00:00:20,854
+inteligentes de la medicina.
+
+11
+00:00:20,854 --> 00:00:24,309
+Vamos a ver de dónde sale, dónde podría estar escondida, el día en que
+
+12
+00:00:24,309 --> 00:00:27,517
+creyeron haberla encontrado, y el plan para ganarle en cien días.
+
+13
+00:00:27,867 --> 00:00:29,295
+Empecemos por la lista.
+
+14
+00:00:29,295 --> 00:00:33,517
+En el mundo hay muchísimos microbios, y no hay dinero ni científicos
+
+15
+00:00:33,517 --> 00:00:35,504
+para estudiarlos todos a la vez.
+
+16
+00:00:35,504 --> 00:00:36,994
+Así que la OMS preguntó:
+
+17
+00:00:36,994 --> 00:00:40,843
+¿cuáles podrían causar una gran emergencia y todavía no tienen
+
+18
+00:00:40,843 --> 00:00:43,016
+suficientes vacunas o tratamientos?
+
+19
+00:00:43,366 --> 00:00:48,006
+En la lista de dos mil dieciocho había nombres conocidos:
+
+20
+00:00:48,006 --> 00:00:50,935
+ébola, zika, fiebre de Lassa, nipah.
+
+21
+00:00:50,935 --> 00:00:53,458
+Y al final, una línea muy rara:
+
+22
+00:00:53,458 --> 00:00:54,517
+Enfermedad X.
+
+23
+00:00:54,866 --> 00:00:56,850
+Se les olvidó escribir el nombre.
+
+24
+00:00:57,200 --> 00:00:57,472
+¡No!
+
+25
+00:00:57,472 --> 00:00:59,723
+La dejaron en blanco a propósito.
+
+26
+00:00:59,723 --> 00:01:01,360
+La equis significa esto:
+
+27
+00:01:01,360 --> 00:01:05,929
+una epidemia internacional grave causada por un microbio que hoy no
+
+28
+00:01:05,929 --> 00:01:08,317
+sabemos que enferma a las personas.
+
+29
+00:01:08,667 --> 00:01:12,615
+Es como la silla vacía que dejas en la mesa por si llega un invitado
+
+30
+00:01:12,615 --> 00:01:13,137
+sorpresa.
+
+31
+00:01:13,137 --> 00:01:15,401
+No sabes quién es, ni a qué hora llega.
+
+32
+00:01:15,401 --> 00:01:19,350
+Pero ya tiene plato, y tú ya sabes qué hacer cuando suene el timbre.
+
+33
+00:01:19,700 --> 00:01:21,650
+Qué invitado tan maleducado.
+
+34
+00:01:22,000 --> 00:01:22,741
+Y llegó uno.
+
+35
+00:01:22,741 --> 00:01:27,129
+A finales de dos mil diecinueve apareció un virus que nadie había visto
+
+36
+00:01:27,129 --> 00:01:27,809
+en humanos.
+
+37
+00:01:27,809 --> 00:01:29,231
+Primero no tuvo nombre.
+
+38
+00:01:29,231 --> 00:01:31,518
+Después lo llamamos covid diecinueve.
+
+39
+00:01:31,518 --> 00:01:35,783
+Encajaba con la descripción que se había escrito casi dos años antes.
+
+40
+00:01:36,132 --> 00:01:39,716
+Entonces el covid pasó a la lista con su propio nombre.
+
+41
+00:01:39,716 --> 00:01:40,498
+¿Y la equis?
+
+42
+00:01:40,498 --> 00:01:42,518
+La equis volvió a quedar vacía.
+
+43
+00:01:42,518 --> 00:01:44,017
+Esperando al siguiente.
+
+44
+00:01:44,367 --> 00:01:45,402
+Segunda pregunta:
+
+45
+00:01:45,402 --> 00:01:46,498
+¿de dónde saldría?
+
+46
+00:01:46,498 --> 00:01:50,031
+No podemos saberlo con certeza, pero hay una pista enorme.
+
+47
+00:01:50,031 --> 00:01:54,234
+Cerca del setenta por ciento de las enfermedades nuevas vienen de los
+
+48
+00:01:54,234 --> 00:01:54,783
+animales.
+
+49
+00:01:55,132 --> 00:01:59,357
+Se calcula que en los mamíferos y las aves hay un millón setecientos
+
+50
+00:01:59,357 --> 00:02:02,028
+mil virus que todavía no hemos descubierto.
+
+51
+00:02:02,028 --> 00:02:06,253
+Y que más de seiscientos mil tendrían la capacidad de infectar a una
+
+52
+00:02:06,253 --> 00:02:06,750
+persona.
+
+53
+00:02:07,099 --> 00:02:09,016
+Me acabo de enfriar del susto.
+
+54
+00:02:09,366 --> 00:02:09,923
+Tranquilo.
+
+55
+00:02:09,923 --> 00:02:11,816
+Poder no es lo mismo que lograrlo.
+
+56
+00:02:11,816 --> 00:02:15,490
+Para causar una pandemia, un virus tiene que pasar varias pruebas:
+
+57
+00:02:15,490 --> 00:02:19,275
+llegar hasta una persona, entrar en sus células, multiplicarse y, lo
+
+58
+00:02:19,275 --> 00:02:21,780
+más difícil, contagiar a otras con facilidad.
+
+59
+00:02:21,780 --> 00:02:23,616
+La mayoría se queda en el camino.
+
+60
+00:02:23,967 --> 00:02:24,924
+Un ejemplo real.
+
+61
+00:02:24,924 --> 00:02:27,317
+Malasia, mil novecientos noventa y ocho.
+
+62
+00:02:27,317 --> 00:02:30,667
+Varios criadores de cerdos enferman de algo desconocido.
+
+63
+00:02:30,667 --> 00:02:34,855
+El origen era un virus que vive en unos murciélagos que comen fruta, y
+
+64
+00:02:34,855 --> 00:02:36,650
+a ellos no parece enfermarlos.
+
+65
+00:02:37,000 --> 00:02:41,204
+De los murciélagos pasó a los cerdos, y de los cerdos a las personas.
+
+66
+00:02:41,204 --> 00:02:42,361
+Hoy se llama nipah.
+
+67
+00:02:42,361 --> 00:02:46,687
+Según el brote, muere entre el cuarenta y el setenta y cinco por ciento
+
+68
+00:02:46,687 --> 00:02:47,662
+de los enfermos.
+
+69
+00:02:47,662 --> 00:02:49,917
+Y todavía no hay una vacuna aprobada.
+
+70
+00:02:50,266 --> 00:02:52,650
+Entonces la culpa es del murciélago.
+
+71
+00:02:53,000 --> 00:02:53,537
+Tampoco.
+
+72
+00:02:53,537 --> 00:02:57,232
+Los murciélagos polinizan plantas y controlan insectos.
+
+73
+00:02:57,232 --> 00:03:01,935
+El riesgo crece cuando talamos bosques, criamos animales amontonados y
+
+74
+00:03:01,935 --> 00:03:04,353
+los ponemos a todos demasiado cerca.
+
+75
+00:03:04,353 --> 00:03:06,906
+A la puerta no la tumbó el murciélago.
+
+76
+00:03:06,906 --> 00:03:08,250
+La abrimos nosotros.
+
+77
+00:03:08,599 --> 00:03:11,638
+Ahora viene mi historia favorita.
+
+78
+00:03:11,638 --> 00:03:17,806
+Diciembre de dos mil veinticuatro, República Democrática del Congo.
+
+79
+00:03:17,806 --> 00:03:24,343
+En una región llamada Panzi, muchas personas enferman con fiebre, tos y
+
+80
+00:03:24,343 --> 00:03:26,644
+dificultad para respirar.
+
+81
+00:03:26,644 --> 00:03:29,682
+Decenas mueren, sobre todo niños.
+
+82
+00:03:30,032 --> 00:03:31,584
+Nadie sabe qué es.
+
+83
+00:03:31,584 --> 00:03:37,615
+El lugar queda lejos, los caminos son malos y es temporada de lluvias.
+
+84
+00:03:37,615 --> 00:03:41,493
+En las noticias del mundo aparece un titular:
+
+85
+00:03:41,493 --> 00:03:43,217
+¿es la Enfermedad X?
+
+86
+00:03:43,567 --> 00:03:49,113
+Los equipos llegan, toman muestras y las llevan al laboratorio.
+
+87
+00:03:49,113 --> 00:03:54,835
+Y el misterio se resuelve como en una buena novela de detectives:
+
+88
+00:03:54,835 --> 00:03:56,860
+el culpable no era uno.
+
+89
+00:03:56,860 --> 00:03:57,917
+Eran varios.
+
+90
+00:03:58,266 --> 00:04:04,055
+Era malaria, junto con virus respiratorios comunes, en una población
+
+91
+00:04:04,055 --> 00:04:06,012
+con desnutrición grave.
+
+92
+00:04:06,012 --> 00:04:10,950
+Tres enemigos que ya conocíamos, atacando al mismo tiempo.
+
+93
+00:04:11,300 --> 00:04:13,383
+Entonces fue una falsa alarma.
+
+94
+00:04:13,733 --> 00:04:15,552
+No era la Enfermedad X.
+
+95
+00:04:15,552 --> 00:04:17,609
+Pero la tragedia fue real.
+
+96
+00:04:17,609 --> 00:04:20,615
+Y nos deja una lección muy importante:
+
+97
+00:04:20,615 --> 00:04:23,542
+a veces no hace falta un virus nuevo.
+
+98
+00:04:23,542 --> 00:04:28,684
+Basta con que lo conocido llegue a donde faltan comida, caminos y
+
+99
+00:04:28,684 --> 00:04:29,316
+médicos.
+
+100
+00:04:29,666 --> 00:04:30,219
+Muy bien.
+
+101
+00:04:30,219 --> 00:04:32,981
+¿Y cómo te preparas para algo que no conoces?
+
+102
+00:04:32,981 --> 00:04:34,025
+Parece imposible.
+
+103
+00:04:34,025 --> 00:04:36,603
+Pero los científicos encontraron un truco:
+
+104
+00:04:36,603 --> 00:04:38,260
+no estudies al desconocido.
+
+105
+00:04:38,260 --> 00:04:39,549
+Estudia a su familia.
+
+106
+00:04:39,899 --> 00:04:43,824
+Conocemos cerca de doscientos sesenta virus que infectan a los humanos.
+
+107
+00:04:43,824 --> 00:04:46,091
+Y pertenecen a unas veinticinco familias.
+
+108
+00:04:46,091 --> 00:04:47,473
+Los parientes se parecen:
+
+109
+00:04:47,473 --> 00:04:49,850
+tienen formas parecidas y trucos parecidos.
+
+110
+00:04:50,199 --> 00:04:51,648
+Y es un trabajo gigante.
+
+111
+00:04:51,648 --> 00:04:55,632
+Para actualizar sus prioridades, la OMS reunió a más de doscientos
+
+112
+00:04:55,632 --> 00:04:59,677
+científicos de más de cincuenta países, y revisaron mil seiscientos
+
+113
+00:04:59,677 --> 00:05:01,246
+cincuenta y dos microbios.
+
+114
+00:05:01,246 --> 00:05:05,291
+La idea es elegir a uno que represente a cada familia, estudiarlo a
+
+115
+00:05:05,291 --> 00:05:09,517
+fondo y usarlo como mapa si algún día aparece un pariente desconocido.
+
+116
+00:05:09,867 --> 00:05:11,547
+Como mis primos.
+
+117
+00:05:11,547 --> 00:05:13,017
+Todos amargos.
+
+118
+00:05:13,367 --> 00:05:14,311
+¡Parecidísimos!
+
+119
+00:05:14,311 --> 00:05:16,262
+Y el truco ya funcionó una vez.
+
+120
+00:05:16,262 --> 00:05:20,732
+Antes de la pandemia, en Oxford estaban probando una vacuna contra otro
+
+121
+00:05:20,732 --> 00:05:22,054
+coronavirus, el mers.
+
+122
+00:05:22,054 --> 00:05:25,390
+Cuando apareció su primo nuevo, no empezaron de cero.
+
+123
+00:05:25,390 --> 00:05:26,650
+Cambiaron una pieza.
+
+124
+00:05:27,000 --> 00:05:31,420
+Por eso el mundo tuvo vacunas autorizadas trescientos veintiséis días
+
+125
+00:05:31,420 --> 00:05:34,495
+después de conocer el código genético del virus.
+
+126
+00:05:34,495 --> 00:05:35,520
+Menos de un año.
+
+127
+00:05:35,520 --> 00:05:38,082
+Antes, lo normal era tardar muchos años.
+
+128
+00:05:38,432 --> 00:05:41,382
+¿Y por qué quieren hacerlo más rápido?
+
+129
+00:05:41,733 --> 00:05:45,913
+Porque en esos trescientos veintiséis días murieron más de un millón y
+
+130
+00:05:45,913 --> 00:05:46,988
+medio de personas.
+
+131
+00:05:46,988 --> 00:05:48,122
+Cada semana cuenta.
+
+132
+00:05:48,122 --> 00:05:49,735
+Así que hay una nueva meta:
+
+133
+00:05:49,735 --> 00:05:50,332
+cien días.
+
+134
+00:05:50,332 --> 00:05:54,512
+Cien, desde que se identifica la amenaza hasta tener una vacuna segura
+
+135
+00:05:54,512 --> 00:05:55,050
+y eficaz.
+
+136
+00:05:55,399 --> 00:05:59,238
+Un estudio calculó que, si esa meta se hubiera cumplido con el covid,
+
+137
+00:05:59,238 --> 00:06:02,298
+se habrían podido salvar más de ocho millones de vidas.
+
+138
+00:06:02,298 --> 00:06:04,189
+Es una estimación, no una certeza.
+
+139
+00:06:04,189 --> 00:06:07,582
+Pero imagina ocho millones de sillas que no quedarían vacías.
+
+140
+00:06:07,932 --> 00:06:08,727
+¿Cómo se logra?
+
+141
+00:06:08,727 --> 00:06:08,939
+Uno:
+
+142
+00:06:08,939 --> 00:06:12,172
+preparar desde ya prototipos de vacunas para las familias más
+
+143
+00:06:12,172 --> 00:06:12,754
+peligrosas.
+
+144
+00:06:12,754 --> 00:06:16,516
+Como tener la masa de la pizza lista y poner los ingredientes al final.
+
+145
+00:06:16,867 --> 00:06:17,079
+Dos:
+
+146
+00:06:17,079 --> 00:06:17,877
+detectar antes.
+
+147
+00:06:17,877 --> 00:06:21,545
+En varios países ya se buscan virus en las aguas residuales, porque a
+
+148
+00:06:21,545 --> 00:06:24,416
+veces la alcantarilla se entera antes que el hospital.
+
+149
+00:06:24,766 --> 00:06:28,182
+Hay cosas que una taza prefiere no saber.
+
+150
+00:06:28,533 --> 00:06:28,968
+Y tres:
+
+151
+00:06:28,968 --> 00:06:30,149
+que llegue a todos.
+
+152
+00:06:30,149 --> 00:06:34,438
+Una vacuna que solo tienen algunos países deja la puerta abierta para
+
+153
+00:06:34,438 --> 00:06:34,998
+el resto.
+
+154
+00:06:34,998 --> 00:06:35,557
+Pero ojo:
+
+155
+00:06:35,557 --> 00:06:39,038
+el objetivo de los cien días todavía no se ha alcanzado.
+
+156
+00:06:39,038 --> 00:06:43,141
+Es un plan en construcción, y necesita dinero, fábricas y acuerdos
+
+157
+00:06:43,141 --> 00:06:43,950
+entre países.
+
+158
+00:06:44,300 --> 00:06:46,735
+Entonces, ¿qué pasaría si llegara mañana?
+
+159
+00:06:46,735 --> 00:06:48,220
+No arrancaríamos de cero.
+
+160
+00:06:48,220 --> 00:06:52,201
+En dos mil tres, un coronavirus nuevo, el sars, llegó a veintinueve
+
+161
+00:06:52,201 --> 00:06:52,617
+países.
+
+162
+00:06:52,617 --> 00:06:55,350
+Y se logró contener ese mismo año, sin vacuna.
+
+163
+00:06:55,699 --> 00:06:56,238
+¿Con qué?
+
+164
+00:06:56,238 --> 00:06:58,031
+Con cosas sencillas y rápidas:
+
+165
+00:06:58,031 --> 00:07:02,276
+encontrar a los enfermos, aislarlos, avisar a sus contactos y compartir
+
+166
+00:07:02,276 --> 00:07:03,173
+la información.
+
+167
+00:07:03,173 --> 00:07:06,342
+No fue fácil, y murieron más de setecientas personas.
+
+168
+00:07:06,342 --> 00:07:07,478
+Pero demostró algo:
+
+169
+00:07:07,478 --> 00:07:11,364
+antes de que exista una vacuna, la primera defensa es enterarse a
+
+170
+00:07:11,364 --> 00:07:11,783
+tiempo.
+
+171
+00:07:12,132 --> 00:07:13,624
+¿Y yo qué hago?
+
+172
+00:07:13,624 --> 00:07:14,916
+Soy una taza.
+
+173
+00:07:15,266 --> 00:07:17,336
+Tú, tener agua caliente y buen humor.
+
+174
+00:07:17,336 --> 00:07:19,518
+Los demás, lo de siempre, que funciona:
+
+175
+00:07:19,518 --> 00:07:23,434
+lavarnos las manos, tener las vacunas al día, ventilar, y quedarnos en
+
+176
+00:07:23,434 --> 00:07:24,833
+casa si estamos enfermos.
+
+177
+00:07:24,833 --> 00:07:25,392
+Y una más:
+
+178
+00:07:25,392 --> 00:07:28,916
+antes de reenviar una noticia alarmante, revisar quién la dice.
+
+179
+00:07:29,266 --> 00:07:30,751
+Volvamos al comienzo.
+
+180
+00:07:30,751 --> 00:07:34,497
+Una enfermedad sin síntomas, sin cura y sin enfermos.
+
+181
+00:07:34,497 --> 00:07:37,183
+¿Le tienen miedo a algo que no existe?
+
+182
+00:07:37,533 --> 00:07:37,774
+No.
+
+183
+00:07:37,774 --> 00:07:42,849
+Le están guardando el puesto para que no nos tome por sorpresa.
+
+184
+00:07:43,199 --> 00:07:43,540
+¡Eso!
+
+185
+00:07:43,540 --> 00:07:46,878
+La Enfermedad X no es una profecía ni una alarma.
+
+186
+00:07:46,878 --> 00:07:51,306
+Es una pregunta que nos hacemos hoy, con calma, para no tener que
+
+187
+00:07:51,306 --> 00:07:53,349
+responderla mañana, corriendo.
+
+188
+00:07:53,699 --> 00:07:54,824
+Ahora te toca a ti.
+
+189
+00:07:54,824 --> 00:07:58,728
+Si mañana descubrieras un microbio nuevo, ¿qué nombre le pondrías?
+
+190
+00:07:58,728 --> 00:07:59,320
+Una pista:
+
+191
+00:07:59,320 --> 00:08:03,520
+al ébola le pusieron el nombre de un río para no marcar para siempre al
+
+192
+00:08:03,520 --> 00:08:04,822
+pueblo donde apareció.
+
+193
+00:08:04,822 --> 00:08:08,016
+Así que piénsalo bien, y escríbelo en los comentarios.
+
+194
+00:08:08,367 --> 00:08:12,246
+Y si te gustan las curiosidades con branquias, suscríbete.
+
+195
+00:08:12,246 --> 00:08:13,250
+Yo soy Ajolulu.
+
+196
+00:08:13,600 --> 00:08:15,549
+Y yo sigo sin azúcar.

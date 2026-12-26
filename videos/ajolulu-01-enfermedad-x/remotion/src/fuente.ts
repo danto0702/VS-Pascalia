@@ -9,5 +9,6 @@ new FontFace(FUENTE, `url(${latin})`, {weight: '100 800'})
   .load()
   .then((f) => {
     document.fonts.add(f);
-    continueRender(espera);
+    // Dos fotogramas de margen: sin ellos la primera captura puede salir con otra letra.
+    requestAnimationFrame(() => requestAnimationFrame(() => continueRender(espera)));
   });
