@@ -27,7 +27,8 @@ for t in tomas:
 # el capitulo de Panzi va escena por escena: Google corta la toma larga
 tomas = [y for t in tomas for y in ([{**t, "id": t["id"] + "abcdefgh"[i], "escenas": [e], "textos": [x]} for i, (e, x) in enumerate(zip(t["escenas"], t["textos"]))] if t["cap"] == 3 else [t])]
 # escenas regrabadas: sustituyen a la version de su toma original
-REGRABAR = {11: "Entonces el covid pasó a la lista con su propio nombre. ¿Y la equis? La equis volvió a quedar vacía… Esperando… al siguiente."}
+REGRABAR = {11: "Entonces el covid pasó a la lista con su propio nombre. ¿Y la equis? La equis volvió a quedar vacía… Esperando… al siguiente.",
+ 38: "Y tres: que llegue a todos. Una vacuna que solo tienen algunos países deja la puerta abierta para el resto. Pero ojo: la meta, la meta de los cien días, todavía no se ha alcanzado. Es un plan en construcción, y necesita dinero, fábricas y acuerdos entre países."}
 tomas += [dict(voz="Puck", modelo="gemini-3.1-flash-tts-preview", estilo=AJ, cap=99, escenas=[e], textos=[x], id=f"r{e}") for e, x in REGRABAR.items()]
 (C / "tomas.json").write_text(json.dumps(tomas, ensure_ascii=False, indent=1))
 def pedir(t):
