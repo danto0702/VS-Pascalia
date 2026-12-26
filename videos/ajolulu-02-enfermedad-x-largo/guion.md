@@ -249,7 +249,7 @@ Hay cosas que una taza prefiere no saber.
 > **Se ve:** Tinto mira de reojo la tubería, asqueado.
 
 **38. Ajolulu** (6:20)  
-Y tres: que llegue a todos. Una vacuna que solo tienen algunos países deja la puerta abierta para el resto. Pero ojo: la meta de los cien días todavía no se ha alcanzado. Es un plan en construcción, y necesita dinero, fábricas y acuerdos entre países.
+Y tres: que llegue a todos. Una vacuna que solo tienen algunos países deja la puerta abierta para el resto. Pero ojo: el objetivo de los cien días todavía no se ha alcanzado. Es un plan en construcción, y necesita dinero, fábricas y acuerdos entre países.
 
 > **Se ve:** Un globo terráqueo con muchas puertas. Se cierran unas y otras siguen abiertas. Un cartel dice: en obra.  
 > **En pantalla:** 3. Para todos

@@ -50,7 +50,7 @@ CAP = [
  (A, "¿Cómo se logra? Uno: preparar desde ya prototipos de vacunas para las familias más peligrosas. Como tener la masa de la pizza lista y poner los ingredientes al final.", "Bip-9 con gorro de chef amasa. Encima caen piezas de vacuna como ingredientes", "1. Prototipos listos"),
  (A, "Dos: detectar antes. En varios países ya se buscan virus en las aguas residuales, porque a veces la alcantarilla se entera antes que el hospital.", "Corte de una ciudad: bajo la calle, un robotito con lupa revisa una tubería", "2. Detectar antes"),
  (T, "Hay cosas que una taza prefiere no saber.", "Tinto mira de reojo la tubería, asqueado", ""),
- (A, "Y tres: que llegue a todos. Una vacuna que solo tienen algunos países deja la puerta abierta para el resto. Pero ojo: la meta de los cien días todavía no se ha alcanzado. Es un plan en construcción, y necesita dinero, fábricas y acuerdos entre países.", "Un globo terráqueo con muchas puertas. Se cierran unas y otras siguen abiertas. Un cartel dice: en obra", "3. Para todos"),
+ (A, "Y tres: que llegue a todos. Una vacuna que solo tienen algunos países deja la puerta abierta para el resto. Pero ojo: el objetivo de los cien días todavía no se ha alcanzado. Es un plan en construcción, y necesita dinero, fábricas y acuerdos entre países.", "Un globo terráqueo con muchas puertas. Se cierran unas y otras siguen abiertas. Un cartel dice: en obra", "3. Para todos"),
 ]),
 ("¿Y si llega mañana?", [
  (A, "Entonces, ¿qué pasaría si llegara mañana? No arrancaríamos de cero. En dos mil tres, un coronavirus nuevo, el sars, llegó a veintinueve países. Y se logró contener ese mismo año, sin vacuna.", "Mapa con 29 puntos rojos que se apagan uno a uno en un calendario de 2003", "SARS: contenido en 2003"),
