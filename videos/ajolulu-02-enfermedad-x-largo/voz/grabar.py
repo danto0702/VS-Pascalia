@@ -24,6 +24,11 @@ na = nt = 0
 for t in tomas:
     if t["voz"] == "Orus": nt += 1; t["id"] = f"t{nt}"
     else: na += 1; t["id"] = f"a{na:02d}"
+# el capitulo de Panzi va escena por escena: Google corta la toma larga
+tomas = [y for t in tomas for y in ([{**t, "id": t["id"] + "abcdefgh"[i], "escenas": [e], "textos": [x]} for i, (e, x) in enumerate(zip(t["escenas"], t["textos"]))] if t["cap"] == 3 else [t])]
+# escenas regrabadas: sustituyen a la version de su toma original
+REGRABAR = {11: "Entonces el covid pasó a la lista con su propio nombre. ¿Y la equis? La equis volvió a quedar vacía… Esperando… al siguiente."}
+tomas += [dict(voz="Puck", modelo="gemini-3.1-flash-tts-preview", estilo=AJ, cap=99, escenas=[e], textos=[x], id=f"r{e}") for e, x in REGRABAR.items()]
 (C / "tomas.json").write_text(json.dumps(tomas, ensure_ascii=False, indent=1))
 def pedir(t):
     c = {"contents": [{"parts": [{"text": t["estilo"] + "\n\n" + "\n\n".join(t["textos"])}]}], "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": t["voz"]}}}}}
