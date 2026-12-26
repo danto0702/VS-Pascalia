@@ -24,4 +24,4 @@ export const Largo: React.FC<{voz?: boolean}> = ({voz}) => (
     {voz ? <Audio src={staticFile('audio.m4a')} /> : null}
   </AbsoluteFill>
 );
-export const Root: React.FC = () => <><Composition id="Largo" component={Largo} defaultProps={{voz: false}} width={1920} height={1080} fps={FPS} durationInFrames={Math.round((tiempos.fin + COLA) * FPS)} /><Still id="Miniatura" component={Miniatura} defaultProps={{v: "A"}} width={1920} height={1080} /></>;
+export const Root: React.FC = () => <><Composition id="Largo" component={Largo} defaultProps={{voz: false}} width={1920} height={1080} fps={FPS} durationInFrames={Math.round((tiempos.fin + COLA) * FPS)} /><Still id="Miniatura" component={Miniatura} defaultProps={{v: "D"}} width={1920} height={1080} /></>;

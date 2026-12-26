@@ -1,8 +1,8 @@
 # Para publicar en YouTube
 
-**Título:** ¿La próxima pandemia ya tiene nombre? La Enfermedad X
+**Título:** Enfermedad X: no existe, pero ya está en la lista de la OMS
 
-**Miniatura:** `ajolulu-02-miniatura-E.jpg` (o la D, sin signos de pregunta) · **Subtítulos:** `subtitulos.srt` (español)
+**Miniatura:** `ajolulu-02-miniatura-D.jpg` · **Subtítulos:** `subtitulos.srt` (español)
 
 **Pantalla final:** últimos 8 segundos (desde 8:16). Pon un video en el recuadro grande y la suscripción en el círculo.
 
