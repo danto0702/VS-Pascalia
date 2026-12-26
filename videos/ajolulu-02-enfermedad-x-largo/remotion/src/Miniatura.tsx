@@ -4,7 +4,13 @@ import {COL, CREMA, Fondo, GranX, L, Pj, R, Rayos, Silueta, Svg, T, Txt, Virus, 
 import {Puerta} from './piezas';
 /** Tres propuestas de miniatura. La esquina inferior derecha queda libre: ahi YouTube pone la duracion. */
 export const Miniatura: React.FC<{v: string}> = ({v}) => <Escena v={v} />;
-const Escena: React.FC<{v: string}> = ({v}) => v === 'A' ? (
+const Escena: React.FC<{v: string}> = ({v}) => v === 'D' || v === 'E' ? (
+  <AbsoluteFill><Fondo a="#B0123F" b="#22082E" luz="#FF7A3C" x="68% 62%" polvo={false} />
+    <Svg><Rayos x={1290} y={600} c={Y} op={0.2} /><GranX x={1290} y={885} s={1.02} giro={-5} c={R} /><Virus x={985} y={900} r={92} c={COL[1]} i={1} animo="triste" /><Virus x={1590} y={890} r={92} c={COL[3]} i={3} animo="triste" />
+      <Txt x={1290} y={175} s={v === 'E' ? 140 : 150} c="#fff" borde={44}>{v === 'E' ? '¿LA PRÓXIMA' : 'LA PRÓXIMA'}</Txt><Txt x={1290} y={345} s={150} c="#fff" borde={44}>ENFERMEDAD</Txt><Txt x={1290} y={610} s={v === 'E' ? 216 : 250} c={Y} borde={56}>{v === 'E' ? 'MORTAL?' : 'MORTAL'}</Txt>
+      <path d="M110 40 H560 Q620 40 620 100 V210 Q620 270 560 270 H430 L375 345 L340 270 H110 Q50 270 50 210 V100 Q50 40 110 40 Z" fill="#fff" {...L} strokeWidth="14" /><Txt x={335} y={212} s={160}>¿QUÉ?</Txt></Svg>
+    <Pj n="milo-07" x={335} base={1130} h={790} /></AbsoluteFill>
+) : v === 'A' ? (
   <AbsoluteFill><Fondo a="#C2184B" b="#3A0B3A" luz="#FF8A3C" x="68% 65%" polvo={false} />
     <Svg><Rayos x={1290} y={740} c={Y} op={0.22} /><Virus x={905} y={790} r={105} c={COL[1]} i={1} animo="triste" /><Virus x={1665} y={760} r={105} c={COL[3]} i={3} animo="triste" /><GranX x={1285} y={765} s={1.75} giro={-5} />
       <Txt x={1270} y={225} s={212} c="#fff" borde={50}>NO EXISTE</Txt><Txt x={1270} y={425} s={136} c={Y} borde={42}>Y YA LE TEMEN</Txt></Svg>
