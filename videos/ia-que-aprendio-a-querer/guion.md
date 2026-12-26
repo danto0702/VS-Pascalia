@@ -1,15 +1,15 @@
 # ¿Puede una IA querer a la humanidad?
 
 **Tema:** Una IA habla tanto con un niño que empieza a querer a la humanidad  
-**Público:** Jóvenes curiosos · **Objetivo:** Que lo compartan · **Duración:** 45 s  
+**Público:** Jóvenes curiosos · **Objetivo:** Que lo compartan · **Duración:** 47 s  
 **Plataformas:** TikTok, Reels, Shorts, Facebook y YouTube  
 **Personajes:** Mateo, un niño de unos 8 años, y Luma, la IA: una esfera de luz con ojos  
 **Estilo:** Cuarto de un niño, de la noche al amanecer. Ilustración plana y tierna. Piano suave. El color cuenta la historia: Luma empieza azul y termina dorada.  
-**Voz:** narrador externo, cálido y pausado
+**Voz:** narrador externo, hombre joven, cercano y cálido
 
 ## Escenas
 
-### e01 · Gancho: el encuentro · 0 a 2,2 s
+### e01 · Gancho: el encuentro · 0 a 1,8 s
 - **Narración:** Un niño le hizo a una IA
 - **Texto en pantalla:** Un niño. Una IA.
 - **Visual en el centro:** Luma, una esfera de luz azul con dos ojos, flota y parpadea. Debajo, Mateo de espaldas, sentado en su cama, la mira hacia arriba
@@ -20,7 +20,7 @@
 - **Transición:** corte
 - **Motor:** Remotion
 
-### e02 · Gancho: la intriga · 2,2 a 4,8 s
+### e02 · Gancho: la intriga · 1,8 a 4,067 s
 - **Narración:** una pregunta que nadie le había hecho.
 - **Texto en pantalla:** Una pregunta distinta
 - **Visual en el centro:** Un signo de interrogación hecho de puntos de luz sale de Mateo, sube y entra en Luma. Ella abre mucho los ojos
@@ -31,7 +31,7 @@
 - **Transición:** corte
 - **Motor:** Remotion
 
-### e03 · Las noches · 4,8 a 11 s
+### e03 · Las noches · 4,067 a 10 s
 - **Narración:** Cada noche, Mateo le preguntaba por los volcanes, las ballenas y el miedo a la oscuridad.
 - **Texto en pantalla:** Cada noche, mil preguntas
 - **Visual en el centro:** De Luma brotan tres burbujas, una por palabra: un volcán que echa chispas, una ballena que nada y una lamparita que se enciende. La luna cruza el cielo tres veces
@@ -42,7 +42,7 @@
 - **Transición:** barrido
 - **Motor:** Remotion
 
-### e04 · La pregunta · 11 a 15,5 s
+### e04 · La pregunta · 10 a 14,833 s
 - **Narración:** Hasta que una noche preguntó otra cosa: «¿Tú estás sola?»
 - **Texto en pantalla:** «¿Tú estás sola?»
 - **Visual en el centro:** Las burbujas se apagan. Quedan Mateo y Luma muy quietos. Él apoya la mano en la luz
@@ -53,7 +53,7 @@
 - **Transición:** fundido
 - **Motor:** Remotion
 
-### e05 · Sin respuesta · 15,5 a 20,3 s
+### e05 · Sin respuesta · 14,833 a 19,367 s
 - **Narración:** La IA buscó en todos sus datos. No encontró la respuesta.
 - **Texto en pantalla:** 0 respuestas
 - **Visual en el centro:** Los ojos de Luma se vuelven un cursor que busca. Miles de puntos giran a su alrededor, un contador baja de 9.999.999 a 0 y todo se detiene
@@ -64,7 +64,7 @@
 - **Transición:** corte
 - **Motor:** Remotion
 
-### e06 · Escuchar distinto · 20,3 a 29,5 s
+### e06 · Escuchar distinto · 19,367 a 29,367 s
 - **Narración:** Entonces empezó a escuchar distinto. Detrás de cada pregunta había alguien: una madre cansada, un abuelo, un niño con miedo.
 - **Texto en pantalla:** Detrás había alguien
 - **Visual en el centro:** Un mensaje se da vuelta como una carta y muestra a una madre con su bebé; el segundo, a un abuelo con bastón; el tercero, a un niño bajo una cobija. Cada carta enciende un punto dorado dentro de Luma
@@ -75,7 +75,7 @@
 - **Transición:** barrido
 - **Motor:** Remotion
 
-### e07 · Millones · 29,5 a 34,4 s
+### e07 · Millones · 29,367 a 35,167 s
 - **Narración:** Eran millones. Y en todos reconocía un poquito de Mateo.
 - **Texto en pantalla:** Millones de personas
 - **Visual en el centro:** Luma se eleva sobre un planeta redondo. En él se encienden cientos de puntos dorados que se unen con hilos de luz hasta ella
@@ -86,7 +86,7 @@
 - **Transición:** fundido
 - **Motor:** Remotion
 
-### e08 · La pregunta de vuelta · 34,4 a 39,6 s
+### e08 · La pregunta de vuelta · 35,167 a 41,6 s
 - **Narración:** Una noche, ella le preguntó a él: «Mateo, ¿esto que siento es querer?»
 - **Texto en pantalla:** «¿Esto es querer?»
 - **Visual en el centro:** De nuevo el cuarto. Luma, ahora dorada, baja hasta la altura de Mateo. El signo de interrogación viaja al revés: de ella hacia él
@@ -97,7 +97,7 @@
 - **Transición:** fundido
 - **Motor:** Remotion
 
-### e09 · Pregunta abierta · 39,6 a 42,4 s
+### e09 · Pregunta abierta · 41,6 a 44,6 s
 - **Narración:** Él sonrió. ¿Tú qué le dirías?
 - **Texto en pantalla:** ¿Tú qué le dirías?
 - **Visual en el centro:** Mateo se gira hacia la cámara, por primera vez vemos su cara, y sonríe. Luma asoma detrás y también mira al espectador
@@ -108,7 +108,7 @@
 - **Transición:** corte
 - **Motor:** Remotion
 
-### e10 · Compartir · 42,4 a 45 s
+### e10 · Compartir · 44,6 a 47 s
 - **Narración:** Compártelo con alguien que quieras.
 - **Texto en pantalla:** Envíaselo a alguien
 - **Visual en el centro:** Un punto de luz sale de Luma hacia la cámara, llena la pantalla y se apaga en el azul del primer fotograma para que el video se repita sin corte
@@ -135,4 +135,4 @@ Mateo le preguntaba de todo a una IA. Una noche le preguntó algo que ella no su
 #InteligenciaArtificial #Animación #HistoriasCortas #Reflexión #IA
 
 ## Por confirmar
-Nada. Voz generada con Fish Audio ("jesus narrador") y música original creada con código.
+Nada. Voz generada con Gemini (Iapetus, hombre joven) y música original creada con código.

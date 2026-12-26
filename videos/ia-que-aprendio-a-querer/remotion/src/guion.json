@@ -11,7 +11,7 @@
     "facebook-reels",
     "youtube"
   ],
-  "duracion_s": 45,
+  "duracion_s": 47.0,
   "fps": 30,
   "narracion_audio": "audio.m4a",
   "estilo": {
@@ -26,7 +26,7 @@
       "id": "e01",
       "nombre": "Gancho: el encuentro",
       "inicio": 0,
-      "fin": 2.2,
+      "fin": 1.8,
       "narracion": "Un niño le hizo a una IA",
       "texto_pantalla": "Un niño.\nUna IA.",
       "enfasis": "IA",
@@ -48,8 +48,8 @@
     {
       "id": "e02",
       "nombre": "Gancho: la intriga",
-      "inicio": 2.2,
-      "fin": 4.8,
+      "inicio": 1.8,
+      "fin": 4.067,
       "narracion": "una pregunta que nadie le había hecho.",
       "texto_pantalla": "Una pregunta distinta",
       "enfasis": "distinta",
@@ -71,8 +71,8 @@
     {
       "id": "e03",
       "nombre": "Las noches",
-      "inicio": 4.8,
-      "fin": 11,
+      "inicio": 4.067,
+      "fin": 10.0,
       "narracion": "Cada noche, Mateo le preguntaba por los volcanes, las ballenas y el miedo a la oscuridad.",
       "texto_pantalla": "Cada noche, mil preguntas",
       "enfasis": "mil",
@@ -89,13 +89,18 @@
       },
       "transicion": "barrido",
       "sonido": "Burbujas que suenan, piano juguetón",
-      "motor": "remotion"
+      "motor": "remotion",
+      "marcas": {
+        "volcan": 2.14,
+        "ballena": 3.3,
+        "miedo": 4.68
+      }
     },
     {
       "id": "e04",
       "nombre": "La pregunta",
-      "inicio": 11,
-      "fin": 15.5,
+      "inicio": 10.0,
+      "fin": 14.833,
       "narracion": "Hasta que una noche preguntó otra cosa: «¿Tú estás sola?»",
       "texto_pantalla": "«¿Tú estás sola?»",
       "enfasis": "sola?»",
@@ -113,13 +118,16 @@
       "transicion": "fundido",
       "sonido": "Todo calla; solo respiración y una nota larga",
       "motor": "remotion",
-      "texto_desde": 2.7
+      "marcas": {
+        "pregunta": 3.08
+      },
+      "texto_desde": 3.03
     },
     {
       "id": "e05",
       "nombre": "Sin respuesta",
-      "inicio": 15.5,
-      "fin": 20.3,
+      "inicio": 14.833,
+      "fin": 19.367,
       "narracion": "La IA buscó en todos sus datos. No encontró la respuesta.",
       "texto_pantalla": "0 respuestas",
       "enfasis": "0",
@@ -137,13 +145,16 @@
       "transicion": "corte",
       "sonido": "Tecleo rápido que se corta en seco",
       "motor": "remotion",
-      "texto_desde": 2.6
+      "marcas": {
+        "cero": 3.06
+      },
+      "texto_desde": 3.08
     },
     {
       "id": "e06",
       "nombre": "Escuchar distinto",
-      "inicio": 20.3,
-      "fin": 29.5,
+      "inicio": 19.367,
+      "fin": 29.367,
       "narracion": "Entonces empezó a escuchar distinto. Detrás de cada pregunta había alguien: una madre cansada, un abuelo, un niño con miedo.",
       "texto_pantalla": "Detrás había alguien",
       "enfasis": "alguien",
@@ -161,13 +172,19 @@
       "transicion": "barrido",
       "sonido": "Cuerdas suaves; una nota por cada carta",
       "motor": "remotion",
-      "texto_desde": 2.6
+      "marcas": {
+        "detras": 2.94,
+        "madre": 5.98,
+        "abuelo": 7.51,
+        "nino": 8.66
+      },
+      "texto_desde": 2.89
     },
     {
       "id": "e07",
       "nombre": "Millones",
-      "inicio": 29.5,
-      "fin": 34.4,
+      "inicio": 29.367,
+      "fin": 35.167,
       "narracion": "Eran millones. Y en todos reconocía un poquito de Mateo.",
       "texto_pantalla": "Millones de personas",
       "enfasis": "Millones",
@@ -189,8 +206,8 @@
     {
       "id": "e08",
       "nombre": "La pregunta de vuelta",
-      "inicio": 34.4,
-      "fin": 39.6,
+      "inicio": 35.167,
+      "fin": 41.6,
       "narracion": "Una noche, ella le preguntó a él: «Mateo, ¿esto que siento es querer?»",
       "texto_pantalla": "«¿Esto es querer?»",
       "enfasis": "querer?»",
@@ -208,13 +225,16 @@
       "transicion": "fundido",
       "sonido": "Vuelve el piano solo",
       "motor": "remotion",
-      "texto_desde": 3.3
+      "marcas": {
+        "pregunta": 3.74
+      },
+      "texto_desde": 3.69
     },
     {
       "id": "e09",
       "nombre": "Pregunta abierta",
-      "inicio": 39.6,
-      "fin": 42.4,
+      "inicio": 41.6,
+      "fin": 44.6,
       "narracion": "Él sonrió. ¿Tú qué le dirías?",
       "texto_pantalla": "¿Tú qué le dirías?",
       "enfasis": "Tú",
@@ -232,13 +252,16 @@
       "transicion": "corte",
       "sonido": "Pájaros a lo lejos",
       "motor": "remotion",
-      "texto_desde": 1.4
+      "marcas": {
+        "pregunta": 1.44
+      },
+      "texto_desde": 1.39
     },
     {
       "id": "e10",
       "nombre": "Compartir",
-      "inicio": 42.4,
-      "fin": 45,
+      "inicio": 44.6,
+      "fin": 47.0,
       "narracion": "Compártelo con alguien que quieras.",
       "texto_pantalla": "Envíaselo a alguien",
       "enfasis": "alguien",
@@ -256,7 +279,7 @@
       "transicion": "corte",
       "sonido": "Última nota, igual a la primera",
       "motor": "remotion",
-      "texto_hasta": 2.0
+      "texto_hasta": 1.8
     }
   ],
   "miniatura": {

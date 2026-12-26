@@ -1,16 +1,23 @@
 #!/usr/bin/env python3
-"""Piano suave sintetizado (musica original, sin muestras) y efectos. Uso: musica.py SALIDA.wav"""
-import sys, wave
+"""Piano suave sintetizado (musica original, sin muestras) y efectos. Uso: musica.py SALIDA.wav tiempos.json"""
+import json, sys, wave
 import numpy as np
-SR, DUR = 44100, 45.0
+T = json.load(open(sys.argv[2])); E, M = T["escenas"], T["marcas"]
+SR, DUR = 44100, E["fin"]
 N = int(SR * DUR)
 rng = np.random.default_rng(7)
 seco = np.zeros((N + SR * 4, 2))
 
+# segundo de la partitura -> segundo del video
+PARES = [(0, 0), (2.2, E["e02"]), (4.8, E["e03"]), (7.4, M["t03"]["volcan"]), (8.4, M["t03"]["ballena"]), (9.4, M["t03"]["miedo"]), (11, E["e04"]),
+         (13.4, M["t04"]["pregunta"]), (15.5, E["e05"]), (18.1, M["t05"]["cero"]), (20.3, E["e06"]), (25.4, M["t06"]["madre"]), (27.1, M["t06"]["abuelo"]),
+         (28, M["t06"]["nino"]), (29.5, E["e07"]), (34.4, E["e08"]), (37.3, M["t08"]["pregunta"]), (39.6, E["e09"]), (42.4, E["e10"]), (45, E["fin"])]
+def lugar(t): return float(np.interp(t, *zip(*PARES)))
+
 def hz(m): return 440 * 2 ** ((m - 69) / 12)
 
 def poner(s, t, vol=1.0, pan=0.0):
-    i = int(t * SR)
+    i = int(lugar(t) * SR)
     if i >= len(seco): return
     s = s[: len(seco) - i] * vol
     seco[i:i + len(s), 0] += s * np.sqrt((1 - pan) / 2)

@@ -59,29 +59,30 @@ const Burbuja: React.FC<{x: number; y: number; t: number; f: number; children: R
   );
 };
 
-const Noches: React.FC<PropsEscena> = ({total}) => {
+const Noches: React.FC<PropsEscena> = ({e, total}) => {
+  const m = {volcan: 2.5, ballena: 3.55, miedo: 4.55, ...e.marcas};
   const f = useCurrentFrame();
   const luna = ((f / total) * 3) % 1;
   return (
     <Lienzo>
       <Cuarto f={f} dia={0.03 + 0.03 * Math.sin((f / total) * Math.PI * 6)} luna={luna} />
-      <Luma x={960} y={232} r={74} f={f} calor={0.04} mira={[Math.sin(f / 20), 0.6]} feliz={f > 5.2 * FPS ? 1 : 0} />
-      <Burbuja x={796} y={400} t={2.5} f={f}>
+      <Luma x={960} y={232} r={74} f={f} calor={0.04} mira={[Math.sin(f / 20), 0.6]} feliz={f > (m.miedo + 0.65) * FPS ? 1 : 0} />
+      <Burbuja x={796} y={400} t={m.volcan} f={f}>
         <path d="M-62 56 L-18 -22 H18 L62 56 Z" fill="#6B4A78" /><path d="M-18 -22 H18 L26 -6 Q14 6 6 -4 Q-4 14 -12 -2 Q-20 6 -26 -6 Z" fill="#FF7A45" />
         {Array.from({length: 9}, (_, i) => {
           const v = ((f + i * 5) % 34) / 34;
           return <circle key={i} cx={(i - 4) * 9 * v * 1.4} cy={-24 - Math.sin(v * Math.PI) * 48 + v * 14} r={6 - v * 3} fill={i % 2 ? '#FFD166' : '#FF8A4C'} opacity={1 - v * 0.7} />;
         })}
       </Burbuja>
-      <Burbuja x={1124} y={400} t={3.55} f={f}>
+      <Burbuja x={1124} y={400} t={m.ballena} f={f}>
         <g transform={`translate(${Math.sin(f / 14) * 8} ${Math.cos(f / 14) * 5}) rotate(${Math.sin(f / 16) * 6})`}>
           <path d="M-58 4 C-56 -36 6 -42 34 -8 C44 2 52 -4 54 -22 C60 -30 66 -26 64 -18 C76 -24 80 -16 72 -8 C64 24 34 40 -6 38 C-40 38 -58 26 -58 4 Z" fill="#8FD0FF" />
           <path d="M-57 12 C-40 26 -8 28 14 24 C2 40 -44 42 -57 12 Z" fill="#E8F6FF" /><circle cx="-34" cy="-2" r="5" fill="#1B2559" />
           <path d="M-20 -34 q-12 -20 -20 -14 M-20 -34 q10 -20 20 -14" stroke="#E8F6FF" strokeWidth="6" fill="none" strokeLinecap="round" />
         </g>
       </Burbuja>
-      <Burbuja x={960} y={512} t={4.55} f={f}>
-        {(() => { const on = va(f, 5.0, 5.3); return (<>
+      <Burbuja x={960} y={512} t={m.miedo} f={f}>
+        {(() => { const on = va(f, m.miedo + 0.45, m.miedo + 0.75); return (<>
           <circle r="86" cy="-6" fill="#FFD166" opacity={on * 0.45} />
           <path d="M-36 6 L-20 -44 H20 L36 6 Z" fill={on > 0.5 ? '#FFE9A8' : '#7C86BC'} /><path d="M0 6 V44 M-24 48 H24" stroke="#DDE4FF" strokeWidth="9" strokeLinecap="round" />
         </>); })()}
@@ -90,10 +91,11 @@ const Noches: React.FC<PropsEscena> = ({total}) => {
   );
 };
 
-const Toque: React.FC<PropsEscena> = () => {
+const Toque: React.FC<PropsEscena> = ({e}) => {
+  const q = e.marcas?.pregunta ?? 2.7;
   const f = useCurrentFrame();
-  const brazo = va(f, 1.2, 2.4);
-  const chispa = va(f, 2.25, 3.3);
+  const brazo = va(f, q - 1.5, q - 0.3);
+  const chispa = va(f, q - 0.45, q + 0.6);
   return (
     <Lienzo>
       <defs><radialGradient id="ch"><stop offset="0" stopColor="#FFE9AE" stopOpacity="0.9" /><stop offset="0.35" stopColor={ORO} stopOpacity="0.4" /><stop offset="1" stopColor={ORO} stopOpacity="0" /></radialGradient></defs>
@@ -107,9 +109,9 @@ const Toque: React.FC<PropsEscena> = () => {
   );
 };
 
-const Busqueda: React.FC<PropsEscena> = () => {
+const Busqueda: React.FC<PropsEscena> = ({e}) => {
   const f = useCurrentFrame();
-  const para = 2.6;
+  const para = e.marcas?.cero ?? 2.6;
   const buscando = f < para * FPS;
   const giro = Math.min(f, para * FPS);
   const cae = va(f, para, para + 1.1, 0, 1, Easing.in(Easing.quad));
@@ -153,11 +155,13 @@ const Persona: React.FC<{tipo: number}> = ({tipo}) => {
   </g>);
 };
 
-const Escuchar: React.FC<PropsEscena> = () => {
+const Escuchar: React.FC<PropsEscena> = ({e}) => {
+  const m = {detras: 2.5, madre: 5.05, abuelo: 6.7, nino: 7.6, ...e.marcas};
+  const llegan = m.detras - 0.1;
   const f = useCurrentFrame();
-  const vueltas = [5.05, 6.7, 7.6];
+  const vueltas = [m.madre, m.abuelo, m.nino].map((t) => t - 0.1);
   const calor = 0.1 + vueltas.reduce((s, t) => s + va(f, t + 0.5, t + 1) * 0.14, 0);
-  const noche = 1 - va(f, 5, 9) * 0.35;
+  const noche = 1 - va(f, m.madre, m.nino + 1.2) * 0.35;
   return (
     <Lienzo>
       <defs><linearGradient id="ec" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#0E1748" /><stop offset="1" stopColor={noche > 0.8 ? '#33307F' : '#4A3583'} /></linearGradient></defs>
@@ -174,18 +178,18 @@ const Escuchar: React.FC<PropsEscena> = () => {
             return <rect key={`${j}${k}`} x={x + 15 + k * 32} y={1080 - alto + 20 + j * 62} width="20" height="28" rx="4" fill={on > 0.5 ? '#FFD78A' : '#26327C'} opacity={on > 0.5 ? 0.9 : 0.7} />;
           }))}</g>);
       })}
-      <Luma x={960} y={228} r={74} f={f} calor={calor} mira={[Math.sin(f / 26) * 0.6 * (f < 75 ? 1 : 0.3), f < 75 ? 0 : 0.8]} />
+      <Luma x={960} y={228} r={74} f={f} calor={calor} mira={[Math.sin(f / 26) * 0.6 * (f < llegan * FPS ? 1 : 0.3), f < llegan * FPS ? 0 : 0.8]} />
       {/* Primero solo se ven mensajes; suben y Luma los escucha. */}
       {[0, 1, 2, 3, 4].map((i) => {
         const p = va(f, 0.1 + i * 0.38, 1.7 + i * 0.38);
         return p > 0 && p < 1 ? (<g key={i} transform={`translate(${830 + (i * 137) % 270} ${640 - p * 330}) scale(${1 - p * 0.55})`} opacity={Math.sin(p * Math.PI)}><path d="M-60 -32 h120 a16 16 0 0 1 16 16 v32 a16 16 0 0 1 -16 16 h-84 l-22 22 v-22 h-14 a16 16 0 0 1 -16 -16 v-32 a16 16 0 0 1 16 -16 Z" fill="#6FA6FF" /><path d="M-44 -8 H44 M-44 12 H18" stroke="#fff" strokeWidth="9" strokeLinecap="round" /></g>) : null;
       })}
       {vueltas.map((t, i) => {
-        const k = brota(f, 2.45 + i * 0.22, 14);
+        const k = brota(f, llegan + i * 0.22, 14);
         const giro = va(f, t, t + 0.45);
         const cara = giro > 0.5;
         const x = 772 + i * 188;
-        if (f < (2.45 + i * 0.22) * FPS) return null;
+        if (f < (llegan + i * 0.22) * FPS) return null;
         const v = va(f, t + 0.45, t + 1.0);
         return (<g key={i}>
           <g transform={`translate(${x} ${485 + (1 - k) * 240}) scale(${Math.max(0.03, Math.abs(Math.cos(giro * Math.PI)))} 1)`}>
@@ -231,17 +235,18 @@ const Millones: React.FC<PropsEscena> = () => {
   );
 };
 
-const Vuelta: React.FC<PropsEscena> = () => {
+const Vuelta: React.FC<PropsEscena> = ({e}) => {
+  const q = e.marcas?.pregunta ?? 3.3;
   const f = useCurrentFrame();
   const baja = va(f, 0, 1.4);
-  const p = va(f, 3.0, 4.3);
+  const p = va(f, q, q + 1.4);
   return (
     <Lienzo>
       <Cuarto f={f} dia={0.3 + va(f, 0, 5) * 0.3} luna={0.95} />
       <Luma x={1085} y={270 + baja * 160} r={104} f={f} calor={0.95} mira={[-0.9, 0.3]} abre={1.1} />
       <MateoPerfil x={810} y={468} s={1.0} luz="#FFE09A" f={f} arriba={0.35 - baja * 0.25} />
       <Manta dia={0.3 + va(f, 0, 5) * 0.3} />
-      <Interrogacion x={1035 - p * 125} y={345 - Math.sin(p * Math.PI) * 60} s={0.9 * va(f, 2.9, 3.3)} f={f} color="#FFF6DA" />
+      <Interrogacion x={1035 - p * 125} y={345 - Math.sin(p * Math.PI) * 60} s={0.9 * va(f, q - 0.2, q + 0.2)} f={f} color="#FFF6DA" />
     </Lienzo>
   );
 };

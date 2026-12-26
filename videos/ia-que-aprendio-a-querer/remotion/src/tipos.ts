@@ -13,6 +13,8 @@ export type Escena = {
   texto_desde?: number;
   /** Segundo de la escena en que se retira el texto. */
   texto_hasta?: number;
+  /** Segundo de la escena en que se dice cada palabra clave. Lo calcula voz/montar.py. */
+  marcas?: Record<string, number>;
   visual: string;
   ambiente_lateral: string;
   camara: {movimiento: Camara; plano: string};
