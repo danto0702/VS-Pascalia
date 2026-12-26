@@ -1,0 +1,24 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:L;src:url(lilita-one-latin-400-normal.woff2)}
+*{box-sizing:border-box;margin:0}body{font-family:L;width:2560px}
+.st{filter:url(#peg)}
+#logo{width:800px;height:800px;position:relative;overflow:hidden;background:#12b5c4}
+#logo i{position:absolute;border-radius:50%;background:#3fd0dc}
+#logo img{position:absolute;width:690px;left:20px;top:170px}
+#portada{width:2560px;height:1440px;position:relative;overflow:hidden;background:#12b5c4}
+#portada i{position:absolute;border-radius:50%;background:#3fd0dc}
+#portada img{position:absolute}
+.n{position:absolute;left:0;right:0;text-align:center;color:#fff;-webkit-text-stroke:26px #2b1840;paint-order:stroke fill;letter-spacing:4px;line-height:1}
+.n b{font-weight:400;color:#ffd23f}
+</style>
+<svg width=0 height=0 style="position:absolute"><filter id=peg x=-10% y=-10% width=120% height=120%><feMorphology in=SourceAlpha operator=dilate radius=7 /><feGaussianBlur stdDeviation=1.2 /><feComponentTransfer><feFuncA type=linear slope=4 intercept=-1 /></feComponentTransfer><feComposite in2=SourceAlpha operator=over result=m /><feFlood flood-color=#fff /><feComposite in2=m operator=in /><feMerge><feMergeNode/><feMergeNode in=SourceGraphic /></feMerge></filter></svg>
+<div id=logo><i style="width:640px;height:640px;left:80px;top:80px"></i><i style="width:70px;height:70px;left:60px;top:90px"></i><i style="width:44px;height:44px;left:690px;top:70px"></i><img class=st src="../out/personajes/milo/pose_01.png"></div>
+<div id=portada></div>
+<script>
+const P=document.getElementById('portada'),R='../out/personajes/';let h='';
+for(let k=0;k<46;k++){const r=24+(k*37)%90,x=(k*593)%2560,y=(k*347)%1440;if(y>480&&y<960&&x>850&&x<1710)continue;h+=`<i style="width:${r}px;height:${r}px;left:${x}px;top:${y}px;opacity:.55"></i>`}
+// x centro, base y, alto. El celular solo muestra el centro: 1546x423 (x 507-2053, y 508-932)
+for(const [f,x,b,a] of [['tito/pose_09',95,905,290],['corcho/pose_06',262,910,290],['clara/pose_09',418,910,290],['bip9/pose_01',715,905,320],['luma/pose_01',2215,700,135],['nube-trueno/pose_01',2330,908,150],['kiko/pose_09',2458,910,300],['grupo/pose_10',2150,908,190],['grupo/pose_08',1845,908,345]])
+ h+=`<img class=st src="${R+f}.png" style="height:${a}px;left:${x}px;top:${b-a}px;transform:translateX(-50%)">`;
+h+=`<img class=st src="${R}milo/pose_09.png" style="height:190px;left:1280px;top:512px;transform:translateX(-50%)"><div class=n style="top:672px;font-size:196px">Ajo<b>lulu</b></div><div class=n style="top:868px;font-size:46px;-webkit-text-stroke-width:12px;letter-spacing:1px">¡Curiosidades con branquias!</div>`;
+P.innerHTML=h</script>
