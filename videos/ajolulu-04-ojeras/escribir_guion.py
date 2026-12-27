@@ -77,6 +77,8 @@ CAP = [
  (A, "Ahora tú, cuarto sospechoso. ¿El café? Muchas cremas para los ojos llevan cafeína. Pero cuando compararon un gel con cafeína contra el mismo gel sin cafeína, en treinta y cuatro personas con ojos hinchados, casi no hubo diferencia. Los autores creen que, de nuevo, lo que ayudaba era el frío.", "Cafeína: casi empate"),
  (T, "Me siento usado.", ""),
  (A, "Quedas en libertad, Tinto. Lo que sí tiene sentido depende del sospechoso. Si es pigmento: protector solar, gafas de sol, y no frotarte. Si es alergia: tratar la alergia. Si es sombra, ninguna crema rellena un valle.", "Depende del tipo"),
+ (A, "¿Y el maquillaje? Ahí también gana la óptica. En la rueda de colores, el naranja queda justo enfrente del azul. Si los mezclas, se apagan. Por eso, para una ojera azulada, mucha gente pone primero un corrector color durazno, y encima, el tono de su piel. La ojera sigue ahí. Pero la pintaste del color contrario, y el ojo ya no la encuentra. ¿Y la sombra? A una sombra le puedes pintar lo que quieras… y sigue siendo sombra.", "Naranja apaga azul"),
+ (T, "Yo con durazno. Lo que me faltaba.", ""),
  (A, "¿Y cuándo consultar? Las ojeras casi nunca son una enfermedad. Pero si aparecen en un solo ojo y van empeorando, o si hay dolor o mucha hinchazón, que te vea un médico.", "¿Un solo ojo? Consulta"),
 ]),
 ("Veredicto", [

@@ -1,7 +1,7 @@
 # ¿Por qué te salen ojeras? (No siempre es el sueño)
 
-**Canal:** Ajolulu, video 4 (largo) · **Formato:** horizontal, YouTube · **Duración estimada:** 9:56 · **Palabras:** 1581  
-**Voces:** Ajolulu narra (1445 palabras); Tinto interrumpe (136 palabras)
+**Canal:** Ajolulu, video 4 (largo) · **Formato:** horizontal, YouTube · **Duración estimada:** 10:28 · **Palabras:** 1667  
+**Voces:** Ajolulu narra (1524 palabras); Tinto interrumpe (143 palabras)
 
 ## Capítulos
 
@@ -14,7 +14,7 @@
 - 6:39 El cerebro de la banda
 - 7:29 La prueba de la lámpara
 - 8:15 ¿Y los remedios?
-- 9:20 Veredicto
+- 9:52 Veredicto
 
 ## 0:00 · El caso de las ojeras
 
@@ -280,32 +280,40 @@ Quedas en libertad, Tinto. Lo que sí tiene sentido depende del sospechoso. Si e
 > **En pantalla:** Depende del tipo
 
 **56. Ajolulu** (9:08)  
+¿Y el maquillaje? Ahí también gana la óptica. En la rueda de colores, el naranja queda justo enfrente del azul. Si los mezclas, se apagan. Por eso, para una ojera azulada, mucha gente pone primero un corrector color durazno, y encima, el tono de su piel. La ojera sigue ahí. Pero la pintaste del color contrario, y el ojo ya no la encuentra. ¿Y la sombra? A una sombra le puedes pintar lo que quieras… y sigue siendo sombra.
+
+> **En pantalla:** Naranja apaga azul
+
+**57. Tinto** (9:37)  
+Yo con durazno. Lo que me faltaba.
+
+**58. Ajolulu** (9:40)  
 ¿Y cuándo consultar? Las ojeras casi nunca son una enfermedad. Pero si aparecen en un solo ojo y van empeorando, o si hay dolor o mucha hinchazón, que te vea un médico.
 
 > **En pantalla:** ¿Un solo ojo? Consulta
 
 
-## 9:20 · Veredicto
+## 9:52 · Veredicto
 
-**57. Ajolulu** (9:20)  
+**59. Ajolulu** (9:52)  
 Veredicto final. Tus ojeras son una piel finísima, sangre roja que parece azul, un poco de tinte natural, y una sombra. Todo eso, heredado de alguien que seguramente te quería mucho.
 
 > **En pantalla:** Veredicto
 
-**58. Tinto** (9:32)  
+**60. Tinto** (10:04)  
 Eso fue casi tierno. Qué asco.
 
-**59. Ajolulu** (9:34)  
+**61. Ajolulu** (10:06)  
 La próxima vez que alguien te diga: uy, qué cara de cansado… tú le contestas: no es cansancio, es óptica.
 
 > **En pantalla:** No es cansancio, es óptica
 
-**60. Ajolulu** (9:42)  
+**62. Ajolulu** (10:14)  
 Cuéntame en los comentarios: ¿la tuya es azul, marrón, o sombra? Haz la prueba de la lámpara y me dices. Y suscríbete, que aquí investigamos hasta lo que ves en el espejo.
 
 > **En pantalla:** ¿Azul, marrón o sombra?
 
-**61. Tinto** (9:54)  
+**63. Tinto** (10:26)  
 La mía es café.
 
 ## Fuentes

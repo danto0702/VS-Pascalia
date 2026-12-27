@@ -1,0 +1,25 @@
+{
+  "name": "video-guion",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "horizontal": "remotion render Horizontal out/horizontal.mp4",
+    "vertical": "remotion render Vertical out/vertical.mp4",
+    "miniatura": "remotion still Miniatura out/miniatura.png",
+    "portada": "remotion still PortadaVertical out/portada-vertical.png"
+  },
+  "dependencies": {
+    "@fontsource-variable/sora": "^6.0.0",
+    "@remotion/captions": "^4.0.551",
+    "@remotion/cli": "^4.0.551",
+    "@remotion/media-utils": "^4.0.551",
+    "@remotion/transitions": "^4.0.551",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "typescript": "^7.1.2"
+  }
+}
