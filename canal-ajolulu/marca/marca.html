@@ -19,6 +19,6 @@ const P=document.getElementById('portada'),R='../out/personajes/';let h='';
 for(let k=0;k<46;k++){const r=24+(k*37)%90,x=(k*593)%2560,y=(k*347)%1440;if(y>480&&y<960&&x>850&&x<1710)continue;h+=`<i style="width:${r}px;height:${r}px;left:${x}px;top:${y}px;opacity:.55"></i>`}
 // x centro, base y, alto. El celular solo muestra el centro: 1546x423 (x 507-2053, y 508-932)
 for(const [f,x,b,a] of [['tito/pose_09',95,905,290],['corcho/pose_06',262,910,290],['clara/pose_09',418,910,290],['bip9/pose_01',715,905,320],['luma/pose_01',2215,700,135],['nube-trueno/pose_01',2330,908,150],['kiko/pose_09',2458,910,300],['grupo/pose_10',2150,908,190],['grupo/pose_08',1845,908,345]])
- h+=`<img class=st src="${R+f}.png" style="height:${a}px;left:${x}px;top:${b-a}px;transform:translateX(-50%)">`;
-h+=`<img class=st src="${R}milo/pose_09.png" style="height:190px;left:1280px;top:512px;transform:translateX(-50%)"><div class=n style="top:672px;font-size:196px">Ajo<b>lulu</b></div><div class=n style="top:868px;font-size:46px;-webkit-text-stroke-width:12px;letter-spacing:1px">¡Curiosidades con branquias!</div>`;
+ h+=`<img class=st src="${R+f}.png" style="height:${a}px;left:${x}px;top:${b-a-16}px;transform:translateX(-50%)">`;
+h+=`<img class=st src="${R}milo/pose_09.png" style="height:158px;left:1280px;top:534px;transform:translateX(-50%)"><div class=n style="top:668px;font-size:172px">Ajo<b>lulu</b></div><div class=n style="top:848px;font-size:44px;-webkit-text-stroke-width:12px;letter-spacing:1px">¡Curiosidades con branquias!</div>`;
 P.innerHTML=h</script>
