@@ -14,8 +14,8 @@ CAP = [
 ]),
 ("¿Cuánto es mil millones?", [
  (A, "Primero, ¿cuánto es eso? Un millón de segundos son once días y medio. Mil millones de segundos… son casi treinta y dos años.", "1 millón = 11 días · 1.000 millones = 32 años"),
- (A, "Ojo con el nombre: en inglés a esto le dicen one billion. Pero en español, un billón es mil veces más. Así que tranquilo: lo tuyo son mil millones. Una pobreza.", "One billion = mil millones"),
  (T, "Yo a los treinta y dos años ya estaría frío.", ""),
+ (A, "Ojo con el nombre: en inglés a esto le dicen one billion. Pero en español, un billón es mil veces más. Así que tranquilo: lo tuyo son mil millones. Una pobreza.", "One billion = mil millones"),
  (A, "Y en billetes de cien dólares, sería una montaña de diez millones de billetes. Cada uno pesa más o menos un gramo. O sea… diez toneladas de plata.", "10 toneladas en billetes de 100"),
  (A, "Si gastaras mil dólares cada día, sin descansar, tardarías más de dos mil setecientos años. Tendrías que haber empezado antes del Imperio romano.", "$1.000 al día = 2.700 años"),
  (A, "Pero tú tienes siete días. Eso es ciento cuarenta y tres millones diarios. Mil seiscientos cincuenta dólares… cada segundo. Incluso dormido.", "$1.650 por segundo"),
@@ -29,8 +29,8 @@ CAP = [
  (A, "En Estados Unidos, una compra con préstamo tarda entre treinta y sesenta días. De contado es rapidísimo: entre siete y catorce.", "De contado: 7 a 14 días"),
  (T, "¿Rapidísimo? Al reto le quedan siete.", ""),
  (A, "Y falta la pregunta incómoda: ¿de dónde salió esta plata? Agentes y bancos deben revisar quién eres, para frenar el lavado de dinero. Y tú llegaste con mil millones que ayer no tenías.", "¿De dónde salió?"),
- (A, "¿Y si pagas en efectivo? Peor. Allá, cuando un negocio recibe más de diez mil dólares en billetes, tiene que reportarlo. Y tú vienes con diez toneladas.", "Efectivo: más de $10.000 se reporta"),
  (T, "Me los dio un ajolote. Suena perfectamente legal.", ""),
+ (A, "¿Y si pagas en efectivo? Peor. Allá, cuando un negocio recibe más de diez mil dólares en billetes, tiene que reportarlo. Y tú vienes con diez toneladas.", "Efectivo: más de $10.000 se reporta"),
  (A, "Supongamos que hoy solo te aceptan el adelanto: diez millones. Fin del lunes. Te quedan novecientos noventa.", "Quedan $990 millones"),
 ]),
 ("Día 2: el avión", [
@@ -77,10 +77,10 @@ CAP = [
 ]),
 ("El fin de semana", [
  (A, "Sábado y domingo. Te queda la tarjeta. Haces la fiesta más grande de tu vida. Comida, músicos, fuegos artificiales, y una estatua tuya hecha de hielo.", "¡La gran fiesta!"),
- (A, "Invitas a diez mil personas. Pero cuidado con la regla dos: la fiesta es tuya, no un regalo. Que nadie se lleve la torta en una servilleta.", "Prohibido llevarse la torta"),
  (T, "La estatua se derritió. Ese sí fue un gasto perfecto.", ""),
+ (A, "Invitas a diez mil personas. Pero cuidado con la regla dos: la fiesta es tuya, no un regalo. Que nadie se lleve la torta en una servilleta.", "Prohibido llevarse la torta"),
  (A, "Supongamos que logras gastar nueve millones. ¡Nueve millones en una fiesta! Suena el reloj. Domingo, medianoche.", "¡Tiempo!"),
- (A, "Resultado: después de siete días, con casas, avión, yate, isla y fiesta… te sobran novecientos cincuenta millones. Gastaste apenas el cinco por ciento.", "Sobran $950 millones"),
+ (A, "Resultado: después de siete días, con adelantos para casas, avión y yate, con isla y con fiesta… te sobran novecientos cincuenta millones. Gastaste apenas el cinco por ciento.", "Sobran $950 millones"),
  (T, "Perdiste mil millones por no llenar formularios.", ""),
 ]),
 ("La trampa", [

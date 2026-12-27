@@ -1,7 +1,7 @@
 # ¿Podrías gastar mil millones de dólares en 7 días?
 
-**Canal:** Ajolulu, video 5 (largo) · **Formato:** horizontal, YouTube · **Duración estimada:** 10:31 · **Palabras:** 1659  
-**Voces:** Ajolulu narra (1465 palabras); Tinto interrumpe (194 palabras)
+**Canal:** Ajolulu, video 5 (largo) · **Formato:** horizontal, YouTube · **Duración estimada:** 10:33 · **Palabras:** 1664  
+**Voces:** Ajolulu narra (1470 palabras); Tinto interrumpe (194 palabras)
 
 ## Capítulos
 
@@ -13,8 +13,8 @@
 - 4:53 Día 4: la subasta
 - 6:11 Día 5: comprar una empresa
 - 7:07 El fin de semana
-- 7:48 La trampa
-- 9:26 Veredicto
+- 7:50 La trampa
+- 9:28 Veredicto
 
 ## 0:00 · El reto
 
@@ -47,13 +47,13 @@ Primero, ¿cuánto es eso? Un millón de segundos son once días y medio. Mil mi
 
 > **En pantalla:** 1 millón = 11 días · 1.000 millones = 32 años
 
-**7. Ajolulu** (0:45)  
+**7. Tinto** (0:45)  
+Yo a los treinta y dos años ya estaría frío.
+
+**8. Ajolulu** (0:49)  
 Ojo con el nombre: en inglés a esto le dicen one billion. Pero en español, un billón es mil veces más. Así que tranquilo: lo tuyo son mil millones. Una pobreza.
 
 > **En pantalla:** One billion = mil millones
-
-**8. Tinto** (0:56)  
-Yo a los treinta y dos años ya estaría frío.
 
 **9. Ajolulu** (1:00)  
 Y en billetes de cien dólares, sería una montaña de diez millones de billetes. Cada uno pesa más o menos un gramo. O sea… diez toneladas de plata.
@@ -107,13 +107,13 @@ Y falta la pregunta incómoda: ¿de dónde salió esta plata? Agentes y bancos d
 
 > **En pantalla:** ¿De dónde salió?
 
-**20. Ajolulu** (2:23)  
+**20. Tinto** (2:23)  
+Me los dio un ajolote. Suena perfectamente legal.
+
+**21. Ajolulu** (2:26)  
 ¿Y si pagas en efectivo? Peor. Allá, cuando un negocio recibe más de diez mil dólares en billetes, tiene que reportarlo. Y tú vienes con diez toneladas.
 
 > **En pantalla:** Efectivo: más de $10.000 se reporta
-
-**21. Tinto** (2:33)  
-Me los dio un ajolote. Suena perfectamente legal.
 
 **22. Ajolulu** (2:36)  
 Supongamos que hoy solo te aceptan el adelanto: diez millones. Fin del lunes. Te quedan novecientos noventa.
@@ -290,13 +290,13 @@ Sábado y domingo. Te queda la tarjeta. Haces la fiesta más grande de tu vida. 
 
 > **En pantalla:** ¡La gran fiesta!
 
-**58. Ajolulu** (7:17)  
+**58. Tinto** (7:17)  
+La estatua se derritió. Ese sí fue un gasto perfecto.
+
+**59. Ajolulu** (7:21)  
 Invitas a diez mil personas. Pero cuidado con la regla dos: la fiesta es tuya, no un regalo. Que nadie se lleve la torta en una servilleta.
 
 > **En pantalla:** Prohibido llevarse la torta
-
-**59. Tinto** (7:27)  
-La estatua se derritió. Ese sí fue un gasto perfecto.
 
 **60. Ajolulu** (7:31)  
 Supongamos que logras gastar nueve millones. ¡Nueve millones en una fiesta! Suena el reloj. Domingo, medianoche.
@@ -304,95 +304,95 @@ Supongamos que logras gastar nueve millones. ¡Nueve millones en una fiesta! Sue
 > **En pantalla:** ¡Tiempo!
 
 **61. Ajolulu** (7:37)  
-Resultado: después de siete días, con casas, avión, yate, isla y fiesta… te sobran novecientos cincuenta millones. Gastaste apenas el cinco por ciento.
+Resultado: después de siete días, con adelantos para casas, avión y yate, con isla y con fiesta… te sobran novecientos cincuenta millones. Gastaste apenas el cinco por ciento.
 
 > **En pantalla:** Sobran $950 millones
 
-**62. Tinto** (7:46)  
+**62. Tinto** (7:47)  
 Perdiste mil millones por no llenar formularios.
 
 
-## 7:48 · La trampa
+## 7:50 · La trampa
 
-**63. Ajolulu** (7:48)  
+**63. Ajolulu** (7:50)  
 ¡Espera! Sí hay una forma de lograrlo. Y es aburridísima. Comprar acciones: pedacitos de empresas gigantes que se venden todos los días. En Estados Unidos, la compra queda lista al siguiente día hábil.
 
 > **En pantalla:** Acciones: 1 día hábil
 
-**64. Tinto** (8:01)  
+**64. Tinto** (8:03)  
 ¿Todo este drama, y era un botón?
 
-**65. Ajolulu** (8:04)  
+**65. Ajolulu** (8:06)  
 Con calma, para no mover los precios, podrías usar los mil millones en la semana. Pero mira tu bolsillo: ya no tienes mil millones en dinero. Tienes mil millones en acciones. ¿Gastaste… o solo cambiaste de forma?
 
 > **En pantalla:** ¿Gastaste o cambiaste?
 
-**66. Ajolulu** (8:18)  
+**66. Ajolulu** (8:19)  
 Ahí está el secreto. Comprar no es lo mismo que gastar. Una casa, un cuadro o el oro siguen valiendo algo. Gastar de verdad es que al final no te quede nada.
 
 > **En pantalla:** Comprar ≠ gastar
 
-**67. Ajolulu** (8:30)  
+**67. Ajolulu** (8:31)  
 Piénsalo con una pizza y una bicicleta. Te comes la pizza, y ese dinero desapareció. Compras la bicicleta, y una parte de ese dinero sigue ahí, con dos ruedas.
 
 > **En pantalla:** Pizza o bicicleta
 
-**68. Tinto** (8:40)  
+**68. Tinto** (8:42)  
 Yo soy pizza. Me toman y se acabó.
 
-**69. Ajolulu** (8:44)  
+**69. Ajolulu** (8:45)  
 Esta idea es viejísima. En mil novecientos dos salió una novela, Los millones de Brewster, sobre un hombre que debe gastar un millón en un año. Y en la película de mil novecientos ochenta y cinco son treinta millones en treinta días, y tiene que terminar sin nada.
 
 > **En pantalla:** Brewster, 1902
 
-**70. Tinto** (9:01)  
+**70. Tinto** (9:03)  
 Yo termino sin nada cada quincena. ¿Dónde reclamo?
 
-**71. Ajolulu** (9:05)  
+**71. Ajolulu** (9:07)  
 ¿Y cómo se gasta sin que quede nada? Con cosas que desaparecen. Por ejemplo, publicidad. En el Super Bowl de dos mil veintiséis, algunos anuncios de treinta segundos costaron diez millones.
 
 > **En pantalla:** 30 segundos: $10 millones
 
-**72. Ajolulu** (9:16)  
+**72. Ajolulu** (9:18)  
 Con cien de esos, listo: mil millones, y no te queda ni un tornillo. Pero también hay fila. Ese año, los espacios se vendieron meses antes.
 
 > **En pantalla:** 100 anuncios = $1.000 millones
 
 
-## 9:26 · Veredicto
+## 9:28 · Veredicto
 
-**73. Ajolulu** (9:26)  
+**73. Ajolulu** (9:28)  
 Entonces, ¿se puede? Si vale comprar acciones, sí. Si tienes que terminar sin nada, en siete días es casi imposible… a menos que abogados y contratos estén listos antes de que arranque el reloj.
 
 > **En pantalla:** El truco: prepararse antes
 
-**74. Ajolulu** (9:39)  
+**74. Ajolulu** (9:41)  
 Porque a cierta altura, el dinero deja de ser el límite. El límite es el tiempo. Y ese no lo venden, ni con mil millones.
 
 > **En pantalla:** El límite es el tiempo
 
-**75. Tinto** (9:48)  
+**75. Tinto** (9:50)  
 Yo vendo tiempo. Cinco minutos por taza.
 
-**76. Ajolulu** (9:51)  
+**76. Ajolulu** (9:53)  
 Y una última cosa. ¿Recuerdas la regla de no regalar? Varios experimentos han encontrado que gastar en otros puede dar un poquito más de alegría que gastar en uno mismo. El efecto es pequeño, y no siempre aparece. Pero este reto te prohíbe justo eso.
 
 > **En pantalla:** Gastar en otros
 
-**77. Tinto** (10:08)  
+**77. Tinto** (10:10)  
 Entonces invítame a algo. A un café no, que es raro.
 
-**78. Ajolulu** (10:12)  
+**78. Ajolulu** (10:14)  
 Ahora te toca a ti. Tienes mil millones y siete días. ¿Qué es lo primero que compras? Escríbelo en los comentarios, y yo te digo cuánto se demora el papeleo.
 
 > **En pantalla:** ¿Qué comprarías primero?
 
-**79. Ajolulu** (10:24)  
+**79. Ajolulu** (10:25)  
 Yo soy Ajolulu. Suscríbete, porque mañana hay otra pregunta rara. ¡Curiosidades con branquias!
 
 > **En pantalla:** ¡Curiosidades con branquias!
 
-**80. Tinto** (10:29)  
+**80. Tinto** (10:30)  
 Firme aquí, aquí… y aquí.
 
 ## Fuentes
