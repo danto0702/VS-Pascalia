@@ -1,5 +1,7 @@
 # Textos de los cortos
 
+**En YouTube Shorts:** usa el mismo texto de cada corto, pero cambia el renglón «El video completo está en el canal de YouTube de Ajolulu.» por «El video completo está en el canal 👆».
+
 Publica primero el video largo. Después, un corto cada dos días, en este orden. En YouTube, usa la opción «Video relacionado» para enlazar el video largo. En todos: «No es contenido para niños» y revisa la casilla de contenido hecho con IA (las voces lo son).
 
 ## Corto 1: La silla vacía

@@ -7,3 +7,5 @@
 5. Miniatura de cada uno de los cinco videos.
 
 Voces: siempre las actuales (Ajolulu: Puck; Tinto: Orus). Publicación: skill `publicar-redes-n8n`, con aprobación previa.
+
+En la descripción de todos los Shorts va siempre: «El video completo está en el canal 👆». En las otras redes: «en el canal de YouTube de Ajolulu».
