@@ -1,0 +1,24 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:L;src:url(lilita-one-latin-400-normal.woff2)}
+*{margin:0}svg{display:block}text{font-family:L;text-anchor:middle}
+</style>
+<!-- Portada de Facebook 2460x1102. La foto de perfil tapa el centro de abajo (x 32-68 %, desde y 47 %); el computador recorta ~9 % arriba y abajo. -->
+<svg id=fb width=2460 height=1102 viewBox="0 0 2460 1102">
+ <defs><radialGradient id=g cx=".5" cy=".3" r=".75"><stop offset=0 stop-color="#3fd0dc"/><stop offset=1 stop-color="#0c9fb0"/></radialGradient>
+ <filter id=peg x=-10% y=-10% width=120% height=120%><feMorphology in=SourceAlpha operator=dilate radius=9 /><feGaussianBlur stdDeviation=1.2 /><feComponentTransfer><feFuncA type=linear slope=4 intercept=-1 /></feComponentTransfer><feComposite in2=SourceAlpha operator=over result=m /><feFlood flood-color=#fff /><feComposite in2=m operator=in /><feMerge><feMergeNode/><feMergeNode in=SourceGraphic /></feMerge></filter></defs>
+ <rect width=2460 height=1102 fill="url(#g)"/><g id=rayos></g><g id=burbujas></g><ellipse cx=1230 cy=1190 rx=1700 ry=230 fill="#0a8796"/>
+ <g id=pj></g>
+ <g transform="translate(1230 57) scale(.53) translate(-1000 -735)"><g id=capas></g><g transform="translate(1000 1470) rotate(-2)"><rect x=-560 y=-62 width=1120 height=124 rx=62 fill="#fff"/><rect x=-546 y=-48 width=1092 height=96 rx=48 fill="#2b1840"/><text y=22 font-size=64 letter-spacing=2 fill="#fff">¡Curiosidades con branquias!</text></g></g>
+</svg>
+<script>
+const t='Ajolulu',c=['#fff','#fff','#fff','#ffd23f','#ffd23f','#ffd23f','#ffd23f'],dy=[0,14,-6,10,-8,10,-4],g=[-5,3,-3,4,-3,3,5],$=i=>document.getElementById(i),R='../out/personajes/';
+let s='';for(let i=0;i<16;i++)s+=`<path d="M1230 330 L1110 -1700 H1350 Z" transform="rotate(${i*22.5} 1230 330)" fill="#fff" opacity=".08"/>`;$('rayos').innerHTML=s;
+s='';for(let k=0;k<30;k++){const r=10+(k*37)%40,x=(k*593)%2460,y=(k*347)%900;if(x>640&&x<1820)continue;s+=`<circle cx=${x} cy=${y} r=${r} fill="#fff" opacity=".22"/>`}$('burbujas').innerHTML=s;
+// [archivo, centro x, base y, alto]
+const Q=[['corcho/pose_01',268,1000,585],['clara/pose_10',585,1035,640],['bip9/pose_01',1850,950,510],['grupo/pose_08',2200,1025,620]];
+Promise.all([document.fonts.load('100px L'),...Q.map(([f])=>new Promise(r=>{const i=new Image;i.onload=()=>r(i);i.src=R+f+'.png'}))]).then(([,...im])=>{
+ $('pj').innerHTML=Q.map(([f,x,b,a],k)=>{const w=a*im[k].width/im[k].height;return `<image href="${R+f}.png" x=${x-w/2} y=${b-a} width=${w} height=${a} filter="url(#peg)"/>`}).join('');
+ const x=document.createElement('canvas').getContext('2d');x.font='560px L';const w=[...t].map(l=>x.measureText(l).width+14),W=w.reduce((a,b)=>a+b);
+ const capa=(dx,d,at)=>{let X=1000-W/2,s='';[...t].forEach((l,i)=>{s+=`<text transform="translate(${X+w[i]/2+dx} ${1300+dy[i]+d}) rotate(${g[i]})" font-size="560" ${at(i)}>${l}</text>`;X+=w[i]});return s},r=(col,n)=>()=>`fill="${col}" stroke="${col}" stroke-width="${n}" stroke-linejoin="round"`;
+ $('capas').innerHTML=capa(0,10,r('#fff',112))+capa(0,18,r('#2b1840',78))+capa(0,0,r('#2b1840',70))+capa(0,0,i=>`fill="${c[i]}"`);document.title='listo '+Math.round(W)})
+</script>
