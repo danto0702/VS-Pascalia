@@ -26,3 +26,15 @@ No se dejan videos sueltos en la carpeta principal.
 ## Miniaturas
 
 Cada video lleva la suya, en su carpeta: `miniatura-horizontal.jpg` (1920x1080) o `miniatura.jpg` (1080x1920), de menos de 2 MB. De dos a cuatro palabras con gancho, sin repetir el título. En las verticales, todo lo importante va entre los pixeles 250 y 1670 de alto. Modelo: `videos/ajolulu-02-enfermedad-x-largo/remotion/src/MiniCorto.tsx`.
+
+## Horario diario (hora de Colombia)
+
+Son 5 videos por día: 1 horizontal y 4 verticales.
+
+- 11:00 a. m. Video largo
+- 1:00 p. m. Resumen
+- 4:00 p. m. Corte 1
+- 6:00 p. m. Corte 2
+- 8:00 p. m. Corte 3
+
+En YouTube se suben antes, en privado y con su hora programada. El flujo «Ajolulu – Publicar en redes» recibe la hora en el dato opcional «Fecha de publicación», por ejemplo `2026-12-27T11:00:00-05:00`. Sin ese dato, el video se queda en privado.
