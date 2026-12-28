@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {Fondo, INK, L, Pj, R, Rayos, Txt, Y} from './base';
-import {OJOS7, PjOjeras} from './Miniatura';
+import {Flecha, OJOS7, PjOjeras} from './Miniatura';
 import {Cara, Foco, Foto, Parpado} from './ojeras';
 
 /** Miniaturas verticales de los cortes. Todo lo importante va entre y=250 e y=1670: la cuadricula de Instagram recorta arriba y abajo. */
@@ -13,8 +13,9 @@ const Rotulo: React.FC<{x: number; y: number; w: number; t: string; s?: number; 
 export const MINIS = ['resumen', 'azul', 'sueno', 'lampara'];
 export const MiniCorto: React.FC<{id: string}> = ({id}) => id === 'resumen' ? (
   <AbsoluteFill><Fondo a="#6B2FD0" b="#150B3A" luz="#FFD97A" x="50% 60%" polvo={false} />
-    <V><Rayos x={540} y={1100} c={Y} op={0.18} /><Lineas l={[['DORMÍ 8 HORAS', 390, 112, '#fff'], ['¿Y ESTO?', 600, 214, Y]]} /></V>
-    <PjOjeras n="milo-07" x={540} base={1980} h={1330} ojos={OJOS7} r={0.08} vb={[1080, 1920]} /></AbsoluteFill>
+    <V><Rayos x={540} y={1100} c={Y} op={0.18} /></V>
+    <PjOjeras n="milo-07" x={540} base={2090} h={1330} ojos={OJOS7} r={0.08} vb={[1080, 1920]} />
+    <V><Lineas l={[['DORMÍ 8 HORAS', 350, 108, '#fff'], ['¿Y ESTAS', 510, 138, '#fff'], ['OJERAS?', 720, 204, Y]]} /><Flecha d="M905 1640 Q985 1500 895 1390" x={822} y={1290} giro={232} /></V></AbsoluteFill>
 ) : id === 'azul' ? (
   <AbsoluteFill><Fondo a="#3F5BE0" b="#0E1240" luz="#9EC5FF" x="50% 55%" polvo={false} />
     <V><Lineas l={[['TU SANGRE', 380, 165, '#fff'], ['NO ES AZUL', 575, 154, Y]]} /><Parpado id="ma" x={540} y={945} s={1.02} fuerza={0.8} venas={1} /><g transform="translate(790 1440)"><path d="M0 -190 Q142 4 108 104 Q76 194 0 194 Q-76 194 -108 104 Q-142 4 0 -190 Z" fill="#E3203F" {...L} strokeWidth="14" /><path d="M-50 94 Q-42 138 0 146" stroke="#fff" strokeWidth="18" fill="none" strokeLinecap="round" /></g></V>

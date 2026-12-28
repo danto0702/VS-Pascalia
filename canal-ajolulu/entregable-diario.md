@@ -25,7 +25,7 @@ No se dejan videos sueltos en la carpeta principal.
 
 ## Miniaturas
 
-Cada video lleva la suya, en su carpeta: `miniatura-horizontal.jpg` (1920x1080) o `miniatura.jpg` (1080x1920), de menos de 2 MB. De dos a cuatro palabras con gancho, sin repetir el título. En las verticales, todo lo importante va entre los pixeles 250 y 1670 de alto. Modelo: `videos/ajolulu-02-enfermedad-x-largo/remotion/src/MiniCorto.tsx`.
+Cada video lleva la suya, en su carpeta: `miniatura-horizontal.jpg` (1920x1080) o `miniatura.jpg` (1080x1920), de menos de 2 MB. La miniatura debe mostrar con claridad de qué trata el video: el tema va escrito, es la palabra más grande, y el dibujo lo muestra (si hace falta, con una flecha). Hasta seis palabras con gancho, sin copiar el título completo. En las verticales, todo lo importante va entre los pixeles 250 y 1670 de alto. Modelo: `Miniatura.tsx` y `MiniCorto.tsx` (resumen) en `videos/ajolulu-04-ojeras/remotion/src/`.
 
 ## Horario diario (hora de Colombia)
 
