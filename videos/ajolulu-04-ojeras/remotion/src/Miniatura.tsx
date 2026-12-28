@@ -11,4 +11,4 @@ export const Flecha: React.FC<{d: string; x: number; y: number; giro: number; s?
 export const Miniatura: React.FC = () => <AbsoluteFill><Fondo a="#6B2FD0" b="#150B3A" luz="#FFD97A" x="72% 45%" polvo={false} />
   <Svg><Rayos x={1400} y={480} c={Y} op={0.16} /></Svg>
   <PjOjeras n="milo-07" x={395} base={1560} h={1520} ojos={OJOS7} r={0.08} vb={[1920, 1080]} />
-  <Svg>{[50, 0].flatMap((b) => ([["DORMÍ 8 HORAS", 180, 116, "#fff"], ["¿Y ESTAS", 375, 170, "#fff"], ["OJERAS?", 580, 200, Y]] as const).map(([t, y, z, c]) => <Txt key={`${t}${b}`} x={1392} y={y} s={z} c={c} borde={b || undefined}>{t}</Txt>))}<Flecha d="M1300 890 Q1040 895 836 702" x={752} y={630} giro={222} s={1.05} /></Svg></AbsoluteFill>;
+  <Svg>{[50, 0].flatMap((b) => ([["¿QUÉ SON", 215, 184, "#fff"], ["LAS", 380, 150, "#fff"], ["OJERAS?", 585, 200, Y]] as const).map(([t, y, z, c]) => <Txt key={`${t}${b}`} x={1392} y={y} s={z} c={c} borde={b || undefined}>{t}</Txt>))}<Flecha d="M1300 890 Q1040 895 836 702" x={752} y={630} giro={222} s={1.05} /></Svg></AbsoluteFill>;
