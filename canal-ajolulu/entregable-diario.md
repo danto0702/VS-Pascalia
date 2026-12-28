@@ -12,6 +12,12 @@ Voces: siempre las actuales (Ajolulu: Puck; Tinto: Orus). Publicación: skill `p
 
 En la descripción de todos los Shorts va siempre: «El video completo está en el canal 👆». En las otras redes: «en el canal de YouTube de Ajolulu».
 
+## Final de cada video
+
+El largo y el Short terminan recomendando un video anterior del canal, ya publicado y relacionado con el tema. Ajolulu o Tinto lo mencionan con una frase que dé curiosidad, y en pantalla se ven su miniatura y su título (no solo el logo). En la descripción del largo va el enlace.
+
+En YouTube Studio se pone a mano: en el largo, en la pantalla final; en el Short, en «Video relacionado».
+
 ## Carpetas en Drive
 
 Cada publicación tiene su carpeta y, dentro, cada video tiene la suya con todo lo necesario:

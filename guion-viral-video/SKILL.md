@@ -55,6 +55,9 @@ Estructura de `guion.md`:
 - **Transición:**
 - **Motor:** Remotion, Manim o Motion Canvas
 
+## Video anterior
+Cuál se recomienda, su enlace, y la frase exacta que lo menciona
+
 ## Miniatura
 ## Títulos alternativos
 ## Descripción y hashtags
@@ -62,6 +65,18 @@ Estructura de `guion.md`:
 ```
 
 En "Visual en el centro" describe algo dibujable con formas, texto, íconos y movimiento. "Un empresario estresado" no se puede programar; "un reloj cuyas agujas se aceleran hasta desaparecer" sí. Si el video necesita imágenes reales, pídeselas al usuario.
+
+### El final siempre recomienda un video anterior
+
+Todo video, largo o corto, termina recomendando **un video anterior del mismo canal**. Así quien llegó hasta el final sigue viendo, en vez de irse.
+
+- Elige uno **ya publicado** y que tenga relación con el tema. Si no sabes cuáles hay, mira la lista del canal o pregúntale al usuario. No menciones uno que todavía no ha salido.
+- El personaje lo dice en una frase que despierta curiosidad y une los dos temas, por ejemplo: «Y si crees que esto es raro, mira qué pasaría si vieras el futuro diez segundos antes». Evita el «mira mis otros videos».
+- En pantalla se ven la miniatura y el título de ese video, no solo el logo.
+- **Largo:** la recomendación va hablada en la última escena, y la pantalla final (de 5 a 20 segundos) deja el recuadro donde se pone ese video en YouTube Studio.
+- **Corto:** una sola frase, de 2 a 4 segundos. No admite pantalla final: el enlace se pone en Studio como «Video relacionado».
+- El enlace también va en la descripción del largo.
+- Si es el primer video del canal, invita a suscribirse y dilo en «Por confirmar».
 
 Valida antes de entregar y corrige los errores:
 
@@ -84,4 +99,4 @@ Construye una animación propia por escena. La plantilla sola da fondo y texto, 
 
 Antes de entregar, mira de verdad fotogramas del inicio, medio y final de cada escena, en horizontal y vertical. Comprueba que el fotograma 0 ya se entiende, que nada importante cae fuera de la franja central, que el texto no pisa el dibujo y que se lee a tamaño de celular.
 
-Entrega el horizontal, el vertical, la miniatura y la portada vertical, y di con claridad qué falta, por ejemplo la voz o la música.
+Entrega el horizontal, el vertical, la miniatura y la portada vertical, y di con claridad qué falta, por ejemplo la voz o la música. Recuerda al usuario poner en YouTube Studio el video recomendado: en la pantalla final del largo o en «Video relacionado» del corto.
