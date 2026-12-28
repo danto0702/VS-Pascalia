@@ -1,0 +1,31 @@
+{
+  "name": "estilos-animacion",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "tipos": "tsc -p . --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/caveat": "6.0.1",
+    "@fontsource-variable/fredoka": "6.0.0",
+    "@fontsource-variable/sora": "6.0.1",
+    "@fontsource/anton": "6.0.1",
+    "@fontsource/instrument-serif": "6.0.0",
+    "@fontsource/press-start-2p": "6.0.0",
+    "@fontsource/shippori-mincho": "6.0.0",
+    "@fontsource/tilt-neon": "6.0.1",
+    "@fontsource/vt323": "6.0.1",
+    "@react-three/fiber": "9.8.2",
+    "@remotion/cli": "4.0.552",
+    "@remotion/three": "4.0.552",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.552",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/three": "0.188.0",
+    "typescript": "7.1.2"
+  }
+}
