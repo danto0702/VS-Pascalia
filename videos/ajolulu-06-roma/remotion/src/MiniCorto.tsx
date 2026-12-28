@@ -11,8 +11,8 @@ const Rotulo: React.FC<{x: number; y: number; w: number; t: string; s?: number; 
 
 export const MINIS = ['resumen', 'encendedor', 'dientes', 'reloj'];
 export const MiniCorto: React.FC<{id: string}> = ({id}) => id === 'resumen' ? (
-  <AbsoluteFill><V><g transform="translate(-420 0) scale(1.8)"><Calle casas={false} /></g><Coliseo x={600} y={1290} s={0.98} /><rect width="1080" height="1920" fill="#2A0F3A" opacity=".3" /><Act n="viajero-06" x={730} y={1760} h={860} /><Lineas l={[['SOLO CON', 390, 160, '#fff'], ['TU MOCHILA', 575, 150, Y]]} /></V>
-    <Pj n="milo-07" x={250} base={1880} h={640} /><V><Rotulo x={760} y={1680} w={540} t="ROMA, AÑO 125" s={56} c={R} tc="#fff" /></V></AbsoluteFill>
+  <AbsoluteFill><V><g transform="translate(-420 0) scale(1.8)"><Calle casas={false} /></g><Coliseo x={600} y={1290} s={0.98} /><rect width="1080" height="1920" fill="#2A0F3A" opacity=".3" /><Act n="viajero-06" x={730} y={1780} h={860} /><Lineas l={[['TU MOCHILA EN LA', 350, 96, '#fff'], ['ANTIGUA', 520, 176, Y], ['ROMA', 730, 214, Y]]} /></V>
+    <Pj n="milo-07" x={250} base={1880} h={640} /></AbsoluteFill>
 ) : id === 'encendedor' ? (
   <AbsoluteFill><Fondo a="#C2461E" b="#2A0F1E" luz={Y} x="60% 50%" polvo={false} />
     <V><Rayos x={640} y={1000} c={Y} op={0.18} /><Lineas l={[['ESTO, EN ROMA', 380, 126, '#fff'], ['¿ERA MAGIA?', 565, 150, Y]]} /><Encendedor x={650} y={1130} s={1.75} giro={8} /><Act n="pueblo-03" x={880} y={1830} h={560} /></V>

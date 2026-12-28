@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {Fondo, INK, L, Pj, R, Rayos, Txt, Y} from './base';
-import {Bici, Billete, Camion, Isla, Mar, Montana, Papeleo, Pizza, VE} from './dinero';
+import {Bici, Billete, Camion, Isla, Mar, Montana, Pizza, VE} from './dinero';
 
 /** Miniaturas verticales de los cortes. Todo lo importante va entre y=250 e y=1670: la cuadricula de Instagram recorta arriba y abajo. */
 const V: React.FC<{children: React.ReactNode}> = ({children}) => <AbsoluteFill><svg viewBox="0 0 1080 1920" width="1080" height="1920">{children}</svg></AbsoluteFill>;
@@ -12,8 +12,8 @@ const Rotulo: React.FC<{x: number; y: number; w: number; t: string; s?: number; 
 export const MINIS = ['resumen', 'toneladas', 'isla', 'gastar'];
 export const MiniCorto: React.FC<{id: string}> = ({id}) => id === 'resumen' ? (
   <AbsoluteFill><Fondo a="#1E9A5B" b="#0A2A2E" luz="#FFE98A" x="50% 60%" polvo={false} />
-    <V><Rayos x={540} y={1100} c={Y} op={0.18} /><Lineas l={[['GÁSTALO', 400, 186, '#fff'], ['TODO', 620, 250, Y]]} /><Papeleo x={770} y={1640} s={1.35} alto={13} /><Billete x={170} y={820} s={1.3} giro={-20} /><Billete x={960} y={780} s={1.1} giro={24} /></V>
-    <Pj n="milo-07" x={310} base={1880} h={960} /></AbsoluteFill>
+    <V><Rayos x={540} y={1100} c={Y} op={0.18} /><Lineas l={[['¿GASTAR', 355, 130, '#fff'], ['MIL', 510, 160, Y], ['MILLONES', 700, 176, Y]]} /><Montana x={700} y={1800} s={0.95} filas={6} /><Billete x={150} y={480} s={1.1} giro={-20} /><Billete x={935} y={470} s={1.1} giro={24} /><Rotulo x={540} y={850} w={760} t="EN 7 DÍAS?" s={116} c={R} tc="#fff" /></V>
+    <Pj n="milo-07" x={300} base={1900} h={860} /></AbsoluteFill>
 ) : id === 'toneladas' ? (
   <AbsoluteFill><Fondo a="#C77B2F" b="#2A1033" luz={Y} x="50% 55%" polvo={false} />
     <V><Rayos x={540} y={1000} c={Y} op={0.16} /><Lineas l={[['ESTO PESA', 380, 160, '#fff'], ['10 TONELADAS', 560, 122, Y]]} /><Camion x={560} y={1390} s={1.42}><Montana x={-105} y={-96} s={0.52} filas={6} /></Camion></V>

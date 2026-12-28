@@ -25,7 +25,15 @@ No se dejan videos sueltos en la carpeta principal.
 
 ## Miniaturas
 
-Cada video lleva la suya, en su carpeta: `miniatura-horizontal.jpg` (1920x1080) o `miniatura.jpg` (1080x1920), de menos de 2 MB. La miniatura debe mostrar con claridad de qué trata el video: el tema va escrito, es la palabra más grande, y el dibujo lo muestra (si hace falta, con una flecha). Hasta seis palabras con gancho, sin copiar el título completo. En las verticales, todo lo importante va entre los pixeles 250 y 1670 de alto. Modelo: `Miniatura.tsx` y `MiniCorto.tsx` (resumen) en `videos/ajolulu-04-ojeras/remotion/src/`.
+**Regla principal: con solo ver la miniatura debe quedar muy claro de qué trata el video**, sin leer el título. Aplica a los cinco videos, también a los cortes.
+
+- El tema va escrito con su nombre (OJERAS, MIL MILLONES, ANTIGUA ROMA) y es lo más grande, en amarillo.
+- El dibujo muestra ese mismo tema: las ojeras, la montaña de billetes, el Coliseo con la mochila. Si hace falta, una flecha lo señala.
+- No sirven frases que solo dan intriga y no dicen el tema: «NO ES SUEÑO», «¿Y ESTO?», «GÁSTALO TODO», «¿ERES MAGO?».
+- Hasta siete palabras. Sirve la pregunta que responde el video: «¿QUÉ SON LAS OJERAS?», «¿GASTAR MIL MILLONES EN 7 DÍAS?», «TU MOCHILA EN LA ANTIGUA ROMA».
+- Prueba antes de entregar: verla en pequeño, tapar el título y preguntarse de qué trata. Si no se sabe, se rehace.
+
+Cada video lleva la suya, en su carpeta: `miniatura-horizontal.jpg` (1920x1080) o `miniatura.jpg` (1080x1920), de menos de 2 MB. En las verticales, todo lo importante va entre los pixeles 250 y 1670 de alto; en la horizontal, la esquina inferior derecha queda libre. Modelos: `Miniatura.tsx` y `MiniCorto.tsx` (resumen) en `videos/ajolulu-04-ojeras`, `ajolulu-05-mil-millones` y `ajolulu-06-roma`, carpeta `remotion/src/`.
 
 ## Horario diario (hora de Colombia)
 

@@ -21,10 +21,11 @@ Evita saludos, presentaciones, logos animados y "en este video te voy a contar".
 - En cortos, busca que el final enlace con el inicio para que se repita sin corte.
 
 ## Título
-Propón 5 opciones de tipos distintos y recomienda una. Beneficio o tensión al principio, unos 60 caracteres máximo. No repite el texto de la miniatura: se complementan.
+Propón 5 opciones de tipos distintos y recomienda una. Beneficio o tensión al principio, unos 60 caracteres máximo. No copia completo el texto de la miniatura: se complementan, pero los dos nombran el tema.
 
 ## Miniatura
-- Máximo 4 palabras, un solo foco y contraste fuerte.
+- **Con solo ver la miniatura debe quedar muy claro de qué trata el video**, sin leer el título. El tema va escrito con su nombre, es lo más grande, y el dibujo lo muestra (con una flecha si ayuda). No sirven frases que solo dan intriga, como «NO ES SUEÑO» o «¿Y ESTO?»; sí sirve «¿QUÉ SON LAS OJERAS?».
+- Hasta siete palabras, un solo foco y contraste fuerte.
 - Se tiene que entender al tamaño de una uña.
 - Lo importante va en el centro, para que la misma sirva como portada vertical.
 - Deja libre la esquina inferior derecha: YouTube pone ahí la duración.
