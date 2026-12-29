@@ -1,0 +1,5 @@
+import React from 'react';
+import {Img, staticFile} from 'remotion';
+import {brota, Fondo, Svg, T, Txt, useE, va, Y} from './base';
+/** Pantalla final: los dos recuadros marcan donde van el video sugerido y la suscripcion en YouTube Studio. */
+export const Cierre: React.FC = () => { const {f} = useE(); return <div style={{position: 'absolute', inset: 0, opacity: va(f, 0, 0.35)}}><Fondo a="#0E8FA6" b="#0F2A5A" luz={Y} x="30% 50%" /><Img src={staticFile('personajes/logo.png')} style={{position: 'absolute', left: 90, top: 210, width: 780, transform: `scale(${brota(f, 0.15)})`}} /><Svg><g opacity={va(f, 0.6, 1)}><image href={staticFile('video-anterior.jpg')} x="960" y="300" width="840" height="472" preserveAspectRatio="xMidYMid slice" /><rect x="960" y="300" width="840" height="472" rx="26" fill="none" stroke="#fff" strokeWidth="12" /><Txt x={1380} y={250} s={58} c={Y} borde={14}>Sigue con este</Txt></g><g opacity={va(f, 0.9, 1.3)}><circle cx="1380" cy="910" r="100" fill="#ffffff" fillOpacity=".08" stroke="#fff" strokeWidth="6" strokeDasharray="28 20" /><Txt x={1510} y={928} s={50} c="#fff" a="start">Suscríbete</Txt></g></Svg></div>; };

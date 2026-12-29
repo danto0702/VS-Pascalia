@@ -55,7 +55,7 @@ No se dejan videos sueltos en la carpeta principal.
 | Mil millones | milo-07 | Primer plano a la izquierda, texto a la derecha, rayos, billetes |
 | Antigua Roma | milo-07 | Ajolulu a la izquierda, texto arriba, calle de Roma |
 
-Rediseños del 29 de diciembre (esperan aprobación para reemplazar a los de arriba):
+Rediseños del 29 de diciembre (ya puestos en YouTube y en Drive; reemplazan a los de arriba):
 
 | Video | Pose | Diseño |
 |---|---|---|
@@ -63,6 +63,8 @@ Rediseños del 29 de diciembre (esperan aprobación para reemplazar a los de arr
 | Mil millones | milo-09 | Ajolulu pequeño sobre una montaña de billetes, texto en columna a la izquierda, cielo azul |
 | Futuro 10 segundos | milo-06 | Celular enorme a la izquierda, letrero en el centro, Ajolulu a la derecha, fondo naranja |
 | Enfermedad X | milo-10 | X gigante al centro con Ajolulu serio delante, fondo claro |
+| País con 100 personas | sin Ajolulu (solo su silueta en la bandera) | Isla vista desde arriba llena de gente, bandera roja gigante al centro, mar turquesa, texto a los dos lados |
+| País con 100 personas (Short) | sin Ajolulu | Silla amarilla vacía y fila de candidatos detrás, fondo coral, texto arriba |
 
 Cada video lleva la suya, en su carpeta: `miniatura-horizontal.jpg` (1920x1080) o `miniatura.jpg` (1080x1920), de menos de 2 MB. En las verticales, todo lo importante va entre los pixeles 250 y 1670 de alto; en la horizontal, la esquina inferior derecha queda libre. Modelos: `Miniatura.tsx` y `MiniCorto.tsx` (resumen) en `videos/ajolulu-04-ojeras`, `ajolulu-05-mil-millones` y `ajolulu-06-roma`, carpeta `remotion/src/`.
 
