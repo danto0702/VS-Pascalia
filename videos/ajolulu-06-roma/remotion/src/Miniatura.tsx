@@ -1,10 +1,14 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
-import {INK, Pj, Svg, Txt, Y} from './base';
-import {Act, Brillo, Calle, Coliseo} from './roma';
-/** Miniatura horizontal. La esquina inferior derecha queda libre: ahi YouTube pone la duracion. */
-export const Miniatura: React.FC = () => <AbsoluteFill>
-  <Svg><Calle casas={false} /><Coliseo x={1500} y={800} s={1.02} /><rect width="1920" height="1080" fill="#2A0F3A" opacity=".34" /><Brillo x={1060} y={700} r={520} op={0.95} /><Act n="soldado-02" x={1660} y={1100} h={660} flip /><Act n="viajero-02" x={1060} y={1110} h={700} /></Svg>
-  <Pj n="milo-07" x={330} base={1300} h={870} />
-  <Svg>{[56, 0].flatMap((b) => ([['TU MOCHILA EN LA', 960, 160, 126, '#fff'], ['ANTIGUA ROMA', 960, 365, 208, Y]] as const).map(([t, x, y, z, c]) => <Txt key={`${t}${b}`} x={x} y={y} s={z} c={c} borde={b || undefined}>{t}</Txt>))}</Svg></AbsoluteFill>;
-void INK;
+import {Svg, Txt, Y} from './base';
+import {Act, Brillo, Calle, Coliseo, Encendedor, Obj} from './roma';
+/** Miniatura horizontal: de noche, el soldado ve prender el encendedor. Sin Ajolulu. La esquina inferior derecha queda libre para la duracion. */
+export const Miniatura: React.FC = () => <AbsoluteFill><Svg>
+  <Calle casas={false} noche={0.72} /><Coliseo x={420} y={800} s={0.95} />
+  <rect width="1920" height="1080" fill="#0B0A3A" opacity=".42" />
+  <Brillo x={880} y={330} r={760} c="#FFB23C" op={0.75} />
+  <Act n="soldado-05" x={1440} y={1330} h={1320} quieto flip={false} />
+  <Obj n="objeto-02" x={270} y={430} h={620} giro={-8} />
+  <Encendedor x={850} y={480} s={1.5} giro={-6} />
+  <Txt x={40} y={890} s={128} c="#fff" borde={44} a="start">TU MOCHILA EN LA</Txt><Txt x={40} y={1045} s={176} c={Y} borde={52} a="start">ANTIGUA ROMA</Txt>
+</Svg></AbsoluteFill>;
