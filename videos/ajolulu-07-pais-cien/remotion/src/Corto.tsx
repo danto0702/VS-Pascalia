@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Audio, Img, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
 import {brota, FPS, INK, inicio, rnd, Txt, Y} from './base';
 import {FUENTE} from './fuente';
-import {Largo} from './Root';
+import {COLA, Largo} from './Root';
 import tiempos from './tiempos.json';
 
 type Def = {tramos: [number, number][]; gancho: [string, string][]; fondo: [string, string]; pose: string; cta: string};
@@ -29,6 +29,7 @@ export const Corto: React.FC<{id: string}> = ({id}) => {
     <AbsoluteFill style={{background: `linear-gradient(170deg, ${c.fondo[0]}, ${c.fondo[1]})`, overflow: 'hidden'}}>
       {Array.from({length: 22}, (_, j) => <div key={j} style={{position: 'absolute', left: rnd(`q${j}`) * 1080, top: ((rnd(`r${j}`) * 1920 - f * (0.6 + (j % 4) * 0.3)) % 1920 + 1920) % 1920, width: 10 + (j % 5) * 6, height: 10 + (j % 5) * 6, borderRadius: 40, background: '#fff', opacity: 0.1}} />)}
       {qs.map((z) => <Sequence key={z.desde} from={z.desde} durationInFrames={z.n} layout="none"><Audio src={staticFile('audio.m4a')} startFrom={Math.round(z.de * FPS)} volume={(q) => interpolate(q, [0, 3, z.n - 4, z.n], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} /></Sequence>)}
+      <Sequence from={fin} layout="none"><Audio src={staticFile('audio.m4a')} startFrom={Math.round((tiempos.fin + COLA - TARJETA) * FPS)} /></Sequence>
       {f < fin ? <>
         <svg width="1080" height="1920" style={{position: 'absolute'}}>{c.gancho.map(([s, col], j) => { const ult = j === c.gancho.length - 1; return <Txt key={j} x={540} y={[195, 310, 492][j]} s={ult ? Math.min(150, 960 / (s.length * 0.68)) : 96} c={col} borde={30}>{s}</Txt>; })}</svg>
         <div style={{position: 'absolute', left: 0, top: 548, width: 1080, height: 607.5, overflow: 'hidden', borderTop: '10px solid #fff', borderBottom: '10px solid #fff', boxSizing: 'content-box'}}><div style={{position: 'absolute', width: 1920, height: 1080, transformOrigin: '0 0', transform: 'scale(.5625)'}}>{qs.map((z) => f >= z.desde && f < z.desde + z.n ? <Sequence key={z.desde} from={z.desde - Math.round(z.de * FPS)} layout="none"><Largo /></Sequence> : null)}</div></div>
