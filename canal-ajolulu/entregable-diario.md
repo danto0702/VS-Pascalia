@@ -38,6 +38,23 @@ No se dejan videos sueltos en la carpeta principal.
 - Hasta siete palabras. Sirve la pregunta que responde el video: «¿QUÉ SON LAS OJERAS?», «¿GASTAR MIL MILLONES EN 7 DÍAS?», «TU MOCHILA EN LA ANTIGUA ROMA».
 - Prueba antes de entregar: verla en pequeño, tapar el título y preguntarse de qué trata. Si no se sabe, se rehace.
 
+**Segunda regla: ninguna miniatura repite el patrón de las anteriores.** Vistas juntas en el canal, no deben parecer la misma plantilla.
+
+- La pose y la expresión de Ajolulu son distintas a las de las últimas cinco miniaturas, y no se usa la misma imagen del ajolote. La de manos en la cara y boca abierta (`milo-07`) queda descansando: ya salió en los cinco primeros videos largos.
+- Cambian también al menos tres de estas cosas frente a la anterior: lado y tamaño del personaje, encuadre (primer plano, cuerpo entero, de espaldas), fondo (escena del tema en vez de rayos de luz), lugar y forma del texto, colores, y quién protagoniza.
+- Ajolulu no tiene que salir siempre: puede protagonizar Tinto, otro personaje o el objeto del tema.
+- El largo y el Short del mismo día tampoco comparten diseño.
+- Se conserva lo que identifica al canal: la letra y el tema en grande.
+- Prueba antes de entregar: poner la nueva junto a las últimas cinco. Si parece de la misma plantilla, se rehace. Después se anota abajo.
+
+| Video | Pose | Diseño |
+|---|---|---|
+| Enfermedad X | milo-07 | Ajolulu a la izquierda, texto a la derecha, rayos |
+| Futuro 10 segundos | milo-07 | Ajolulu a la izquierda, texto a la derecha, rayos |
+| Ojeras | milo-07 | Primer plano a la izquierda, texto a la derecha, rayos, flecha |
+| Mil millones | milo-07 | Primer plano a la izquierda, texto a la derecha, rayos, billetes |
+| Antigua Roma | milo-07 | Ajolulu a la izquierda, texto arriba, calle de Roma |
+
 Cada video lleva la suya, en su carpeta: `miniatura-horizontal.jpg` (1920x1080) o `miniatura.jpg` (1080x1920), de menos de 2 MB. En las verticales, todo lo importante va entre los pixeles 250 y 1670 de alto; en la horizontal, la esquina inferior derecha queda libre. Modelos: `Miniatura.tsx` y `MiniCorto.tsx` (resumen) en `videos/ajolulu-04-ojeras`, `ajolulu-05-mil-millones` y `ajolulu-06-roma`, carpeta `remotion/src/`.
 
 ## Horario diario (hora de Colombia)

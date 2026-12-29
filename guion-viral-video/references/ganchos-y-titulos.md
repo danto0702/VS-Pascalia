@@ -25,6 +25,7 @@ Propón 5 opciones de tipos distintos y recomienda una. Beneficio o tensión al 
 
 ## Miniatura
 - **Con solo ver la miniatura debe quedar muy claro de qué trata el video**, sin leer el título. El tema va escrito con su nombre, es lo más grande, y el dibujo lo muestra (con una flecha si ayuda). No sirven frases que solo dan intriga, como «NO ES SUEÑO» o «¿Y ESTO?»; sí sirve «¿QUÉ SON LAS OJERAS?».
+- **No repite el patrón de las anteriores del canal.** Compárala con las últimas cinco: otra pose y expresión del personaje (nunca la misma imagen), y al menos tres cambios entre lado, tamaño, encuadre, fondo, lugar del texto, colores y protagonista. Si juntas parecen una plantilla, rehazla.
 - Hasta siete palabras, un solo foco y contraste fuerte.
 - Se tiene que entender al tamaño de una uña.
 - Lo importante va en el centro, para que la misma sirva como portada vertical.
