@@ -406,3 +406,19 @@ Se menciona en la penúltima frase, y en pantalla aparecen su miniatura y su tí
 - El agua de los pozos de Jamestown: [Colonial Williamsburg](https://www.slaveryandremembrance.org/Foundation/journal/Winter07/starving.cfm)
 - 98 personas para una nave: [MIT Technology Review](https://www.technologyreview.com/s/611485/this-is-how-many-people-wed-have-to-send-to-proxima-centauri-to-make-sure-someone-actually/)
 - Más de diez mil personas: Smith, 2014: [Centauri Dreams](https://www.centauri-dreams.org/2014/04/08/optimal-worldship-populations/)
+
+
+## Short: resumen del video
+
+1. **Ajolulu:** Fundas un país con cien personas, y tiene que llegar vivo al día treinta. ¿A quién eliges?
+2. **Ajolulu:** Primero, catorce para el agua y la limpieza. Sin eso, se enferman todos.
+3. **Ajolulu:** Treinta y cuatro para la comida. Las papas tardan unos cien días, así que el primer mes hay reservas… y rábanos.
+4. **Tinto:** Qué banquete.
+5. **Ajolulu:** Diez para la salud. Un solo médico no basta: en la Antártida, uno tuvo que operarse a sí mismo.
+6. **Ajolulu:** Veintidós que arreglen todo lo que se rompe. Y diez que enseñen, cuiden y calmen las peleas.
+7. **Ajolulu:** Seis artistas, porque un buen cuento también ayuda a cooperar. Y cuatro comodines, que aprenden de todo.
+8. **Ajolulu:** Día veinte: ¡tormenta! Tu electricista se rompe un brazo, y una comodín conecta los cables.
+9. **Ajolulu:** Día treinta: ¡cien de cien! ¿El secreto? Cada uno sabe su oficio, y también el de alguien más.
+10. **Ajolulu:** ¿Y tú, qué oficio tendrías?
+11. **Tinto:** Ministro del Desayuno.
+12. **Ajolulu:** Y si prefieres mil millones de dólares, mira este video.

@@ -467,11 +467,11 @@ cuatro personas que saben de comida.
 ¿Quién la arregla?
 
 108
-00:04:37,783 --> 00:04:39,273
+00:04:37,783 --> 00:04:39,243
 - Yo le puedo gritar.
 
 109
-00:04:39,313 --> 00:04:41,050
+00:04:39,283 --> 00:04:41,050
 - A veces funciona.
 
 110
@@ -709,11 +709,11 @@ bien. Reglas que se recuerdan…
 porque son divertidas.
 
 162
-00:07:05,050 --> 00:07:09,120
+00:07:05,050 --> 00:07:08,690
 - Yo cuento uno: había una vez un café.
 
 163
-00:07:09,160 --> 00:07:10,050
+00:07:08,730 --> 00:07:10,050
 - Fin.
 
 164

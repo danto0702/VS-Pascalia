@@ -3,6 +3,7 @@ import {AbsoluteFill, Easing, Img, interpolate, random, spring, staticFile, useC
 import {FUENTE} from './fuente';
 import {CONGO, FRONTERAS, MALASIA, TIERRA} from './mapa';
 import tiempos from './tiempos.json';
+import corto from './tiempos-short.json';
 
 export const FPS = 30, INK = '#1B1040', Y = '#FFD23F', T = '#12B5C4', R = '#FF5C7A', V = '#7BC950', M = '#8A5CF6', CREMA = '#FFFBEF';
 export const COL = ['#FF7FA5', '#7BC950', '#FF9B42', '#4FA3FF', '#B07BFF', '#F9D44A'];
@@ -14,9 +15,10 @@ export const brota = (f: number, t: number, damping = 11) => (f <= t * FPS ? 0 :
 export const rnd = (s: string | number) => random(`k${s}`);
 
 type Dato = {inicio: number; palabras: [string, number][]};
-const E = tiempos.escenas as unknown as Record<string, Dato>;
+/** Las escenas del Short se numeran desde la 101 (la 101 es su primera frase). */
+const E = {...tiempos.escenas, ...Object.fromEntries(Object.entries(corto.escenas).map(([k, e]) => [`e${100 + Number(k.slice(1))}`, e]))} as unknown as Record<string, Dato>;
 const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g, '');
-export const inicio = (n: number) => E[`e${String(n).padStart(2, '0')}`]?.inicio ?? tiempos.fin;
+export const inicio = (n: number) => E[`e${String(n).padStart(2, '0')}`]?.inicio ?? (n > 100 ? corto.fin : tiempos.fin);
 /** Segundo de la escena en que se dice una palabra (por su comienzo). */
 export const dice = (n: number, p: string, vez = 1) => {
   const t = E[`e${String(n).padStart(2, '0')}`].palabras.filter(([w]) => norm(w).startsWith(p))[vez - 1];
@@ -26,7 +28,7 @@ export const dice = (n: number, p: string, vez = 1) => {
 export const Esc = createContext(1);
 export const useE = () => {
   const n = useContext(Esc), f = useCurrentFrame();
-  const v = tiempos.volumen[Math.min(tiempos.volumen.length - 1, Math.round(inicio(n) * FPS) + f)] ?? 0;
+  const vol = n > 100 ? corto.volumen : tiempos.volumen, v = vol[Math.min(vol.length - 1, Math.round(inicio(n) * FPS) + f)] ?? 0;
   return {n, f, v, d: inicio(n + 1) - inicio(n), w: (p: string, vez = 1) => dice(n, p, vez)};
 };
 

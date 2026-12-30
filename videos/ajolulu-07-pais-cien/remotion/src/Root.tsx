@@ -5,7 +5,7 @@ import {PARTE1} from './escenas1';
 import {PARTE2} from './escenas2';
 import {Marcador} from './pais';
 import {Cierre} from './cierre';
-import {Corto, CORTES, largoCorto} from './Corto';
+import {Resumen, LARGO_RESUMEN} from './Resumen';
 import {Miniatura} from './Miniatura';
 import {MiniCorto, MINIS} from './MiniCorto';
 import tiempos from './tiempos.json';
@@ -27,4 +27,4 @@ export const Largo: React.FC<{voz?: boolean}> = ({voz}) => (
     {voz ? <Audio src={staticFile('audio.m4a')} /> : null}
   </AbsoluteFill>
 );
-export const Root: React.FC = () => <><Composition id="Largo" component={Largo} defaultProps={{voz: false}} width={1920} height={1080} fps={FPS} durationInFrames={Math.round((tiempos.fin + COLA) * FPS)} /><Still id="Miniatura" component={Miniatura}  width={1920} height={1080} />{MINIS.map((id) => <Still key={id} id={`Mini-${id}`} component={MiniCorto} defaultProps={{id}} width={1080} height={1920} />)}{Object.keys(CORTES).map((id) => <Composition key={id} id={`Corto-${id}`} component={Corto} defaultProps={{id}} width={1080} height={1920} fps={FPS} durationInFrames={largoCorto(id)} />)}</>;
+export const Root: React.FC = () => <><Composition id="Largo" component={Largo} defaultProps={{voz: false}} width={1920} height={1080} fps={FPS} durationInFrames={Math.round((tiempos.fin + COLA) * FPS)} /><Still id="Miniatura" component={Miniatura}  width={1920} height={1080} />{MINIS.map((id) => <Still key={id} id={`Mini-${id}`} component={MiniCorto} defaultProps={{id}} width={1080} height={1920} />)}<Composition id="Resumen" component={Resumen} width={1080} height={1920} fps={FPS} durationInFrames={LARGO_RESUMEN} /></>;

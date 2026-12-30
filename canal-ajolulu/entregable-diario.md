@@ -2,15 +2,21 @@
 
 1. Video horizontal de 10 minutos para YouTube.
 2. Subtítulos.
-3. Un video vertical para Reels y Shorts.
+3. Un video vertical para Reels y Shorts: un resumen propio de todo el video.
 4. Título y descripción de cada uno de los dos videos.
 5. Miniatura de cada uno de los dos videos.
 
 Desde el 28 de diciembre de 2026 son 2 videos por día: 1 largo y 1 Short (antes eran 5).
 
-Voces: siempre las actuales (Ajolulu: Puck; Tinto: Orus). Publicación: skill `publicar-redes-n8n`, con aprobación previa.
+Voces: siempre las actuales (Ajolulu: Puck; Tinto: Orus). El generador cambia el tono de una toma a otra: antes de animar se mide cada frase de Tinto con `voz/tono_tinto.py` y se regraban las que salgan de su tono normal. Publicación: skill `publicar-redes-n8n`, con aprobación previa.
 
 En la descripción de todos los Shorts va siempre: «El video completo está en el canal 👆». En las otras redes: «en el canal de YouTube de Ajolulu».
+
+## El Short es un resumen
+
+El Short cuenta el video completo, de principio a fin, en 60 segundos o menos. Lleva guion, voz y animación vertical propios. No se arma con fragmentos del video largo. Los fragmentos solo se hacen cuando se piden expresamente.
+
+Modelo: `voz/guion_short.py`, `voz/musica_short.py` y `remotion/src/Resumen.tsx` en `videos/ajolulu-07-pais-cien`.
 
 ## Final de cada video
 

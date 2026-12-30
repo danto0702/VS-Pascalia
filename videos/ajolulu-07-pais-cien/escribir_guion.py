@@ -151,3 +151,6 @@ if __name__ == "__main__" or True:
     pie = EXTRA + "\n## Fuentes\n\n" + "\n".join(f"- {a}: " + (f"[{b}]({c})" if c else b) for a, b, c in FUENTES) + "\n"
     Path(__file__).with_name("guion.md").write_text(cab + "\n".join(f"- {c}" for c in caps) + "\n" + "\n".join(cuerpo) + pie)
     print(mmss(t), n, "escenas", pal); print("\n".join(caps))
+    import importlib.util as _u
+    _s = _u.spec_from_file_location("guion_short", Path(__file__).parent / "voz/guion_short.py"); _m = _u.module_from_spec(_s); _s.loader.exec_module(_m)
+    with open(Path(__file__).parent / "guion.md", "a") as _f: _f.write("\n\n## Short: resumen del video\n\n" + "\n".join(f"{i}. **{'Ajolulu' if v == 'Puck' else 'Tinto'}:** {t}" for i, (v, t) in enumerate(_m.GUION, 1)) + "\n")
