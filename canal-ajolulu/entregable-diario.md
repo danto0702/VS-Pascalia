@@ -14,13 +14,25 @@ En la descripción de todos los Shorts va siempre: «El video completo está en 
 
 ## El Short es un resumen
 
-El Short cuenta el video completo, de principio a fin, en 60 segundos o menos. Lleva guion, voz y animación vertical propios. No se arma con fragmentos del video largo. Los fragmentos solo se hacen cuando se piden expresamente.
+El Short cuenta la idea central del video completo en 15 a 30 segundos. Lleva guion, voz y animación vertical propios. No se arma con fragmentos del video largo. Los fragmentos solo se hacen cuando se piden expresamente.
 
 Modelo: `voz/guion_short.py`, `voz/musica_short.py` y `remotion/src/Resumen.tsx` en `videos/ajolulu-07-pais-cien`.
 
+### Cómo se arma cada Short (desde el 31 de diciembre de 2026)
+
+1. Sin intro: ni logo ni saludo.
+2. Gancho en los primeros 2 segundos: una pregunta, una imagen impactante o una promesa clara.
+3. De 15 a 30 segundos, sin tiempos muertos (unas 60 a 75 palabras).
+4. En bucle: la última frase y la última imagen conectan con las primeras. Sin tarjeta final ni despedida.
+5. Se entiende sin sonido: subtítulos grandes y un solo tema.
+6. Antes de escribirlo, mirar en YouTube Studio qué Short retiene más y reutilizar ese formato con otro tema.
+7. Constancia: se publica cada día, sin esperar el video perfecto.
+
+Como el bucle no deja lugar para una despedida, en el Short el video recomendado va en la descripción y en «Video relacionado».
+
 ## Final de cada video
 
-El largo y el Short terminan recomendando un video anterior del canal, ya publicado y relacionado con el tema. Ajolulu o Tinto lo mencionan con una frase que dé curiosidad, y en pantalla se ven su miniatura y su título (no solo el logo). En la descripción del largo va el enlace.
+El largo termina recomendando un video anterior del canal, ya publicado y relacionado con el tema. Ajolulu o Tinto lo mencionan con una frase que dé curiosidad, y en pantalla se ven su miniatura y su título (no solo el logo). En la descripción del largo va el enlace.
 
 En YouTube Studio se pone a mano: en el largo, en la pantalla final; en el Short, en «Video relacionado».
 
