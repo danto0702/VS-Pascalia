@@ -83,6 +83,8 @@ Rediseños del 29 de diciembre (ya puestos en YouTube y en Drive; reemplazan a l
 | Enfermedad X | milo-10 | X gigante al centro con Ajolulu serio delante, fondo claro |
 | País con 100 personas | sin Ajolulu (solo su silueta en la bandera) | Isla vista desde arriba llena de gente, bandera roja gigante al centro, mar turquesa, texto a los dos lados |
 | País con 100 personas (Short) | sin Ajolulu | Silla amarilla vacía y fila de candidatos detrás, fondo coral, texto arriba |
+| Acertijo Cicada 3301 | sin Ajolulu | De noche, negro y verde: taza de espaldas con linterna y cartel con una cigarra que brilla, texto arriba |
+| Acertijo Cicada 3301 (Short) | sin Ajolulu | Lupa gigante sobre la imagen negra con una cigarra, fondo amarillo, texto arriba |
 
 Cada video lleva la suya, en su carpeta: `miniatura-horizontal.jpg` (1920x1080) o `miniatura.jpg` (1080x1920), de menos de 2 MB. En las verticales, todo lo importante va entre los pixeles 250 y 1670 de alto; en la horizontal, la esquina inferior derecha queda libre. Modelos: `Miniatura.tsx` y `MiniCorto.tsx` (resumen) en `videos/ajolulu-04-ojeras`, `ajolulu-05-mil-millones` y `ajolulu-06-roma`, carpeta `remotion/src/`.
 

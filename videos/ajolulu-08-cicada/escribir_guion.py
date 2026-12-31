@@ -83,11 +83,11 @@ CAP = [
  (A, "¡Buen punto! Decirlo no lo prueba. Sospechoso dos: una empresa. En dos mil cuatro, Google puso en una valla un problema de matemáticas, sin firma, para encontrar ingenieros. Pero aquí ninguna empresa apareció a cobrar la fama.", "¿Una empresa?"),
  (A, "Sospechoso tres: un grupo pequeño de amantes de la privacidad. Encaja con lo que contó Marcus. Y Joel calcula que bastarían entre tres y cinco personas. Es la idea que más encaja. Pero sigue sin haber pruebas.", "¿Un grupo pequeño? Sin pruebas"),
  (T, "Yo digo que fue el pato.", ""),
- (A, "¿Y por qué una cigarra? Hay cigarras que pasan trece o diecisiete años bajo tierra, y salen todas a la vez. Trece y diecisiete… ¡son primos! Una explicación famosa es que así esquivan a sus enemigos, aunque los científicos lo siguen discutiendo.", "13 y 17 años bajo tierra"),
+ (A, "¿Y por qué una cigarra? Hay cigarras que pasan trece o diecisiete años bajo tierra, y salen todas a la vez. Trece y diecisiete son números primos. Una explicación famosa es que así esquivan a sus enemigos, aunque los científicos lo siguen discutiendo.", "13 y 17 años bajo tierra"),
  (A, "Escondidas durante años. Y un día, de golpe, en todas partes. Qué buen nombre para un secreto.", "Cicada = cigarra"),
 ]),
 ("Tu turno", [
- (A, "Ahora, tus letras verdes. ¿Encontraste las ocho? Ponlas en orden, y corre cada una cuatro puestos hacia atrás, como con el emperador. Usa el abecedario sin la eñe.", "4 puestos hacia atrás · sin Ñ"),
+ (A, "Ahora, tus letras verdes. ¿Las encontraste todas? Ponlas en orden, y corre cada una cuatro puestos hacia atrás, como con el emperador. Usa el abecedario sin la eñe.", "4 puestos hacia atrás · sin Ñ"),
  (A, "Si te sale una palabra, escríbela en los comentarios. Y si ves que alguien ya la escribió… no copies. Queremos a los mejores, no a los seguidores.", "¿Cuál es la palabra?"),
  (T, "Yo ya la sé. Y me parece una falta de respeto.", ""),
  (A, "Un consejo de verdad: si un desconocido te propone un reto en internet, no instales nada, no des tus datos y no vayas solo a ninguna parte. El misterio puede esperar.", "Sin instalar · Sin datos · Sin ir solo"),

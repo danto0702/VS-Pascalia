@@ -1,7 +1,7 @@
 # Cicada 3301: el acertijo de internet que nadie terminó de resolver
 
-**Canal:** Ajolulu, video 8 (largo) · **Formato:** horizontal, YouTube · **Duración estimada:** 9:24 · **Palabras:** 1488  
-**Voces:** Ajolulu narra (1366 palabras); Tinto interrumpe (122 palabras)
+**Canal:** Ajolulu, video 8 (largo) · **Formato:** horizontal, YouTube · **Duración estimada:** 9:24 · **Palabras:** 1489  
+**Voces:** Ajolulu narra (1367 palabras); Tinto interrumpe (122 palabras)
 
 ## Capítulos
 
@@ -303,7 +303,7 @@ Sospechoso tres: un grupo pequeño de amantes de la privacidad. Encaja con lo qu
 Yo digo que fue el pato.
 
 **59. Ajolulu** (8:11)  
-¿Y por qué una cigarra? Hay cigarras que pasan trece o diecisiete años bajo tierra, y salen todas a la vez. Trece y diecisiete… ¡son primos! Una explicación famosa es que así esquivan a sus enemigos, aunque los científicos lo siguen discutiendo.
+¿Y por qué una cigarra? Hay cigarras que pasan trece o diecisiete años bajo tierra, y salen todas a la vez. Trece y diecisiete son números primos. Una explicación famosa es que así esquivan a sus enemigos, aunque los científicos lo siguen discutiendo.
 
 > **En pantalla:** 13 y 17 años bajo tierra
 
@@ -316,7 +316,7 @@ Escondidas durante años. Y un día, de golpe, en todas partes. Qué buen nombre
 ## 8:34 · Tu turno
 
 **61. Ajolulu** (8:34)  
-Ahora, tus letras verdes. ¿Encontraste las ocho? Ponlas en orden, y corre cada una cuatro puestos hacia atrás, como con el emperador. Usa el abecedario sin la eñe.
+Ahora, tus letras verdes. ¿Las encontraste todas? Ponlas en orden, y corre cada una cuatro puestos hacia atrás, como con el emperador. Usa el abecedario sin la eñe.
 
 > **En pantalla:** 4 puestos hacia atrás · sin Ñ
 
@@ -325,7 +325,7 @@ Si te sale una palabra, escríbela en los comentarios. Y si ves que alguien ya l
 
 > **En pantalla:** ¿Cuál es la palabra?
 
-**63. Tinto** (8:54)  
+**63. Tinto** (8:55)  
 Yo ya la sé. Y me parece una falta de respeto.
 
 **64. Ajolulu** (8:59)  
@@ -333,12 +333,12 @@ Un consejo de verdad: si un desconocido te propone un reto en internet, no insta
 
 > **En pantalla:** Sin instalar · Sin datos · Sin ir solo
 
-**65. Ajolulu** (9:10)  
+**65. Ajolulu** (9:11)  
 Y ahora piensa en Joel, que llegó tarde a la puerta. ¿Qué habría pasado si pudiera ver el futuro, aunque fuera diez segundos antes? Lo descubres en este video.
 
 > **En pantalla:** ¿Y si vieras el futuro 10 segundos antes?
 
-**66. Ajolulu** (9:21)  
+**66. Ajolulu** (9:22)  
 Yo soy Ajolulu. ¡Curiosidades con branquias!
 
 > **En pantalla:** ¡Curiosidades con branquias!

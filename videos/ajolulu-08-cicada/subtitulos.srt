@@ -1,0 +1,919 @@
+1
+00:00:00,050 --> 00:00:01,800
+Cuatro de enero de dos mil doce.
+
+2
+00:00:01,840 --> 00:00:04,760
+En un foro anónimo de internet
+aparece una imagen negra,
+
+3
+00:00:04,800 --> 00:00:06,120
+con letras blancas.
+
+4
+00:00:06,160 --> 00:00:08,840
+Dice: buscamos personas muy inteligentes.
+
+5
+00:00:08,880 --> 00:00:10,840
+Hay un mensaje escondido en esta imagen.
+
+6
+00:00:10,880 --> 00:00:13,517
+Encuéntralo, y te llevará hasta nosotros.
+
+7
+00:00:13,717 --> 00:00:15,137
+Sin nombre. Sin logo.
+
+8
+00:00:15,177 --> 00:00:18,517
+Solo una firma: tres, tres, cero, uno.
+
+9
+00:00:18,717 --> 00:00:20,957
+- Eso es un virus.
+
+10
+00:00:20,997 --> 00:00:22,550
+- Ciérralo.
+
+11
+00:00:22,750 --> 00:00:24,360
+Miles de personas no lo cerraron.
+
+12
+00:00:24,400 --> 00:00:28,360
+Y terminaron descifrando libros medievales,
+llamando a un teléfono misterioso y
+
+13
+00:00:28,400 --> 00:00:31,450
+buscando carteles en las
+calles de varios continentes.
+
+14
+00:00:31,650 --> 00:00:33,020
+Muy pocos llegaron al final.
+
+15
+00:00:33,060 --> 00:00:36,260
+Uno contó lo que había
+detrás de la puerta.
+
+16
+00:00:36,300 --> 00:00:40,583
+Y hoy, todavía, nadie ha
+demostrado quién hizo todo esto.
+
+17
+00:00:40,783 --> 00:00:43,893
+Y hay más: en este video
+también escondí un mensaje.
+
+18
+00:00:43,933 --> 00:00:47,853
+En cada uno de los primeros ocho
+capítulos aparece una letra verde.
+
+19
+00:00:47,893 --> 00:00:50,417
+Anótalas. Al final te digo cómo se leen.
+
+20
+00:00:50,617 --> 00:00:52,737
+Empecemos. Tienes la imagen.
+
+21
+00:00:52,777 --> 00:00:54,337
+¿Dónde está el mensaje?
+
+22
+00:00:54,377 --> 00:00:55,977
+No lo busques con los ojos.
+
+23
+00:00:56,017 --> 00:00:57,837
+Ábrela como si fuera un texto.
+
+24
+00:00:57,877 --> 00:01:01,783
+Sale basura… pero al final, hay una frase.
+
+25
+00:01:01,983 --> 00:01:04,223
+Dice: Tiberio Claudio César.
+
+26
+00:01:04,263 --> 00:01:08,950
+Y luego, letras sin sentido:
+ele, equis, equis, te.
+
+27
+00:01:09,150 --> 00:01:12,417
+- Se durmió encima del teclado.
+
+28
+00:01:12,617 --> 00:01:14,057
+La pista es el nombre.
+
+29
+00:01:14,097 --> 00:01:18,097
+Cuentan que Julio César escribía en clave
+corriendo cada letra unos puestos en el
+
+30
+00:01:18,137 --> 00:01:21,697
+abecedario. Y Claudio fue
+el cuarto emperador de Roma.
+
+31
+00:01:21,737 --> 00:01:23,750
+Cuarto: cuatro puestos.
+
+32
+00:01:23,950 --> 00:01:27,650
+Hazlo conmigo. La ele,
+cuatro hacia atrás: hache.
+
+33
+00:01:27,690 --> 00:01:30,210
+La equis: te. Otra vez te.
+
+34
+00:01:30,250 --> 00:01:32,750
+Y la te: pe. ¿Qué dice?
+
+35
+00:01:32,950 --> 00:01:34,860
+- Hache, te, te, pe…
+
+36
+00:01:34,900 --> 00:01:37,817
+- ¡Es una página web!
+
+37
+00:01:38,017 --> 00:01:40,107
+¡Exacto! Todos corren a abrirla.
+
+38
+00:01:40,147 --> 00:01:43,683
+Y encuentran… un pato de madera.
+
+39
+00:01:43,883 --> 00:01:48,223
+El pato traía un letrero: ups,
+por aquí solo hay señuelos.
+
+40
+00:01:48,263 --> 00:01:52,150
+Parece que no puedes adivinar
+cómo sacar el mensaje.
+
+41
+00:01:52,350 --> 00:01:54,883
+- Me cae bien el pato.
+
+42
+00:01:55,083 --> 00:01:57,253
+Parecía un callejón sin salida.
+
+43
+00:01:57,293 --> 00:02:00,453
+Pero el pato estaba diciendo la respuesta.
+
+44
+00:02:00,493 --> 00:02:04,733
+En inglés, adivinar es
+guess, y fuera es out.
+
+45
+00:02:04,773 --> 00:02:07,773
+Júntalas al revés: OutGuess.
+
+46
+00:02:07,813 --> 00:02:11,617
+El nombre de un programa que
+esconde mensajes dentro de fotos.
+
+47
+00:02:11,817 --> 00:02:13,867
+¿Cómo se esconde algo en una foto?
+
+48
+00:02:13,907 --> 00:02:17,147
+Una foto digital es
+una montaña de números.
+
+49
+00:02:17,187 --> 00:02:20,727
+Si cambias algunos, poquito,
+tus ojos no lo notan.
+
+50
+00:02:20,767 --> 00:02:24,483
+Pero un programa que sepa dónde mirar, sí.
+
+51
+00:02:24,683 --> 00:02:29,617
+- O sea que mis fotos de
+desayuno pueden tener secretos.
+
+52
+00:02:29,817 --> 00:02:33,757
+Pasaron el pato por el programa,
+y salió una lista larguísima:
+
+53
+00:02:33,797 --> 00:02:36,157
+uno, veinte. Dos, tres.
+
+54
+00:02:36,197 --> 00:02:38,777
+Tres, cinco. Línea y letra.
+
+55
+00:02:38,817 --> 00:02:40,297
+Un código de libro.
+
+56
+00:02:40,337 --> 00:02:42,550
+Solo faltaba… el libro.
+
+57
+00:02:42,750 --> 00:02:45,390
+El libro estaba en otra
+página, también en clave.
+
+58
+00:02:45,430 --> 00:02:48,590
+Para leerla había que
+reconocer números mayas.
+
+59
+00:02:48,630 --> 00:02:51,150
+Y lo que apareció fue una
+historia medieval de Gales,
+
+60
+00:02:51,190 --> 00:02:53,183
+con caballeros del rey Arturo.
+
+61
+00:02:53,383 --> 00:02:56,583
+- Yo para eso no me levanto de la mesa.
+
+62
+00:02:56,783 --> 00:03:00,053
+Línea por línea, letra por
+letra, salió un mensaje:
+
+63
+00:03:00,093 --> 00:03:03,193
+llámanos. Y un número
+de teléfono de Texas.
+
+64
+00:03:03,233 --> 00:03:06,250
+Alguien marcó. Contestó
+una voz de computador.
+
+65
+00:03:06,450 --> 00:03:09,390
+Muy bien. Lo has hecho bien.
+
+66
+00:03:09,430 --> 00:03:12,350
+Hay tres números primos
+en la imagen original.
+
+67
+00:03:12,390 --> 00:03:15,330
+Tres mil trescientos uno es uno de ellos.
+
+68
+00:03:15,370 --> 00:03:20,517
+Encuentra los otros dos,
+multiplícalos, y agrega punto com.
+
+69
+00:03:20,717 --> 00:03:24,847
+Un primo solo se puede dividir
+exacto entre uno y él mismo.
+
+70
+00:03:24,887 --> 00:03:25,767
+¿Y los que faltaban?
+
+71
+00:03:25,807 --> 00:03:29,367
+Eran las medidas de la imagen:
+quinientos nueve de ancho,
+
+72
+00:03:29,407 --> 00:03:31,007
+quinientos tres de alto.
+
+73
+00:03:31,047 --> 00:03:32,750
+¡Primos los dos!
+
+74
+00:03:32,950 --> 00:03:36,460
+- Llevaban días mirando la respuesta.
+
+75
+00:03:36,500 --> 00:03:38,250
+- Literalmente.
+
+76
+00:03:38,450 --> 00:03:43,450
+Multiplicas, agregas punto com, y
+ahí está: el dibujo de una cigarra.
+
+77
+00:03:43,490 --> 00:03:45,670
+Y debajo, un reloj…
+
+78
+00:03:45,710 --> 00:03:47,883
+en cuenta regresiva.
+
+79
+00:03:48,083 --> 00:03:49,003
+Nueve de enero.
+
+80
+00:03:49,043 --> 00:03:52,023
+El reloj llega a cero, y la
+página se llena de números.
+
+81
+00:03:52,063 --> 00:03:53,443
+No eran otra clave.
+
+82
+00:03:53,483 --> 00:03:54,783
+Eran coordenadas.
+
+83
+00:03:54,823 --> 00:03:58,263
+Catorce puntos en el mapa:
+Varsovia, París, Seúl,
+
+84
+00:03:58,303 --> 00:04:00,417
+Sídney, Miami, Hawái…
+
+85
+00:04:00,617 --> 00:04:02,437
+- Hasta aquí llegué.
+
+86
+00:04:02,477 --> 00:04:03,917
+- Yo no viajo.
+
+87
+00:04:04,117 --> 00:04:07,807
+Hasta ese momento, todo cabía en la broma
+de una persona aburrida en su cuarto.
+
+88
+00:04:07,847 --> 00:04:10,367
+Ahora alguien tenía que
+haber ido hasta allá.
+
+89
+00:04:10,407 --> 00:04:13,287
+En varios puntos los voluntarios
+encontraron lo mismo:
+
+90
+00:04:13,327 --> 00:04:17,383
+un papel pegado a un poste, con una
+cigarra y un código para escanear.
+
+91
+00:04:17,583 --> 00:04:19,973
+Los códigos llevaban a otros textos.
+
+92
+00:04:20,013 --> 00:04:21,893
+Uno era un poema de mil
+novecientos noventa y dos,
+
+93
+00:04:21,933 --> 00:04:26,493
+de William Gibson, que se vendió en un
+disquete hecho para borrarse después de
+
+94
+00:04:26,533 --> 00:04:28,183
+leerlo una vez.
+
+95
+00:04:28,383 --> 00:04:30,117
+- Como mi paciencia.
+
+96
+00:04:30,317 --> 00:04:31,537
+Pero había un regaño.
+
+97
+00:04:31,577 --> 00:04:34,197
+Los participantes se estaban
+pasando las respuestas en grupo.
+
+98
+00:04:34,237 --> 00:04:39,057
+Y tres mil trescientos uno les
+escribió: ya han compartido demasiado.
+
+99
+00:04:39,097 --> 00:04:42,083
+Queremos a los mejores,
+no a los seguidores.
+
+100
+00:04:42,283 --> 00:04:47,093
+El poema llevaba a una página oculta, que
+solo se abre con un navegador especial.
+
+101
+00:04:47,133 --> 00:04:49,193
+Los primeros en llegar podían registrarse.
+
+102
+00:04:49,233 --> 00:04:50,650
+Los demás, no.
+
+103
+00:04:50,850 --> 00:04:54,910
+Joel Eriksson, un experto sueco en
+seguridad, descubrió el acertijo cuando ya
+
+104
+00:04:54,950 --> 00:04:56,090
+había empezado.
+
+105
+00:04:56,130 --> 00:04:58,830
+Resolvió los pasos en
+menos de tres semanas.
+
+106
+00:04:58,870 --> 00:05:02,183
+Llegó a la última
+página, y estaba cerrada.
+
+107
+00:05:02,383 --> 00:05:05,717
+- Eso duele más que el café recalentado.
+
+108
+00:05:05,917 --> 00:05:09,637
+Lo decepcionante, contó después, es que
+muchos de los que sí entraron habían
+
+109
+00:05:09,677 --> 00:05:11,157
+resuelto muy poco.
+
+110
+00:05:11,197 --> 00:05:13,883
+La gente compartía
+demasiado las respuestas.
+
+111
+00:05:14,083 --> 00:05:17,193
+Un mes después del comienzo,
+salió el último aviso:
+
+112
+00:05:17,233 --> 00:05:19,833
+hemos encontrado a las
+personas que buscábamos.
+
+113
+00:05:19,873 --> 00:05:21,553
+Nuestro viaje termina.
+
+114
+00:05:21,593 --> 00:05:22,683
+Por ahora.
+
+115
+00:05:22,883 --> 00:05:26,233
+Y silencio. ¿Qué les
+pasó a los que entraron?
+
+116
+00:05:26,273 --> 00:05:28,413
+Durante años, casi nadie habló.
+
+117
+00:05:28,453 --> 00:05:30,850
+Hasta que un muchacho lo contó.
+
+118
+00:05:31,050 --> 00:05:32,720
+Se llama Marcus Wanner.
+
+119
+00:05:32,760 --> 00:05:35,560
+Tenía quince años cuando
+vio la imagen negra.
+
+120
+00:05:35,600 --> 00:05:38,680
+Lo resolvió con un grupo de unas
+diez personas de varios países,
+
+121
+00:05:38,720 --> 00:05:41,150
+que solo se conocían por chat.
+
+122
+00:05:41,350 --> 00:05:44,510
+Según le contó a la revista Rolling
+Stone, primero le llegó un correo con
+
+123
+00:05:44,550 --> 00:05:48,350
+preguntas. ¿Crees que todo ser
+humano tiene derecho a la privacidad?
+
+124
+00:05:48,390 --> 00:05:51,550
+¿Crees que la censura le
+hace daño a la humanidad?
+
+125
+00:05:51,750 --> 00:05:54,450
+- ¿Crees que son las seis de la mañana?
+
+126
+00:05:54,490 --> 00:05:56,883
+- Esa es la que me hacen a mí.
+
+127
+00:05:57,083 --> 00:06:01,353
+Respondió, y entró a un foro secreto,
+con unas veinte personas nuevas y algunos
+
+128
+00:06:01,393 --> 00:06:02,893
+que decían ser del grupo.
+
+129
+00:06:02,933 --> 00:06:05,213
+Decían que los había
+fundado un puñado de amigos,
+
+130
+00:06:05,253 --> 00:06:07,950
+y que no trabajaban para ningún gobierno.
+
+131
+00:06:08,150 --> 00:06:09,860
+¿Y el premio? ¿Dinero?
+
+132
+00:06:09,900 --> 00:06:11,260
+¿Un tesoro? No.
+
+133
+00:06:11,300 --> 00:06:14,960
+¡Tarea! Tenían que crear un programa
+que publicara documentos solo,
+
+134
+00:06:15,000 --> 00:06:18,417
+si la persona que los guardaba
+dejaba de dar señales.
+
+135
+00:06:18,617 --> 00:06:20,457
+- Un mes de acertijos…
+
+136
+00:06:20,497 --> 00:06:23,617
+- para que te pongan a trabajar.
+
+137
+00:06:23,817 --> 00:06:25,457
+La gente se fue aburriendo.
+
+138
+00:06:25,497 --> 00:06:29,297
+A finales de dos mil doce, Marcus
+era el último que seguía programando.
+
+139
+00:06:29,337 --> 00:06:31,077
+En marzo del año siguiente quiso entrar…
+
+140
+00:06:31,117 --> 00:06:33,617
+y la página ya no existía.
+
+141
+00:06:33,657 --> 00:06:35,750
+Nunca supo quiénes eran.
+
+142
+00:06:35,950 --> 00:06:37,950
+Ojo: esto es lo que él cuenta.
+
+143
+00:06:37,990 --> 00:06:40,350
+El grupo nunca lo confirmó en público.
+
+144
+00:06:40,550 --> 00:06:43,110
+Mientras tanto, el cuatro
+de enero de dos mil trece,
+
+145
+00:06:43,150 --> 00:06:47,070
+exactamente un año después,
+apareció otra imagen negra.
+
+146
+00:06:47,110 --> 00:06:50,550
+Hola de nuevo. Nuestra búsqueda continúa.
+
+147
+00:06:50,750 --> 00:06:53,460
+Esta vez hubo una canción
+con un mensaje escondido,
+
+148
+00:06:53,500 --> 00:06:58,240
+más carteles en la calle, y un alfabeto
+de runas en el que cada letra vale un
+
+149
+00:06:58,280 --> 00:06:59,517
+número primo.
+
+150
+00:06:59,717 --> 00:07:02,357
+Y en dos mil catorce, la tercera ronda.
+
+151
+00:07:02,397 --> 00:07:06,597
+Terminó en un libro entero
+escrito con runas: Liber Primus.
+
+152
+00:07:06,637 --> 00:07:08,650
+En latín, primer libro.
+
+153
+00:07:08,850 --> 00:07:11,983
+- Dime que el segundo es de recetas.
+
+154
+00:07:12,183 --> 00:07:14,183
+Las primeras páginas se descifraron.
+
+155
+00:07:14,223 --> 00:07:16,903
+Hablan de sabiduría, y
+de cuestionarlo todo.
+
+156
+00:07:16,943 --> 00:07:19,323
+Pero más de cincuenta siguen sin leerse.
+
+157
+00:07:19,363 --> 00:07:22,743
+Más de diez años, miles de
+personas, computadores potentes…
+
+158
+00:07:22,783 --> 00:07:24,050
+y nada.
+
+159
+00:07:24,250 --> 00:07:28,310
+El último mensaje con su firma
+auténtica es de dos mil diecisiete:
+
+160
+00:07:28,350 --> 00:07:30,190
+cuidado con los caminos falsos.
+
+161
+00:07:30,230 --> 00:07:32,150
+Comprueben siempre la firma.
+
+162
+00:07:32,350 --> 00:07:35,890
+Es una firma digital: como un sello
+de cera que cualquiera puede revisar,
+
+163
+00:07:35,930 --> 00:07:37,630
+y casi imposible de falsificar.
+
+164
+00:07:37,670 --> 00:07:40,650
+Gracias a ella sabemos
+cuáles mensajes son suyos.
+
+165
+00:07:40,690 --> 00:07:42,917
+Y hay muchísimas imitaciones.
+
+166
+00:07:43,117 --> 00:07:45,037
+Entonces, ¿quién fue?
+
+167
+00:07:45,077 --> 00:07:48,197
+Sospechoso número uno:
+una agencia de espías.
+
+168
+00:07:48,237 --> 00:07:52,397
+Suena lógico. Los británicos publicaron
+acertijos para buscar talento.
+
+169
+00:07:52,437 --> 00:07:56,357
+Pero lo hicieron con su nombre, y el
+jefe de reclutamiento de la CIA dijo:
+
+170
+00:07:56,397 --> 00:07:58,117
+no somos nosotros.
+
+171
+00:07:58,317 --> 00:08:01,117
+- Eso es justo lo que diría un espía.
+
+172
+00:08:01,317 --> 00:08:03,827
+¡Buen punto! Decirlo no lo prueba.
+
+173
+00:08:03,867 --> 00:08:06,547
+Sospechoso dos: una empresa.
+
+174
+00:08:06,587 --> 00:08:10,407
+En dos mil cuatro, Google puso en
+una valla un problema de matemáticas,
+
+175
+00:08:10,447 --> 00:08:12,607
+sin firma, para encontrar ingenieros.
+
+176
+00:08:12,647 --> 00:08:15,583
+Pero aquí ninguna empresa
+apareció a cobrar la fama.
+
+177
+00:08:15,783 --> 00:08:20,303
+Sospechoso tres: un grupo pequeño
+de amantes de la privacidad.
+
+178
+00:08:20,343 --> 00:08:22,143
+Encaja con lo que contó Marcus.
+
+179
+00:08:22,183 --> 00:08:25,823
+Y Joel calcula que bastarían
+entre tres y cinco personas.
+
+180
+00:08:25,863 --> 00:08:27,763
+Es la idea que más encaja.
+
+181
+00:08:27,803 --> 00:08:29,750
+Pero sigue sin haber pruebas.
+
+182
+00:08:29,950 --> 00:08:31,983
+- Yo digo que fue el pato.
+
+183
+00:08:32,183 --> 00:08:33,603
+¿Y por qué una cigarra?
+
+184
+00:08:33,643 --> 00:08:36,983
+Hay cigarras que pasan trece
+o diecisiete años bajo tierra,
+
+185
+00:08:37,023 --> 00:08:38,913
+y salen todas a la vez.
+
+186
+00:08:38,953 --> 00:08:41,843
+Trece y diecisiete son números primos.
+
+187
+00:08:41,883 --> 00:08:45,163
+Una explicación famosa es que
+así esquivan a sus enemigos,
+
+188
+00:08:45,203 --> 00:08:47,517
+aunque los científicos
+lo siguen discutiendo.
+
+189
+00:08:47,717 --> 00:08:49,167
+Escondidas durante años.
+
+190
+00:08:49,207 --> 00:08:52,367
+Y un día, de golpe, en todas partes.
+
+191
+00:08:52,407 --> 00:08:54,617
+Qué buen nombre para un secreto.
+
+192
+00:08:54,817 --> 00:08:56,877
+Ahora, tus letras verdes.
+
+193
+00:08:56,917 --> 00:08:58,397
+¿Las encontraste todas?
+
+194
+00:08:58,437 --> 00:09:02,217
+Ponlas en orden, y corre cada
+una cuatro puestos hacia atrás,
+
+195
+00:09:02,257 --> 00:09:03,777
+como con el emperador.
+
+196
+00:09:03,817 --> 00:09:06,183
+Usa el abecedario sin la eñe.
+
+197
+00:09:06,383 --> 00:09:09,453
+Si te sale una palabra,
+escríbela en los comentarios.
+
+198
+00:09:09,493 --> 00:09:11,473
+Y si ves que alguien ya la escribió…
+
+199
+00:09:11,513 --> 00:09:15,517
+no copies. Queremos a los
+mejores, no a los seguidores.
+
+200
+00:09:15,717 --> 00:09:19,483
+- Yo ya la sé. Y me parece
+una falta de respeto.
+
+201
+00:09:19,683 --> 00:09:23,673
+Un consejo de verdad: si un desconocido
+te propone un reto en internet,
+
+202
+00:09:23,713 --> 00:09:28,413
+no instales nada, no des tus datos
+y no vayas solo a ninguna parte.
+
+203
+00:09:28,453 --> 00:09:30,650
+El misterio puede esperar.
+
+204
+00:09:30,850 --> 00:09:34,180
+Y ahora piensa en Joel, que
+llegó tarde a la puerta.
+
+205
+00:09:34,220 --> 00:09:38,740
+¿Qué habría pasado si pudiera ver el
+futuro, aunque fuera diez segundos antes?
+
+206
+00:09:38,780 --> 00:09:40,717
+Lo descubres en este video.
+
+207
+00:09:40,917 --> 00:09:42,717
+Yo soy Ajolulu.
+
+208
+00:09:42,757 --> 00:09:44,933
+¡Curiosidades con branquias!
