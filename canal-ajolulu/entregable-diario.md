@@ -85,6 +85,8 @@ Rediseños del 29 de diciembre (ya puestos en YouTube y en Drive; reemplazan a l
 | País con 100 personas (Short) | sin Ajolulu | Silla amarilla vacía y fila de candidatos detrás, fondo coral, texto arriba |
 | Acertijo Cicada 3301 | sin Ajolulu | De noche, negro y verde: taza de espaldas con linterna y cartel con una cigarra que brilla, texto arriba |
 | Acertijo Cicada 3301 (Short) | sin Ajolulu | Lupa gigante sobre la imagen negra con una cigarra, fondo amarillo, texto arriba |
+| Fin de año | milo-05 | Hoja de calendario enorme que se despega, con la pregunta escrita en ella y el 31 encerrado; Ajolulu pequeño corriendo abajo a la derecha, cielo morado con fuegos |
+| Fin de año (Short) | sin Ajolulu | Un 10 gigante en una tarjeta blanca, fondo rojo, texto arriba y abajo |
 
 Cada video lleva la suya, en su carpeta: `miniatura-horizontal.jpg` (1920x1080) o `miniatura.jpg` (1080x1920), de menos de 2 MB. En las verticales, todo lo importante va entre los pixeles 250 y 1670 de alto; en la horizontal, la esquina inferior derecha queda libre. Modelos: `Miniatura.tsx` y `MiniCorto.tsx` (resumen) en `videos/ajolulu-04-ojeras`, `ajolulu-05-mil-millones` y `ajolulu-06-roma`, carpeta `remotion/src/`.
 
@@ -96,3 +98,7 @@ Son 2 videos por día: 1 horizontal y 1 vertical.
 - 1:00 p. m. Short
 
 En YouTube se suben antes, en privado y con su hora programada. El flujo «Ajolulu – Publicar en redes» recibe la hora en el dato opcional «Fecha de publicación», por ejemplo `2026-12-27T11:00:00-05:00`. Sin ese dato, el video se queda en privado.
+
+## Sonidos reales
+
+Los efectos grabados (campanas, multitud, fuegos artificiales) salen de earshot, que permite uso comercial. Se guardan en `voz/sonidos/` de cada video y se mezclan suaves, por debajo de la voz. Ejemplo: función `real` en `videos/ajolulu-09-fin-de-ano/voz/musica.py`.
