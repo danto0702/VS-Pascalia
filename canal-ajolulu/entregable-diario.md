@@ -88,6 +88,8 @@ Rediseños del 29 de diciembre (ya puestos en YouTube y en Drive; reemplazan a l
 | Acertijo Cicada 3301 (Short) | sin Ajolulu | Lupa gigante sobre la imagen negra con una cigarra, fondo amarillo, texto arriba |
 | Fin de año | milo-05 | Hoja de calendario enorme que se despega, con la pregunta escrita en ella y el 31 encerrado; Ajolulu pequeño corriendo abajo a la derecha, cielo morado con fuegos |
 | Fin de año (Short) | sin Ajolulu | Un 10 gigante en una tarjeta blanca, fondo rojo, texto arriba y abajo |
+| El número más grande | milo-02 | Fila de nueves de colores que se aleja en perspectiva desde la izquierda; Ajolulu camina al centro, fondo verde, texto arriba |
+| El número más grande (Short) | sin Ajolulu | Taza de Tinto enorme y seria con una ficha +1, papel cuadriculado celeste, texto arriba |
 
 Cada video lleva la suya, en su carpeta: `miniatura-horizontal.jpg` (1920x1080) o `miniatura.jpg` (1080x1920), de menos de 2 MB. En las verticales, todo lo importante va entre los pixeles 250 y 1670 de alto; en la horizontal, la esquina inferior derecha queda libre. Modelos: `Miniatura.tsx` y `MiniCorto.tsx` (resumen) en `videos/ajolulu-04-ojeras`, `ajolulu-05-mil-millones` y `ajolulu-06-roma`, carpeta `remotion/src/`.
 

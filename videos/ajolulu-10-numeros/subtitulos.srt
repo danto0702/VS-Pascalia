@@ -1,0 +1,870 @@
+1
+00:00:00,050 --> 00:00:01,990
+Piensa en el número más grande que puedas.
+
+2
+00:00:02,030 --> 00:00:03,490
+¿Lo tienes? Súmale uno.
+
+3
+00:00:03,530 --> 00:00:04,417
+Perdiste.
+
+4
+00:00:04,617 --> 00:00:06,883
+- Eso es trampa.
+
+5
+00:00:07,083 --> 00:00:08,663
+Es la única regla de este juego.
+
+6
+00:00:08,703 --> 00:00:12,143
+Y hay gente que lo ha jugado
+muy en serio: un sabio griego,
+
+7
+00:00:12,183 --> 00:00:15,783
+un niño de nueve años y dos profesores
+que se enfrentaron en un duelo,
+
+8
+00:00:15,823 --> 00:00:17,050
+tiza en mano.
+
+9
+00:00:17,250 --> 00:00:19,190
+Hoy vamos a subir una escalera de números.
+
+10
+00:00:19,230 --> 00:00:22,890
+Empieza en tu bolsillo, se sale del
+universo y termina en uno tan grande que
+
+11
+00:00:22,930 --> 00:00:24,683
+nadie lo puede escribir.
+
+12
+00:00:24,883 --> 00:00:26,793
+- Yo también juego.
+
+13
+00:00:26,833 --> 00:00:29,983
+- Digo… mil tazas de café.
+
+14
+00:00:30,183 --> 00:00:32,317
+Ay, Tinto. Agárrate del plato.
+
+15
+00:00:32,517 --> 00:00:34,647
+Primer escalón: un millón.
+
+16
+00:00:34,687 --> 00:00:38,947
+Suena enorme. Si cuentas un número
+por segundo, sin dormir ni parar,
+
+17
+00:00:38,987 --> 00:00:41,617
+llegas a un millón en once días y medio.
+
+18
+00:00:41,817 --> 00:00:42,727
+¿Y a mil millones?
+
+19
+00:00:42,767 --> 00:00:44,527
+Parece que está cerquita.
+
+20
+00:00:44,567 --> 00:00:47,083
+Pues tardarías más de treinta y un años.
+
+21
+00:00:47,283 --> 00:00:49,123
+¿Y a un billón?
+
+22
+00:00:49,163 --> 00:00:51,503
+Casi treinta y dos mil años.
+
+23
+00:00:51,543 --> 00:00:55,117
+Tendrías que haber empezado cuando la
+gente pintaba animales en las cuevas.
+
+24
+00:00:55,317 --> 00:00:58,350
+- Y todavía dicen que llego tarde.
+
+25
+00:00:58,550 --> 00:01:01,720
+Ojo con una trampa: cuando
+alguien dice billion en inglés,
+
+26
+00:01:01,760 --> 00:01:03,640
+habla de mil millones.
+
+27
+00:01:03,680 --> 00:01:06,820
+Nuestro billón es mil veces más grande.
+
+28
+00:01:06,860 --> 00:01:10,400
+Por culpa de esa palabra, muchas
+noticias multiplican la plata por mil sin
+
+29
+00:01:10,440 --> 00:01:11,217
+querer.
+
+30
+00:01:11,417 --> 00:01:13,777
+Nuestro cerebro es malísimo para esto.
+
+31
+00:01:13,817 --> 00:01:15,997
+Ve ceros, y todos le parecen iguales.
+
+32
+00:01:16,037 --> 00:01:18,983
+Pero cada cero es diez veces más.
+
+33
+00:01:19,183 --> 00:01:21,943
+Los números gigantes también
+han estado en los bolsillos.
+
+34
+00:01:21,983 --> 00:01:24,403
+Hungría, mil novecientos cuarenta y seis.
+
+35
+00:01:24,443 --> 00:01:28,083
+Los precios se duplicaban más
+o menos cada quince horas.
+
+36
+00:01:28,283 --> 00:01:31,917
+- ¿El café de la tarde costaba
+el doble que el de la mañana?
+
+37
+00:01:32,117 --> 00:01:37,197
+Casi. Y el país terminó imprimiendo un
+billete de cien trillones de pengos.
+
+38
+00:01:37,237 --> 00:01:39,717
+Un uno con veinte ceros.
+
+39
+00:01:39,917 --> 00:01:42,507
+Eran tantos ceros que
+ni los dibujaron todos.
+
+40
+00:01:42,547 --> 00:01:47,307
+El billete decía cien millones, y al
+lado una abreviatura que significaba:
+
+41
+00:01:47,347 --> 00:01:49,283
+agrégale otros doce.
+
+42
+00:01:49,483 --> 00:01:52,383
+Es el billete con el número
+más alto que ha circulado,
+
+43
+00:01:52,423 --> 00:01:54,023
+según los récords Guinness.
+
+44
+00:01:54,063 --> 00:01:56,563
+Y no alcanzaba para casi nada.
+
+45
+00:01:56,603 --> 00:01:59,883
+En este juego, grande
+no significa valioso.
+
+46
+00:02:00,083 --> 00:02:02,943
+Siguiente escalón, y este
+viene de una leyenda.
+
+47
+00:02:02,983 --> 00:02:05,723
+Un sabio le regala el ajedrez a un rey.
+
+48
+00:02:05,763 --> 00:02:08,783
+El rey, feliz, le ofrece cualquier premio.
+
+49
+00:02:08,983 --> 00:02:11,413
+El sabio pide trigo.
+
+50
+00:02:11,453 --> 00:02:14,813
+Un grano en la primera
+casilla, dos en la segunda,
+
+51
+00:02:14,853 --> 00:02:16,133
+cuatro en la tercera.
+
+52
+00:02:16,173 --> 00:02:18,983
+Siempre el doble, hasta
+llenar las sesenta y cuatro.
+
+53
+00:02:19,183 --> 00:02:21,450
+- Qué sabio tan barato.
+
+54
+00:02:21,650 --> 00:02:23,030
+Eso pensó el rey.
+
+55
+00:02:23,070 --> 00:02:25,030
+En la fila uno caben en una cuchara.
+
+56
+00:02:25,070 --> 00:02:29,417
+Pero al final del tablero son más
+de dieciocho trillones de granos.
+
+57
+00:02:29,617 --> 00:02:33,377
+Eso equivale a más de mil cosechas
+de trigo de todo el planeta.
+
+58
+00:02:33,417 --> 00:02:35,237
+El rey no tenía con qué pagar.
+
+59
+00:02:35,277 --> 00:02:36,483
+Ni él ni nadie.
+
+60
+00:02:36,683 --> 00:02:39,693
+Doblar parece poca
+cosa, pero es un cohete.
+
+61
+00:02:39,733 --> 00:02:44,117
+Guarda esa idea, porque con
+cincuenta y dos cartas se pone peor.
+
+62
+00:02:44,317 --> 00:02:46,977
+Busca una baraja normal,
+de cincuenta y dos cartas,
+
+63
+00:02:47,017 --> 00:02:48,317
+y mézclala bien.
+
+64
+00:02:48,357 --> 00:02:53,257
+Mira el orden. Es casi seguro que nadie
+en la historia había tenido esas cartas
+
+65
+00:02:53,297 --> 00:02:54,950
+en ese mismo orden.
+
+66
+00:02:55,150 --> 00:02:58,317
+- ¿Nadie? ¿Ni en Las Vegas?
+
+67
+00:02:58,517 --> 00:02:59,847
+Ni en Las Vegas.
+
+68
+00:02:59,887 --> 00:03:03,850
+Las formas de ordenarlas son un
+número de sesenta y ocho cifras.
+
+69
+00:03:04,050 --> 00:03:09,150
+Imagina a una persona mezclando una vez
+por segundo desde que nació el universo.
+
+70
+00:03:09,190 --> 00:03:12,370
+Ahora pon a mil millones de
+personas a hacer lo mismo.
+
+71
+00:03:12,410 --> 00:03:15,317
+No habrían recorrido ni
+una migaja de la lista.
+
+72
+00:03:15,517 --> 00:03:20,137
+O sea que en un cajón de tu casa hay un
+número más grande que todos los granos de
+
+73
+00:03:20,177 --> 00:03:21,450
+arena de la Tierra.
+
+74
+00:03:21,650 --> 00:03:22,917
+Y hablando de arena…
+
+75
+00:03:23,117 --> 00:03:27,487
+Hace más de dos mil doscientos años,
+Arquímedes le escribió una carta a un rey.
+
+76
+00:03:27,527 --> 00:03:30,687
+Mucha gente creía que los
+granos de arena eran infinitos.
+
+77
+00:03:30,727 --> 00:03:32,750
+Él dijo: no, yo los cuento.
+
+78
+00:03:32,950 --> 00:03:34,700
+Y no contó los de una playa.
+
+79
+00:03:34,740 --> 00:03:38,520
+Calculó cuántos cabrían si el
+universo entero, como él lo imaginaba,
+
+80
+00:03:38,560 --> 00:03:40,517
+estuviera relleno de arena.
+
+81
+00:03:40,717 --> 00:03:44,417
+- Alguien tenía mucho tiempo libre.
+
+82
+00:03:44,617 --> 00:03:48,007
+El problema es que los griegos
+no tenían palabras para tanto.
+
+83
+00:03:48,047 --> 00:03:51,667
+Su número con nombre más grande
+era la miríada: diez mil.
+
+84
+00:03:51,707 --> 00:03:55,817
+Así que Arquímedes inventó un sistema
+nuevo para nombrar números gigantes.
+
+85
+00:03:56,017 --> 00:04:00,547
+¿El resultado? En nuestros números,
+un ocho con sesenta y tres ceros.
+
+86
+00:04:00,587 --> 00:04:02,407
+Lo importante no era la arena.
+
+87
+00:04:02,447 --> 00:04:06,850
+Era demostrar que algo puede ser
+enorme y aun así tener nombre.
+
+88
+00:04:07,050 --> 00:04:09,600
+Ahora sí, el número más famoso.
+
+89
+00:04:09,640 --> 00:04:13,600
+El matemático Edward Kasner quería un
+nombre divertido para un uno con cien
+
+90
+00:04:13,640 --> 00:04:16,620
+ceros. Le preguntó a su
+sobrino Milton, de nueve años,
+
+91
+00:04:16,660 --> 00:04:18,750
+y el niño dijo: gúgol.
+
+92
+00:04:18,950 --> 00:04:22,040
+¿Es grande? En todo el universo
+que podemos observar hay,
+
+93
+00:04:22,080 --> 00:04:25,920
+más o menos, un uno con
+ochenta ceros de átomos.
+
+94
+00:04:25,960 --> 00:04:27,610
+Un gúgol es mucho más.
+
+95
+00:04:27,650 --> 00:04:32,550
+Necesitarías cien trillones de universos
+para juntar un gúgol de átomos.
+
+96
+00:04:32,750 --> 00:04:36,117
+- O sea que no hay un gúgol de nada.
+
+97
+00:04:36,317 --> 00:04:39,887
+De átomos, no. Y seguro
+el nombre te suena.
+
+98
+00:04:39,927 --> 00:04:43,607
+En mil novecientos noventa y siete, unos
+estudiantes buscaban cómo llamar a su
+
+99
+00:04:43,647 --> 00:04:46,927
+buscador. Alguien propuso
+gúgol, lo escribieron mal,
+
+100
+00:04:46,967 --> 00:04:48,717
+y quedó Google.
+
+101
+00:04:48,917 --> 00:04:50,597
+Pero Milton no se quedó ahí.
+
+102
+00:04:50,637 --> 00:04:55,837
+Propuso otro más grande, el gúgolplex:
+un uno, y después ceros hasta que te
+
+103
+00:04:55,877 --> 00:04:56,883
+canses.
+
+104
+00:04:57,083 --> 00:04:59,217
+- Yo me canso en tres.
+
+105
+00:04:59,417 --> 00:05:03,247
+Su tío lo arregló: un uno
+seguido de un gúgol de ceros.
+
+106
+00:05:03,287 --> 00:05:04,787
+Y ahí se acabó el papel.
+
+107
+00:05:04,827 --> 00:05:07,367
+Aunque escribieras un cero
+en cada átomo del universo,
+
+108
+00:05:07,407 --> 00:05:08,850
+no te alcanzaría.
+
+109
+00:05:09,050 --> 00:05:14,220
+Ya tenemos un número que existe, tiene
+nombre, y no se puede escribir completo.
+
+110
+00:05:14,260 --> 00:05:15,480
+Nos salimos del universo.
+
+111
+00:05:15,520 --> 00:05:17,683
+Y apenas vamos calentando.
+
+112
+00:05:17,883 --> 00:05:19,383
+Hasta aquí nos sirvieron los ceros.
+
+113
+00:05:19,423 --> 00:05:21,883
+Ya no. Ahora hacen falta torres.
+
+114
+00:05:22,083 --> 00:05:25,533
+Mira. Tres multiplicado por sí
+mismo tres veces da veintisiete.
+
+115
+00:05:25,573 --> 00:05:29,073
+Ahora multiplica el tres por sí
+mismo, pero veintisiete veces.
+
+116
+00:05:29,113 --> 00:05:31,073
+Da más de siete billones.
+
+117
+00:05:31,113 --> 00:05:34,717
+Tres treses, uno encima del
+otro, y ya vamos en billones.
+
+118
+00:05:34,917 --> 00:05:38,547
+Ponle un cuarto piso a la torre, y el
+resultado tiene más de tres billones de
+
+119
+00:05:38,587 --> 00:05:39,517
+cifras.
+
+120
+00:05:39,717 --> 00:05:43,037
+Ahora imagina una torre con
+más de siete billones de pisos.
+
+121
+00:05:43,077 --> 00:05:47,097
+Ese monstruo es apenas un paso intermedio
+para llegar al primer escalón de otra
+
+122
+00:05:47,137 --> 00:05:49,837
+escalera, que tiene sesenta y cuatro.
+
+123
+00:05:49,877 --> 00:05:52,917
+En el último está el número de Graham.
+
+124
+00:05:53,117 --> 00:05:56,383
+- Me está hirviendo el café.
+
+125
+00:05:56,583 --> 00:05:59,753
+Lo usó el matemático Ronald Graham
+en un problema sobre cubos de muchas
+
+126
+00:05:59,793 --> 00:06:03,733
+dimensiones. En mil novecientos ochenta
+salió en el libro Guinness como el número
+
+127
+00:06:03,773 --> 00:06:06,583
+más grande usado en
+una demostración seria.
+
+128
+00:06:06,783 --> 00:06:09,893
+El físico Antonio Padilla
+hizo una cuenta muy loca.
+
+129
+00:06:09,933 --> 00:06:12,373
+Si intentaras guardar todas
+sus cifras en la cabeza,
+
+130
+00:06:12,413 --> 00:06:15,993
+habría tanta información en tan poco
+espacio, que tu cabeza se volvería un
+
+131
+00:06:16,033 --> 00:06:17,483
+agujero negro.
+
+132
+00:06:17,683 --> 00:06:21,917
+- Y yo que me quejaba de
+las tablas de multiplicar.
+
+133
+00:06:22,117 --> 00:06:25,437
+Lo más lindo es que nadie
+sabe con qué cifra empieza.
+
+134
+00:06:25,477 --> 00:06:28,117
+Pero sí sabemos con cuál termina: siete.
+
+135
+00:06:28,317 --> 00:06:29,707
+¿Crees que Graham ganó?
+
+136
+00:06:29,747 --> 00:06:33,017
+Hay un juego de dibujar arbolitos
+que lo deja en ridículo.
+
+137
+00:06:33,217 --> 00:06:35,967
+Las reglas: haces árboles
+con semillas de colores.
+
+138
+00:06:36,007 --> 00:06:39,007
+El primero lleva una semilla
+como máximo, el segundo dos,
+
+139
+00:06:39,047 --> 00:06:39,747
+el tercero tres.
+
+140
+00:06:39,727 --> 00:06:42,947
+Y ningún árbol puede contener
+a uno que ya dibujaste.
+
+141
+00:06:42,987 --> 00:06:44,583
+Si pasa, se acaba el juego.
+
+142
+00:06:44,783 --> 00:06:46,283
+¿Cuánto dura la partida?
+
+143
+00:06:46,323 --> 00:06:48,223
+Con un color, un solo árbol.
+
+144
+00:06:48,263 --> 00:06:50,917
+Con dos colores, máximo tres árboles.
+
+145
+00:06:51,117 --> 00:06:54,207
+- Con tres colores, digamos…
+
+146
+00:06:54,247 --> 00:06:55,517
+- cinco.
+
+147
+00:06:55,717 --> 00:06:58,457
+Con tres colores la
+partida también se acaba.
+
+148
+00:06:58,497 --> 00:06:59,297
+Eso está demostrado.
+
+149
+00:06:59,337 --> 00:07:03,197
+Pero dura tantos turnos que, a su lado,
+el número de Graham es prácticamente
+
+150
+00:07:03,237 --> 00:07:06,150
+cero. Se llama árbol de tres.
+
+151
+00:07:06,350 --> 00:07:09,283
+Uno, tres… y el abismo.
+
+152
+00:07:09,483 --> 00:07:11,973
+Y llegamos al duelo.
+
+153
+00:07:12,013 --> 00:07:15,353
+Año dos mil siete, Instituto
+Tecnológico de Massachusetts.
+
+154
+00:07:15,393 --> 00:07:19,953
+Dos profesores de filosofía frente a un
+tablero: Adam Elga y el mexicano Agustín
+
+155
+00:07:19,993 --> 00:07:23,250
+Rayo. Gana quien escriba
+el número más grande.
+
+156
+00:07:23,450 --> 00:07:25,850
+Elga empieza suave: escribe un uno.
+
+157
+00:07:25,890 --> 00:07:28,330
+Rayo llena el tablero de unos.
+
+158
+00:07:28,370 --> 00:07:32,230
+Elga borra un pedacito de algunos y
+los convierte en signos de exclamación,
+
+159
+00:07:32,270 --> 00:07:35,117
+que en matemáticas hacen
+explotar los números.
+
+160
+00:07:35,317 --> 00:07:39,517
+- Por fin una pelea de
+filósofos que sí entiendo.
+
+161
+00:07:39,717 --> 00:07:44,337
+Así siguieron, cada vez más raro,
+hasta que Rayo escribió una frase.
+
+162
+00:07:44,377 --> 00:07:49,257
+En palabras sencillas decía: el número
+más pequeño que sea mayor que todos los
+
+163
+00:07:49,297 --> 00:07:52,417
+que se pueden describir
+con un gúgol de símbolos.
+
+164
+00:07:52,617 --> 00:07:56,977
+O sea: piensa en cualquier número que se
+pueda explicar con esa cantidad absurda
+
+165
+00:07:57,017 --> 00:07:59,767
+de símbolos. El mío es más grande.
+
+166
+00:07:59,807 --> 00:08:01,657
+Elga no pudo responder.
+
+167
+00:08:01,697 --> 00:08:02,850
+Ganó Rayo.
+
+168
+00:08:03,050 --> 00:08:05,590
+Su número deja chiquito al árbol de tres.
+
+169
+00:08:05,630 --> 00:08:09,390
+Y nadie puede calcularlo, ni
+con el mejor computador posible.
+
+170
+00:08:09,430 --> 00:08:12,250
+Después otros han inventado
+números todavía mayores,
+
+171
+00:08:12,290 --> 00:08:15,083
+aunque los expertos discuten
+si están bien definidos.
+
+172
+00:08:15,283 --> 00:08:20,617
+- Un momento. Tengo la
+jugada ganadora: infinito.
+
+173
+00:08:20,817 --> 00:08:24,137
+Buen intento. Pero infinito
+no es el número más grande.
+
+174
+00:08:24,177 --> 00:08:27,917
+Es otra cosa: la idea de que
+la cuenta no se acaba nunca.
+
+175
+00:08:27,957 --> 00:08:31,117
+Si el uno es el primer escalón,
+infinito no es el último.
+
+176
+00:08:31,157 --> 00:08:32,883
+Es que no hay último.
+
+177
+00:08:33,083 --> 00:08:36,593
+Y te cuento un secreto: hay
+infinitos más grandes que otros.
+
+178
+00:08:36,633 --> 00:08:39,233
+Lo demostró Georg Cantor
+en el siglo diecinueve.
+
+179
+00:08:39,273 --> 00:08:40,817
+Pero esa es otra escalera.
+
+180
+00:08:41,017 --> 00:08:43,767
+Entonces, ¿cuál es el
+número más grande del mundo?
+
+181
+00:08:43,807 --> 00:08:48,417
+No existe. Cualquiera que digas pierde
+contra la jugada más simple de todas.
+
+182
+00:08:48,617 --> 00:08:51,217
+- El tuyo… más uno.
+
+183
+00:08:51,417 --> 00:08:53,083
+¡Tinto! Me ganaste.
+
+184
+00:08:53,283 --> 00:08:54,793
+Por eso me encanta este juego.
+
+185
+00:08:54,833 --> 00:08:58,973
+Una persona sola, con una tiza y una idea,
+puede construir algo que no cabe en el
+
+186
+00:08:59,013 --> 00:09:02,117
+universo. Y cualquiera
+puede ganarle sumando uno.
+
+187
+00:09:02,317 --> 00:09:05,347
+Ahora te toca. ¿Cuál es el número
+más grande que has usado en tu vida?
+
+188
+00:09:05,387 --> 00:09:08,147
+¿Y qué nombre le pondrías a uno gigante?
+
+189
+00:09:08,187 --> 00:09:09,567
+Escríbelo en los comentarios.
+
+190
+00:09:09,607 --> 00:09:12,750
+Yo ya tengo el mío: el ajolugúgol.
+
+191
+00:09:12,950 --> 00:09:15,820
+Y si quieres sentir de verdad
+lo que pesa un número grande,
+
+192
+00:09:15,860 --> 00:09:20,680
+mira este video: te doy mil millones de
+dólares y solo siete días para gastarlos.
+
+193
+00:09:20,720 --> 00:09:22,717
+Es mucho más difícil de lo que crees.
+
+194
+00:09:22,917 --> 00:09:26,433
+Soy Ajolulu. ¡Curiosidades con branquias!
