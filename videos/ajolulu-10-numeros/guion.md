@@ -421,7 +421,6 @@ La última frase queda abierta y se completa con la primera. Subtítulos grandes
 
 1. **Ajolulu:** Di un número gigante. El que quieras. Te gano.
 2. **Tinto:** Un gúgol. Un uno con cien ceros.
-3. **Ajolulu:** Hay más que átomos en el universo. Pero con tres colores, dibujando arbolitos, sale uno que lo vuelve casi cero.
-4. **Ajolulu:** Y en dos mil siete, un mexicano ganó un duelo con otro todavía mayor.
-5. **Tinto:** El tuyo… más uno.
-6. **Ajolulu:** ¡Me ganaste! Por eso el número más grande no existe. ¿No me crees? Entonces…
+3. **Ajolulu:** Hay más que átomos en el universo. Pero dibujando arbolitos de tres colores sale uno que lo deja casi en cero.
+4. **Tinto:** El tuyo… más uno.
+5. **Ajolulu:** ¡Me ganaste! El número más grande no existe. Si quieres saber más, mira el video completo en nuestro canal. Y si crees que puedes ganarme otra vez…

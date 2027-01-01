@@ -5,11 +5,11 @@ A, T = "Puck", "Orus"
 GUION = [
  (A, "Di un número gigante. El que quieras. Te gano."),
  (T, "Un gúgol. Un uno con cien ceros."),
- (A, "Hay más que átomos en el universo. Pero con tres colores, dibujando arbolitos, sale uno que lo vuelve casi cero."),
- (A, "Y en dos mil siete, un mexicano ganó un duelo con otro todavía mayor."),
+ (A, "Hay más que átomos en el universo. Pero dibujando arbolitos de tres colores sale uno que lo deja casi en cero."),
  (T, "El tuyo… más uno."),
- (A, "¡Me ganaste! Por eso el número más grande no existe. ¿No me crees? Entonces…"),
+ (A, "¡Me ganaste! El número más grande no existe. Si quieres saber más, mira el video completo en nuestro canal. Y si crees que puedes ganarme otra vez…"),
 ]
+INVITACION = "VIDEO COMPLETO EN EL CANAL"  # letrero grande mientras se dice la invitacion
 AJ = "Di esto como un ajolote científico joven, con voz masculina juvenil, español latinoamericano neutro, rápido, divertido y fascinado, como quien cuenta un secreto increíble:"
 TI = "Di esto como una taza de café gruñona y sarcástica, voz masculina, español colombiano, seca, incrédula y con humor:"
 if __name__ == "__main__":

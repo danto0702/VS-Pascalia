@@ -27,8 +27,9 @@ Modelo: `voz/guion_short.py`, `voz/musica_short.py` y `remotion/src/Resumen.tsx`
 5. Se entiende sin sonido: subtítulos grandes y un solo tema.
 6. Antes de escribirlo, mirar en YouTube Studio qué Short retiene más y reutilizar ese formato con otro tema.
 7. Constancia: se publica cada día, sin esperar el video perfecto.
+8. Invitación al video completo (regla desde el 1 de enero de 2027): todos los Shorts invitan, con la voz y con un letrero grande, a ver el video completo en el canal. Ejemplo: «Si quieres saber más, mira el video completo en nuestro canal». Dura unos 3 segundos, va cerca del final y justo antes de la frase que cierra el bucle. No suma tiempo por encima de los 30 segundos.
 
-Como el bucle no deja lugar para una despedida, en el Short el video recomendado va en la descripción y en «Video relacionado».
+Aparte de la invitación al video completo, en el Short el video recomendado va en la descripción y en «Video relacionado».
 
 ## Final de cada video
 
